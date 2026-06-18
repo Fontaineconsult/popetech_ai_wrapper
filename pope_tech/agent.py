@@ -203,6 +203,57 @@ class Agent:
             overview["latest_scan"] = {"error": str(exc)}
         return overview
 
+    # -- documents ---------------------------------------------------------
+
+    def documents_summary(
+        self, name_or_id: str, *, org: Optional[str] = None
+    ) -> Dict[str, Any]:
+        """Summarize document (PDF/Word) accessibility for one website.
+
+        Uses the Pope Tech *document inventory* (``client.documents``), not WAVE
+        page errors. Returns totals plus how many documents are untagged, have
+        errors, failed to scan (403/404), and are effectively accessible
+        (tagged, zero errors, scanned OK).
+        """
+        slug = self.resolve_org(org)
+        if _UUID_RE.match(name_or_id.strip()):
+            wid = name_or_id.strip()
+            name = name_or_id.strip()
+        else:
+            matches = self.find_websites(name_or_id, org=slug)
+            if not matches:
+                raise ValueError(f"No website matches {name_or_id!r} in {slug}")
+            wid = matches[0]["public_id"]
+            name = matches[0].get("name")
+        docs = list(self.client.documents.iterate(wid, org=slug))
+
+        def failed(d: Mapping[str, Any]) -> bool:
+            return pluck(d, "scan_items.status") == "error"
+
+        by_type: Dict[str, int] = {}
+        for d in docs:
+            key = d.get("type") or "unknown"
+            by_type[key] = by_type.get(key, 0) + 1
+        with_errors = sum(1 for d in docs if _num(d.get("errors")) > 0)
+        scan_failed = sum(1 for d in docs if failed(d))
+        accessible = sum(
+            1
+            for d in docs
+            if d.get("is_tagged") and _num(d.get("errors")) == 0 and not failed(d)
+        )
+        return {
+            "org": slug,
+            "website": name,
+            "public_id": wid,
+            "total": len(docs),
+            "by_type": by_type,
+            "untagged": sum(1 for d in docs if not d.get("is_tagged")),
+            "with_errors": with_errors,
+            "scan_failed": scan_failed,
+            "accessible": accessible,
+            "needs_fix": len(docs) - accessible,
+        }
+
     # -- aggregates --------------------------------------------------------
 
     @staticmethod
@@ -358,3 +409,5 @@ class Agent:
 
     def raw(self, method: str, path: str, **kwargs: Any) -> Any:
         return self.client.request(method, path, **kwargs)
+
+    # documents_summary() added for Pope Tech document-accessibility queries.

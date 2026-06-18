@@ -1,0 +1,2000 @@
+Title,URL,Require Authentication? (Y or N)
+Test Event 1,/news-events/events/test-event-1,Y
+Holiday Party,/news-events/events/holiday-party,Y
+Wear Pajamas School Day,/news-events/events/wear-pajamas-school-day,Y
+Halloween Costume Contest,/news-events/events/halloween-costume-contest,Y
+Progress Proxies Prototypes And Maquettes,/news-events/events/progress-proxies-prototypes-and-maquettes,Y
+Department Special Education Information Session,/news-events/events/department-special-education-information-session,Y
+Permissions Content Editor Event,/news-events/events/permissions-content-editor-event,Y
+Pre Nursingpre Health Application Readiness Workshop,/news-events/events/pre-nursingpre-health-application-readiness-workshop,Y
+Fullbright Us Student Program Workshop,/news-events/events/fullbright-us-student-program-workshop,Y
+Beyond Quoting Engaging Other Scholars Arguments Your Analysis,/news-events/events/beyond-quoting-engaging-other-scholars-arguments-your-analysis,Y
+Grad School Application Workshop,/news-events/events/grad-school-application-workshop,Y
+Home,/,Y
+Why Sfsu,/why-sfsu,Y
+Academics,/academics,Y
+Admission Aid,/admission-aid,Y
+Student Experience,/student-experience,Y
+About,/about,Y
+Current Students,/current-students,Y
+Parents Families,/parents-families,Y
+Alumni,/alumni,Y
+College Ethnic Studies,/college-ethnic-studies,Y
+Lam Family College Business,/lam-family-college-business,Y
+Graduate College Education,/graduate-college-education,Y
+College Liberal Creative Arts,/college-liberal-creative-arts,Y
+How Apply,/admission-aid/how-apply,Y
+Faculty And Staff,/faculty-and-staff,Y
+Guidance Counselors,/guidance-counselors,Y
+Community Members,/community-members,Y
+College Health And Social Sciences,/college-health-and-social-sciences,Y
+College Science And Engineering,/college-science-and-engineering,Y
+Programs,/academics/programs,Y
+News,/news-events/news,Y
+Events,/news-events/events,Y
+Faculty Staff,/faculty-staff,Y
+Offices Departments Organizations,/offices-departments-organizations,Y
+Kp Testing,/news-events/news/kp-testing,Y
+Sped Faculty News Example,/news-events/news/sped-faculty-news-example,Y
+Sfsus Inaugural Black Student Success Scholarship Awardee,/news-events/news/sfsus-inaugural-black-student-success-scholarship-awardee,Y
+Alumni News Test,/news-events/news/alumni-news-test,Y
+Permissions Content Editor,/news-events/news/permissions-content-editor,Y
+Campus Wide Heating Hot Water And Domestic Hot Water Restored,/news-events/news/campus-wide-heating-hot-water-and-domestic-hot-water-restored,Y
+Campus Wide Heating Hot Water And Domestic Hot Water Shutdown,/news-events/news/campus-wide-heating-hot-water-and-domestic-hot-water-shutdown,Y
+News Events,/news-events,Y
+Special Education,/offices-departments-organizations/special-education,Y
+Africana Studies,/offices-departments-organizations/africana-studies,Y
+Accounting,/offices-departments-organizations/accounting,Y
+Economics,/offices-departments-organizations/economics,Y
+Hospitality,/offices-departments-organizations/hospitality,Y
+Cahill Learning Resources And Media Lab,/cahill-learning-resources-and-media-lab,Y
+Credential And Graduate Services Center,/credential-and-graduate-services-center,Y
+Gcoe College Assessment Office,/gcoe-college-assessment-office,Y
+The Vista Room,/offices-departments-organizations/the-vista-room,Y
+Metro College Success Program,/offices-departments-organizations/metro-college-success-program,Y
+Bursar,/offices-departments-organizations/bursar,Y
+Student Activities And Events,/offices-departments-organizations/student-activities-and-events,Y
+Enterprise Risk Management Erm,/offices-departments-organizations/enterprise-risk-management-erm,Y
+Environment Health And Safety,/offices-departments-organizations/environment-health-and-safety,Y
+Basic Needs Center,/offices-departments-organizations/basic-needs-center,Y
+Campus Recreation,/offices-departments-organizations/campus-recreation,Y
+Institutional Research,/offices-departments-organizations/institutional-research,Y
+University Police Department,/offices-departments-organizations/university-police-department,Y
+Emergency Services,/offices-departments-organizations/emergency-services,Y
+Gator Health And Well Being,/offices-departments-organizations/gator-health-and-well-being,Y
+Center Equity And Excellence Teaching And Learning,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning,Y
+Sustainability,/offices-departments-organizations/sustainability,Y
+Administration And Finance,/offices-departments-organizations/administration-and-finance,Y
+Gis Specialty Center,/offices-departments-organizations/gis-specialty-center,Y
+Institute Civic And Community Engagement,/offices-departments-organizations/institute-civic-and-community-engagement,Y
+Strategic Marketing And Communications,/offices-departments-organizations/strategic-marketing-and-communications,Y
+Residential Life,/offices-departments-organizations/residential-life,Y
+Quality Assurance,/offices-departments-organizations/quality-assurance,Y
+Procurement And Support Services,/offices-departments-organizations/procurement-and-support-services,Y
+Academic Technology,/offices-departments-organizations/academic-technology,Y
+Financial Services,/offices-departments-organizations/financial-services,Y
+Capital Planning Design And Construction,/offices-departments-organizations/capital-planning-design-and-construction,Y
+Conference And Event Services,/offices-departments-organizations/conference-and-event-services,Y
+Disability Programs And Resource Center,/offices-departments-organizations/disability-programs-and-resource-center,Y
+Student Lifedean Students,/offices-departments-organizations/student-lifedean-students,Y
+Employee And Family Housing,/offices-departments-organizations/employee-and-family-housing,Y
+Equity And Community Inclusion,/offices-departments-organizations/equity-and-community-inclusion,Y
+Student Conduct,/offices-departments-organizations/student-conduct,Y
+Faculty Affairs And Professional Development,/offices-departments-organizations/faculty-affairs-and-professional-development,Y
+Student Housing,/offices-departments-organizations/student-housing,Y
+Human Resources,/offices-departments-organizations/human-resources,Y
+Information Technology Services,/offices-departments-organizations/information-technology-services,Y
+International Education,/offices-departments-organizations/international-education,Y
+Academic Affairs And Office Provost,/offices-departments-organizations/academic-affairs-and-office-provost,Y
+Academic Senate,/offices-departments-organizations/academic-senate,Y
+Career And Leadership Development,/offices-departments-organizations/career-and-leadership-development,Y
+Enrollment Management,/offices-departments-organizations/enrollment-management,Y
+Educational Opportunity And Pathway Programs,/offices-departments-organizations/educational-opportunity-and-pathway-programs,Y
+Financial Aid,/offices-departments-organizations/financial-aid,Y
+Fellowships,/offices-departments-organizations/fellowships,Y
+Study Abroad,/offices-departments-organizations/study-abroad,Y
+Research And Sponsored Programs,/offices-departments-organizations/research-and-sponsored-programs,Y
+Parking And Transportation,/offices-departments-organizations/parking-and-transportation,Y
+Registrar,/offices-departments-organizations/registrar,Y
+Student Support Services Trio,/offices-departments-organizations/student-support-services-trio,Y
+Civil Rights And Title Ix,/offices-departments-organizations/civil-rights-and-title-ix,Y
+Tutoring And Academic Support,/offices-departments-organizations/tutoring-and-academic-support,Y
+University Advancement,/offices-departments-organizations/university-advancement,Y
+Undergraduate Admissions And Recruitment,/offices-departments-organizations/undergraduate-admissions-and-recruitment,Y
+Undergraduate Education And Academic Planning,/offices-departments-organizations/undergraduate-education-and-academic-planning,Y
+University Corporation,/offices-departments-organizations/university-corporation,Y
+Undergraduate Advising Center,/offices-departments-organizations/undergraduate-advising-center,Y
+Facilities Services,/offices-departments-organizations/facilities-services,Y
+Child And Adolescent Development,/offices-departments-organizations/child-and-adolescent-development,Y
+Counseling,/offices-departments-organizations/counseling,Y
+Criminal Justice Studies,/offices-departments-organizations/criminal-justice-studies,Y
+Family Interiors Nutrition Apparel,/offices-departments-organizations/family-interiors-nutrition-apparel,Y
+Kinesiology,/offices-departments-organizations/kinesiology,Y
+Nursing,/offices-departments-organizations/nursing,Y
+Physical Therapy,/offices-departments-organizations/physical-therapy,Y
+Public Health,/offices-departments-organizations/public-health,Y
+Public Affairs And Civic Engagement,/offices-departments-organizations/public-affairs-and-civic-engagement,Y
+Recreation Parks And Tourism,/offices-departments-organizations/recreation-parks-and-tourism,Y
+Social Work,/offices-departments-organizations/social-work,Y
+Sociology And Sexuality Studies,/offices-departments-organizations/sociology-and-sexuality-studies,Y
+Art,/offices-departments-organizations/art,Y
+Cinema,/offices-departments-organizations/cinema,Y
+Design,/offices-departments-organizations/design,Y
+Liberal Studies,/offices-departments-organizations/liberal-studies,Y
+Music,/offices-departments-organizations/music,Y
+Theatre And Dance,/offices-departments-organizations/theatre-and-dance,Y
+Anthropology,/offices-departments-organizations/anthropology,Y
+Broadcast And Electronic Communication Arts,/offices-departments-organizations/broadcast-and-electronic-communication-arts,Y
+Classics,/offices-departments-organizations/classics,Y
+Communication Studies,/offices-departments-organizations/communication-studies,Y
+Creative Writing,/offices-departments-organizations/creative-writing,Y
+English Language And Literature,/offices-departments-organizations/english-language-and-literature,Y
+Department Humanities And Comparative World Literature,/offices-departments-organizations/department-humanities-and-comparative-world-literature,Y
+Humanities And Comparative World Literature,/offices-departments-organizations/humanities-and-comparative-world-literature,Y
+International Relations,/offices-departments-organizations/international-relations,Y
+Jewish Studies,/offices-departments-organizations/jewish-studies,Y
+Journalism,/offices-departments-organizations/journalism,Y
+Modern Languages And Literatures,/offices-departments-organizations/modern-languages-and-literatures,Y
+Philosophy,/philosophy,Y
+Political Science,/offices-departments-organizations/political-science,Y
+Women And Gender Studies,/offices-departments-organizations/women-and-gender-studies,Y
+Biology,/offices-departments-organizations/biology,Y
+Chemistry And Biochemistry,/offices-departments-organizations/chemistry-and-biochemistry,Y
+Computer Science,/offices-departments-organizations/computer-science,Y
+Engineering,/offices-departments-organizations/engineering,Y
+Environment,/offices-departments-organizations/environment,Y
+Mathematics,/offices-departments-organizations/mathematics,Y
+Physics And Astronomy,/offices-departments-organizations/physics-and-astronomy,Y
+Psychology,/offices-departments-organizations/psychology,Y
+American Indian Studies,/offices-departments-organizations/american-indian-studies,Y
+Asian American Studies,/offices-departments-organizations/asian-american-studies,Y
+Latinalatino Studies,/offices-departments-organizations/latinalatino-studies,Y
+Race And Resistance Studies,/offices-departments-organizations/race-and-resistance-studies,Y
+Decision Sciences,/offices-departments-organizations/decision-sciences,Y
+Finance,/offices-departments-organizations/finance,Y
+Information Systems,/offices-departments-organizations/information-systems,Y
+International Business,/offices-departments-organizations/international-business,Y
+Labor And Employment Studies,/offices-departments-organizations/labor-and-employment-studies,Y
+Management,/offices-departments-organizations/management,Y
+Marketing,/offices-departments-organizations/marketing,Y
+Edd Educational Leadership,/offices-departments-organizations/edd-educational-leadership,Y
+Speech Language And Hearing Sciences,/offices-departments-organizations/speech-language-and-hearing-sciences,Y
+Equity Leadership Studies And Instructional Technologies,/offices-departments-organizations/equity-leadership-studies-and-instructional-technologies,Y
+Secondary Education,/offices-departments-organizations/secondary-education,Y
+Elementary Education,/offices-departments-organizations/elementary-education,Y
+Ethical And Sustainable Business,/offices-departments-organizations/ethical-and-sustainable-business,Y
+Generative Ai,/offices-departments-organizations/generative-ai,Y
+Canvas,/offices-departments-organizations/canvas,Y
+J Paul Leonard Library,/offices-departments-organizations/j-paul-leonard-library,Y
+Technology Governance,/offices-departments-organizations/technology-governance,Y
+Instructional Continuity,/offices-departments-organizations/instructional-continuity,Y
+Science And Mathematics Education,/offices-departments-organizations/science-and-mathematics-education,Y
+Documentary Film Institute,/offices-departments-organizations/documentary-film-institute,Y
+President,/offices-departments-organizations/president,Y
+Graduate Studies,/offices-departments-organizations/graduate-studies,Y
+Geographic Information Science Institute,/offices-departments-organizations/geographic-information-science-institute,Y
+Gray Matter Lab,/offices-departments-organizations/gray-matter-lab,Y
+Health Equity Institute,/offices-departments-organizations/health-equity-institute,Y
+Social Environmental And Policy Influences Health Equity Research Lab,/offices-departments-organizations/social-environmental-and-policy-influences-health-equity-research-lab,Y
+Climate Hq,/offices-departments-organizations/climate-hq,Y
+Michael D Palm Center Research Translation And Public Policy,/offices-departments-organizations/michael-d-palm-center-research-translation-and-public-policy,Y
+Veteran Documentary Corps,/offices-departments-organizations/veteran-documentary-corps,Y
+Morrison Chamber Music Center,/offices-departments-organizations/morrison-chamber-music-center,Y
+Osher Lifelong Learning Institute,/offices-departments-organizations/osher-lifelong-learning-institute,Y
+Poetry Center,/offices-departments-organizations/poetry-center,Y
+Bray Rivers Lab,/offices-departments-organizations/bray-rivers-lab,Y
+Holistic Health Studies Institute,/offices-departments-organizations/holistic-health-studies-institute,Y
+Estuary And Ocean Science Center,/offices-departments-organizations/estuary-and-ocean-science-center,Y
+Museum,/offices-departments-organizations/museum,Y
+University Development,/offices-departments-organizations/university-development,Y
+Budget Administration And Operations,/offices-departments-organizations/budget-administration-and-operations,Y
+Retirement Association,/offices-departments-organizations/retirement-association,Y
+Guardian Scholars Program,/offices-departments-organizations/guardian-scholars-program,Y
+Veterans Services,/offices-departments-organizations/veterans-services,Y
+Institutional Research 0,/offices-departments-organizations/institutional-research-0,Y
+Student Enrichment Opportunities,/offices-departments-organizations/student-enrichment-opportunities,Y
+Privacy Policy,/privacy-policy,Y
+Search,/search,Y
+Colleges,/academics/colleges,Y
+About,/offices-departments-organizations/special-education/about,Y
+About,/offices-departments-organizations/africana-studies/about,Y
+Test Hr Child Page,/offices-departments-organizations/human-resources-test/test-hr-child-page,Y
+Departments,/lam-family-college-business/departments,Y
+About,/lam-family-college-business/about,Y
+About Gcoe,/graduate-college-education/about-gcoe,Y
+College Leadership,/graduate-college-education/about/college-leadership,Y
+People,/graduate-college-education/people,Y
+Programs,/graduate-college-education/programs,Y
+Resources And Opportunities,/graduate-college-education/resources-and-opportunities,Y
+Applying Gcoe,/graduate-college-education/applying-gcoe,Y
+Research Roundtables,/graduate-college-education/research-roundtables,Y
+Alumni,/graduate-college-education/people/alumni,Y
+Lam Larsen Initiatives And Centers,/lam-family-college-business/lam-larsen-initiatives-and-centers,Y
+Programs,/offices-departments-organizations/accounting/programs,Y
+Programs,/economics/programs,Y
+Programs Htem,/offices-departments-organizations/hospitality/programs-htem,Y
+Programs,/offices-departments-organizations/africana-studies/programs,Y
+People,/offices-departments-organizations/special-education/people,Y
+Faq,/offices-departments-organizations/the-vista-room/faq,Y
+Student Resources And Opportunities,/offices-departments-organizations/special-education/student-resources-and-opportunities,Y
+Researchprojects,/offices-departments-organizations/special-education/researchprojects,Y
+Giving,/offices-departments-organizations/special-education/giving,Y
+Apply Now,/offices-departments-organizations/special-education/apply-now,Y
+Opportunities,/offices-departments-organizations/the-vista-room/opportunities,Y
+Catering,/offices-departments-organizations/the-vista-room/catering,Y
+Programs,/offices-departments-organizations/special-education/programs,Y
+Programs,/lam-family-college-business/programs,Y
+Project Arise,/offices-departments-organizations/special-education/researchprojects/project-arise,Y
+Advising Accounting,/offices-departments-organizations/accounting/advising-accounting,Y
+Career Services And Professional Development Center,/lam-family-college-business/lam-larsen-initiatives-and-centers/career-services-and-professional-development-center,Y
+Faq,/economics/programs/faq,Y
+Sf State Scholars,/offices-departments-organizations/special-education/programs/sf-state-scholars,Y
+Innovation Entrepreneurship,/lam-family-college-business/lam-larsen-initiatives-centers/innovation-entrepreneurship,Y
+Distinguished Lecture Series,/lam-family-college-business/lam-larsen-initiatives-centers/distinguished-lecture-series,Y
+Metro Academies,/offices-departments-organizations/metro-college-success-program/metro-academies,Y
+Facts Figures,/about/facts-figures,Y
+Our San Francisco Campus,/student-experience/our-san-francisco-campus,Y
+Affordability Financial Aid,/admission-aid/affordability-financial-aid,Y
+Affording Sfsu,/admission-aid/affordability-financial-aid/affording-sfsu,Y
+Values Initiatives,/about/values-initiatives,Y
+Equity Community Inclusion,/about/values-initiatives/equity-community-inclusion,Y
+Academic Excellence,/why-sfsu/academic-excellence,Y
+Diverse Inclusive Campus,/why-sfsu/diverse-inclusive-campus,Y
+Supporting Students Success,/why-sfsu/supporting-students-success,Y
+Making San Francisco Connections,/why-sfsu/making-san-francisco-connections,Y
+Research Centers,/academics/research-centers,Y
+Research Impact,/why-sfsu/research-impact,Y
+Housing Dining,/student-experience/housing-dining,Y
+Clubs Organizations,/student-experience/clubs-organizations,Y
+Activities Events,/student-experience/activities-events,Y
+Academic Personal Support,/student-experience/academic-personal-support,Y
+Student Wellness,/student-experience/student-wellness,Y
+Campus Safety,/student-experience/campus-safety,Y
+Arts Culture,/student-experience/arts-culture,Y
+Athletics Recreation,/student-experience/athletics-recreation,Y
+Student Government,/student-experience/clubs-organizations/student-government,Y
+Greek Life,/student-experience/clubs-organizations/greek-life,Y
+Campus Housing,/student-experience/housing-dining/campus-housing,Y
+Dining Services,/student-experience/housing-dining/dining-services,Y
+Commuting,/student-experience/our-san-francisco-campus/commuting,Y
+Notable Alumni,/about/our-mission-and-history/notable-alumni,Y
+Bay Area Living,/student-experience/our-san-francisco-campus/bay-area-living,Y
+Outdoor Experiences,/student-experience/athletics-recreation/outdoor-experiences,Y
+Sport Clubs Intramural Sports,/student-experience/athletics-recreation/sport-clubs-intramural-sports,Y
+Fitness,/student-experience/athletics-recreation/fitness,Y
+Tutoring,/student-experience/academic-personal-support/tutoring,Y
+Academic Advising,/student-experience/academic-personal-support/academic-advising,Y
+Student Health Services,/student-experience/student-wellness/student-health-services,Y
+Basic Needs Support,/student-experience/academic-personal-support/basic-needs-support,Y
+Admitted Students,/admission-aid/admitted-students,Y
+New Student Orientation,/admission-aid/admitted-students/new-student-orientation,Y
+Commencement,/news-events/events/commencement,Y
+Mission And History,/about/mission-and-history,Y
+Institutional Policies Procedures,/about/institutional-policies-procedures,Y
+Visit,/admission-aid/visit,Y
+Affordable Learning,/about/values-initiatives/affordable-learning,Y
+Academic Mentoring Financial Support Programs,/student-experience/academic-personal-support/academic-mentoring-financial-support-programs,Y
+Educational Opportunity Program,/student-experience/academic-personal-support/academic-mentoring-financial-support-programs/educational-opportunity-program,Y
+Campus Maps Directions,/student-experience/our-san-francisco-campus/campus-maps-directions,Y
+Success Stories,/why-sfsu/success-stories,Y
+Types Aid,/admission-aid/affordability-financial-aid/types-aid,Y
+Grants,/admission-aid/affordability-financial-aid/types-aid/grants,Y
+Loans,/admission-aid/affordability-financial-aid/types-aid/loans,Y
+Federal Work Study,/admission-aid/affordability-financial-aid/types-aid/federal-work-study,Y
+Scholarships,/admission-aid/affordability-financial-aid/scholarships,Y
+Our Team,/offices-departments-organizations/residential-life/our-team,Y
+Apply Aid,/admission-aid/affordability-financial-aid/apply-aid,Y
+Tuition And Fees,/admission-aid/tuition-and-fees,Y
+Net Price Calculator,/admission-aid/tuition-and-fees/net-price-calculator,Y
+Request Information,/admission-aid/request-information,Y
+Student Success And Graduation,/student-success-and-graduation,Y
+Services,/offices-departments-organizations/gator-health-and-well-being/services,Y
+Medical Health Services,/offices-departments-organizations/gator-health-and-well-being/services/medical-health-services,Y
+Counseling And Mental Health Services,/offices-departments-organizations/gator-health-and-well-being/services/counseling-and-mental-health-services,Y
+Pharmacy,/offices-departments-organizations/gator-health-and-well-being/services/pharmacy,Y
+Urgent And After Hours Support,/offices-departments-organizations/gator-health-and-well-being/services/urgent-and-after-hours-support,Y
+Additional Campuses,/student-experience/our-san-francisco-campus/additional-campuses,Y
+Undergraduate Students,/academics/undergraduate-students,Y
+Graduate Students,/academics/graduate-students,Y
+Contact Us,/about/contact-us,Y
+Collaborate Sfsu,/about/collaborate-sfsu,Y
+Partnership,/about/work-san-francisco-state-u/partnership,Y
+Book Event,/about/collaborate-sfsu/book-event,Y
+Working Sfsu,/about/collaborate-sfsu/working-sfsu,Y
+Accreditation,/about/accreditation,Y
+Parking Transportation,/student-experience/our-san-francisco-campus/parking-transportation,Y
+Family Housing,/student-experience/housing-dining/family-housing,Y
+Academic Calendar,/academics/academic-calendar,Y
+Find Fellowship Opportunities,/offices-departments-organizations/fellowships-office-program/find-fellowship-opportunities,Y
+Aquatics,/student-experience/athletics-recreation/aquatics,Y
+Student Clubs Affinity Groups,/student-experience/clubs-organizations/student-clubs-affinity-groups,Y
+Special Events,/news-events/events/special-events,Y
+For Media,/news-events/for-media,Y
+Employee Resources,/faculty-and-staff/employee-resources,Y
+Instructional Continuity,/faculty-and-staff/instructional-continuity,Y
+University Governance,/about/university-governance,Y
+Academic Senate,/about/university-governance/academic-senate,Y
+Staff Council,/about/university-governance/staff-council,Y
+Title Ix,/about/institutional-policies-procedures/title-ix,Y
+Student Conduct,/about/institutional-policies-procedures/student-conduct,Y
+Make Appointment,/offices-departments-organizations/gator-health-and-well-being/make-appointment,Y
+Health Education,/offices-departments-organizations/gator-health-and-well-being/health-education,Y
+Faculty Staff And Administrators,/offices-departments-organizations/gator-health-and-well-being/faculty-staff-and-administrators,Y
+Gator Health Resources,/offices-departments-organizations/gator-health-and-well-being/gator-health-resources,Y
+Learn About Us,/offices-departments-organizations/gator-health-and-well-being/learn-about-us,Y
+Impact And Support,/offices-departments-organizations/metro-college-success-program/impact-and-support,Y
+Balanced Eating,/offices-departments-organizations/gator-health-and-well-being/health-education/balanced-eating,Y
+Support Parenting Students,/offices-departments-organizations/basic-needs-center/support-parenting-students,Y
+Lgbtq Services,/student-experience/academic-personal-support/lgbtq-services,Y
+Guardian Scholars Program,/student-experience/academic-personal-support/academic-mentoring-financial-support-programs/guardian-scholars-program,Y
+Metro College Success Program,/student-experience/academic-personal-support/academic-mentoring-financial-support-programs/metro-college-success-program,Y
+Student Services,/offices-departments-organizations/metro-college-success-program/student-services,Y
+Faculty Development,/offices-departments-organizations/metro-college-success-program/faculty-development,Y
+Health Promotion Wellness,/student-experience/student-wellness/health-promotion-wellness,Y
+Asian American And Pacific Islander Student Services,/offices-departments-organizations/equity-and-community-inclusion/asian-american-and-pacific-islander-student-services,Y
+Substance Use And Harm Reduction,/offices-departments-organizations/gator-health-and-well-being/health-education/substance-use-and-harm-reduction,Y
+Events And Workshops,/offices-departments-organizations/gator-health-and-well-being/health-education/events-and-workshops,Y
+Smoking And Tobacco Cessation,/offices-departments-organizations/gator-health-and-wellbeing/health-education/smoking-and-tobacco-cessation,Y
+Oceania Scholars Program Osp,/offices-departments-organizations/equity-and-community-inclusion/asian-american-and-pacific-islander-student-services/oceania-scholars-program-osp,Y
+Advice Undergraduates,/offices-departments-organizations/fellowships/advice-undergraduates,Y
+Advice Graduate Students,/offices-departments-organizations/fellowships/advice-graduate-students,Y
+California Pre Doctoral Program,/offices-departments-organizations/fellowships/california-pre-doctoral-program,Y
+Chancellors Doctoral Incentive Program Cdip,/offices-departments-organizations/fellowships/chancellors-doctoral-incentive-program-cdip,Y
+Know Your Deadlines,/offices-departments-organizations/fellowships/know-your-deadlines,Y
+Sfsu Fellowship Winners,/offices-departments-organizations/fellowships/sfsu-fellowship-winners,Y
+Fellowship Information Workshops,/offices-departments-organizations/fellowships/fellowship-information-workshops,Y
+Graduate Writing Workshops,/offices-departments-organizations/fellowships/graduate-writing-workshops,Y
+Advising Resources,/offices-departments-organizations/undergraduate-advising-center/advising-resources,Y
+Orientation Advising And Registration Resources,/offices-departments-organizations/undergraduate-advising-center/advising-resources/orientation-advising-and-registration-resources,Y
+Disability Programs And Resource Center,/student-experience/academic-personal-support/disability-programs-and-resource-center,Y
+Campus Safety,/student-experience/academic-personal-support/campus-safety,Y
+Veterans Services,/student-experience/academic-personal-support/veterans-services,Y
+Counseling And Psychological Services,/student-experience/student-wellness/counseling-and-psychological-services,Y
+Black Unity Center,/offices-departments-organizations/equity-and-community-inclusion/black-unity-center,Y
+Dream Resource Center,/offices-departments-organizations/equity-and-community-inclusion/dream-resource-center,Y
+Interfaith Programs Jewish Student Life,/offices-departments-organizations/equity-and-community-inclusion/interfaith-programs-jewish-student-life,Y
+Latinx Student Center,/offices-departments-organizations/equity-and-community-inclusion/latinx-student-center,Y
+About Lca,/college-liberal-creative-arts/about-lca,Y
+About Ethnic Studies,/college-ethnic-studies/about-ethnic-studies,Y
+Aboust Cose,/college-science-and-engineering/aboust-cose,Y
+About Chss,/college-health-and-social-sciences/about-chss,Y
+Lgbtq Student Life,/offices-departments-organizations/equity-and-community-inclusion/lgbtq-student-life,Y
+Interfaith Programs Muslim Student Life,/offices-departments-organizations/equity-and-community-inclusion/interfaith-programs-muslim-student-life,Y
+About,/philosophy/about,Y
+Programs,/philosophy/programs,Y
+Programs Liberal Studies,/offices-departments-organizations/liberal-studies/programs-liberal-studies,Y
+Financial Support,/offices-departments-organizations/basic-needs-center/financial-support,Y
+Food Security,/offices-departments-organizations/basic-needs-center/food-security,Y
+Housing Security,/offices-departments-organizations/basic-needs-center/housing-security,Y
+Hygiene Supplies,/offices-departments-organizations/basic-needs-center/hygiene-supplies,Y
+Basic Needs About Us,/offices-departments-organizations/basic-needs-center/basic-needs-about-us,Y
+Advising Services,/offices-departments-organizations/undergraduate-advising-center/advising-services,Y
+Returning Students Advising Support,/offices-departments-organizations/undergraduate-advising-center/returning-students-advising-support,Y
+Completing Standardized Testing,/completing-standardized-testing,Y
+Choosing Health Profession,/choosing-health-profession,Y
+Living Campus,/offices-departments-organizations/residential-life/living-campus,Y
+Mail And Package Services,/offices-departments-organizations/residential-life/living-campus/mail-and-package-services,Y
+Roommate And Community Living,/offices-departments-organizations/residential-life/living-campus/roommate-and-community-living,Y
+Rights Inclusion And Support,/offices-departments-organizations/residential-life/living-campus/rights-inclusion-and-support,Y
+Adjusting Campus Life,/offices-departments-organizations/residential-life/living-campus/adjusting-campus-life,Y
+About Dean Students,/offices-departments-organizations/division-student-lifedean-students/about-dean-students,Y
+Budget 101,/offices-departments-organizations/budget-administration-and-operations/budget-101,Y
+Budget Governance And Oversight,/offices-departments-organizations/budget-administration-and-operations/budget-governance-and-oversight,Y
+Care And Support,/offices-departments-organizations/division-student-lifedean-students/care-and-support,Y
+Community And Conduct,/offices-departments-organizations/division-student-lifedean-students/community-and-conduct,Y
+Engagement And Belonging,/offices-departments-organizations/division-student-lifedean-students/engagement-and-belonging,Y
+Leadership And Development,/offices-departments-organizations/division-student-lifedean-students/engagement-and-belonging/leadership-and-development,Y
+Hope Crisis Fund,/offices-departments-organizations/division-student-lifedean-students/care-and-support/hope-crisis-fund,Y
+Safe Place,/offices-departments-organizations/division-student-lifedean-students/care-and-support/safe-place,Y
+Case Management,/offices-departments-organizations/division-student-lifedean-students/care-and-support/case-management,Y
+Action Care Team,/offices-departments-organizations/division-student-lifedean-students/community-and-conduct/action-care-team,Y
+Deans Certification,/offices-departments-organizations/division-student-lifedean-students/about-dean-students/deans-certification,Y
+Presidential Scholars,/offices-departments-organizations/student-lifedean-students/presidential-scholars,Y
+Time Place And Manner,/offices-departments-organizations/division-student-lifedean-students/community-and-conduct/time-place-and-manner,Y
+Posthumous Baccalaureate Degree,/offices-departments-organizations/division-student-lifedean-students/programs-and-services/posthumous-baccalaureate-degree,Y
+Transparency And Accountability Our Commitments,/offices-departments-organizations/budget-administration-and-operations/transparency-and-accountability-our-commitments,Y
+Budget Systems,/offices-departments-organizations/budget-administration-and-operations/budget-systems,Y
+Getting Involved,/offices-departments-organizations/residential-life/getting-involved,Y
+About Us,/offices-departments-organizations/student-activities-and-events/about-us,Y
+New Student Orientation,/offices-departments-organizations/student-activities-and-events/new-student-orientation,Y
+Student Clubs And Organizations,/offices-departments-organizations/student-activities-and-events/student-clubs-and-organizations,Y
+Fraternity And Sorority Life,/offices-departments-organizations/student-activities-and-events/fraternity-and-sorority-life,Y
+Host Event,/offices-departments-organizations/student-activities-and-events/host-event,Y
+Gatorfest,/offices-departments-organizations/student-activities-and-events/gatorfest,Y
+Supporting New Students,/offices-departments-organizations/student-activities-and-events/new-student-orientation/supporting-new-students,Y
+Annual Registration,/offices-departments-organizations/student-activities-and-events/student-clubs-and-organizations/annual-registration,Y
+Start New Club,/offices-departments-organizations/student-activities-and-events/student-clubs-and-organizations/start-new-club,Y
+Vendor Program,/offices-departments-organizations/student-activities-and-events/host-event/vendor-program,Y
+About Accounting,/offices-departments-organizations/accounting/about-accounting,Y
+About American Indian Studies,/offices-departments-organizations/american-indian-studies/about-american-indian-studies,Y
+About Anthropology,/offices-departments-organizations/anthropology/about-anthropology,Y
+School Art,/offices-departments-organizations/art/school-art,Y
+About Asian American Studies,/offices-departments-organizations/asian-american-studies/about-asian-american-studies,Y
+Student Code Conduct,/offices-departments-organizations/office-student-conduct/student-code-conduct,Y
+Policies,/offices-departments-organizations/student-conduct/policies,Y
+About Biology,/offices-departments-organizations/biology/about-biology,Y
+About Beca,/offices-departments-organizations/broadcast-and-electronic-communication-arts/about-beca,Y
+About Us,/offices-departments-organizations/office-emergency-services/about-us,Y
+How You Can Prepare,/offices-departments-organizations/office-emergency-services/how-you-can-prepare,Y
+About Chemistry And Biochemistry,/offices-departments-organizations/chemistry-and-biochemistry/about-chemistry-and-biochemistry,Y
+About Cad,/offices-departments-organizations/child-and-adolescent-development/about-cad,Y
+About Cinema,/offices-departments-organizations/cinema/about-cinema,Y
+About Communication Studies,/offices-departments-organizations/communication-studies/about-communication-studies,Y
+About Computer Science,/offices-departments-organizations/computer-science/about-computer-science,Y
+About Counseling,/offices-departments-organizations/counseling/about-counseling,Y
+About Creative Writing,/offices-departments-organizations/creative-writing/about-creative-writing,Y
+What Should I Do Emergency,/offices-departments-organizations/office-emergency-services/how-you-can-prepare/what-should-i-do-emergency,Y
+Active Threat,/offices-departments-organizations/office-emergency-services/how-you-can-prepare/what-should-i-do-emergency/active-threat,Y
+Resources,/offices-departments-organizations/student-conduct/resources,Y
+Procedures,/offices-departments-organizations/student-conduct/procedures,Y
+Student Organizationclub Conduct Process,/offices-departments-organizations/student-conduct/procedures/student-organizationclub-conduct-process,Y
+Student Faqs,/offices-departments-organizations/office-student-conduct/policies/student-faqs,Y
+Building Evacuation,/offices-departments-organizations/office-emergency-services/how-you-can-prepare/what-should-i-do-emergency/building-evacuation,Y
+About Cjs,/offices-departments-organizations/criminal-justice-studies/about-cjs,Y
+Earthquake,/offices-departments-organizations/office-emergency-services/how-you-can-prepare/what-should-i-do-emergency/earthquake,Y
+About Decision Sciences,/offices-departments-organizations/decision-sciences/about-decision-sciences,Y
+About Design,/offices-departments-organizations/design/about-design,Y
+Fire,/offices-departments-organizations/office-emergency-services/how-you-can-prepare/what-should-i-do-emergency/fire,Y
+About Engineering,/offices-departments-organizations/engineering/about-engineering,Y
+About English,/offices-departments-organizations/english-language-and-literature/about-english,Y
+About Sote,/offices-departments-organizations/environment/about-sote,Y
+About Fina,/offices-departments-organizations/family-interiors-nutrition-apparel/about-fina,Y
+About Finance,/offices-departments-organizations/finance/about-finance,Y
+About History,/offices-departments-organizations/history/about-history,Y
+About Htem,/offices-departments-organizations/hospitality/about-htem,Y
+About Hum Cwl,/offices-departments-organizations/humanities-and-comparative-world-literature/about-hum-cwl,Y
+About Information Systems,/offices-departments-organizations/information-systems/about-information-systems,Y
+About International Business,/offices-departments-organizations/international-business/about-international-business,Y
+About Ir,/offices-departments-organizations/international-relations/about-ir,Y
+About Js,/offices-departments-organizations/jewish-studies/about-js,Y
+About Journalism,/offices-departments-organizations/journalism/about-journalism,Y
+About Kinesiology,/offices-departments-organizations/kinesiology/about-kinesiology,Y
+About Labor And Employment Studies,/offices-departments-organizations/labor-and-employment-studies/about-labor-and-employment-studies,Y
+About Latinalatino Studies,/offices-departments-organizations/latinalatino-studies/about-latinalatino-studies,Y
+About Management,/offices-departments-organizations/management/about-management,Y
+About Marketing,/offices-departments-organizations/marketing/about-marketing,Y
+About Mathematics,/offices-departments-organizations/mathematics/about-mathematics,Y
+About Mll,/offices-departments-organizations/modern-languages-and-literatures/about-mll,Y
+Operating Units,/offices-departments-organizations/facilities-services/operating-units,Y
+Hazardous Materials Exposure,/offices-departments-organizations/office-emergency-services/how-you-can-prepare/what-should-i-do-emergency/hazardous-materials-exposure,Y
+About Music,/offices-departments-organizations/music/about-music,Y
+About Nursing,/offices-departments-organizations/nursing/about-nursing,Y
+About Physical Therapy,/offices-departments-organizations/physical-therapy/about-physical-therapy,Y
+About Physics And Astronomy,/offices-departments-organizations/physics-and-astronomy/about-physics-and-astronomy,Y
+About Political Science,/offices-departments-organizations/political-science/about-political-science,Y
+About Psychology,/offices-departments-organizations/psychology/about-psychology,Y
+About Pace,/offices-departments-organizations/public-affairs-and-civic-engagement/about-pace,Y
+About Public Health,/offices-departments-organizations/public-health/about-public-health,Y
+About Rrs,/offices-departments-organizations/race-and-resistance-studies/about-rrs,Y
+About Recreation Parks And Tourism,/offices-departments-organizations/recreation-parks-and-tourism/about-recreation-parks-and-tourism,Y
+Shelter Place,/offices-departments-organizations/office-emergency-services/how-you-can-prepare/what-should-i-do-emergency/shelter-place,Y
+Customer Service Center,/offices-departments-organizations/facilities-services/operating-units/customer-service-center,Y
+About Social Work,/offices-departments-organizations/social-work/about-social-work,Y
+About Sociology And Sexuality Studies,/offices-departments-organizations/sociology-and-sexuality-studies/about-sociology-and-sexuality-studies,Y
+About Theatre And Dance,/offices-departments-organizations/theatre-and-dance/about-theatre-and-dance,Y
+About Women And Gender Studies,/offices-departments-organizations/women-and-gender-studies/about-women-and-gender-studies,Y
+Suspicious Itembomb Threat,/offices-departments-organizations/office-emergency-services/how-you-can-prepare/what-should-i-do-emergency/suspicious-itembomb-threat,Y
+Custodial Services And Waste Management,/offices-departments-organizations/facilities-services/operating-units/custodial-services-and-waste-management,Y
+Utility Disruption,/offices-departments-organizations/office-emergency-services/how-you-can-prepare/what-should-i-do-emergency/utility-disruption,Y
+Wildfire,/offices-departments-organizations/office-emergency-services/how-you-can-prepare/what-should-i-do-emergency/wildfire,Y
+Trainings,/offices-departments-organizations/office-emergency-services/how-you-can-prepare/trainings,Y
+How Sfsu Responds,/offices-departments-organizations/office-emergency-services/how-sfsu-responds,Y
+Building Evacuation Program,/offices-departments-organizations/office-emergency-services/how-sfsu-responds/building-evacuation-program,Y
+Emergency Operations Center,/offices-departments-organizations/office-emergency-services/how-sfsu-responds/emergency-operations-center,Y
+Our Plans,/offices-departments-organizations/office-emergency-services/how-sfsu-responds/our-plans,Y
+Continuity,/offices-departments-organizations/office-emergency-services/how-sfsu-responds/continuity,Y
+Sfsu Alert,/offices-departments-organizations/office-emergency-services/sfsu-alert,Y
+Clery Act,/offices-departments-organizations/office-emergency-services/clery-act,Y
+Service Requests,/offices-departments-organizations/facilities-services/operating-units/customer-service-center/service-requests,Y
+Campus Keys And Building Access Cards,/offices-departments-organizations/facilities-services/operating-units/customer-service-center/campus-keys-and-building-access-cards,Y
+Emergency Updates,/offices-departments-organizations/office-emergency-services/emergency-updates,Y
+Mechanical And Electrical Maintenance,/offices-departments-organizations/facilities-services/operating-units/mechanical-and-electrical-maintenance,Y
+Structural Maintenance,/offices-departments-organizations/facilities-services/operating-units/structural-maintenance,Y
+Campus Keys Faqs,/offices-departments-organizations/facilities-services/operating-units/structural-maintenance/campus-keys-faqs,Y
+Safewalk Services,/offices-departments-organizations/university-police-department/campus-safety/safewalk-services,Y
+Custodial Services And Waste Management Faqs,/offices-departments-organizations/facilities-services/operating-units/custodial-services-and-waste-management/custodial-services-and-waste-management-faqs,Y
+Advising Biology,/offices-departments-organizations/biology/advising-biology,Y
+Grounds,/offices-departments-organizations/facilities-services/operating-units/grounds,Y
+Estuary And Ocean Science Center,/offices-departments-organizations/facilities-services/operating-units/estuary-and-ocean-science-center,Y
+Facilities Business Unit,/offices-departments-organizations/facilities-services/operating-units/facilities-business-unit,Y
+Campus Safety,/offices-departments-organizations/university-police-department/campus-safety,Y
+Crime Prevention Tips,/offices-departments-organizations/university-police-department/campus-safety/crime-prevention-tips,Y
+People Biology,/offices-departments-organizations/biology/people-biology,Y
+Crime Information,/offices-departments-organizations/university-police-department/crime-information,Y
+Active Timely Warning,/offices-departments-organizations/university-police-department/crime-information/active-timely-warning,Y
+Archived Timely Warnings,/offices-departments-organizations/university-police-department/crime-information/archived-timely-warnings,Y
+Active Public Safety Advisory,/offices-departments-organizations/university-police-department/crime-information/active-public-safety-advisory,Y
+Archived Public Safety Advisories,/offices-departments-organizations/university-police-department/crime-information/archived-public-safety-advisories,Y
+Daily Crime And Fire Log,/offices-departments-organizations/university-police-department/crime-information/daily-crime-and-fire-log,Y
+Programs And Training,/offices-departments-organizations/university-police-department/programs-and-training,Y
+Advising Africana Studies,/offices-departments-organizations/africana-studies/advising-africana-studies,Y
+People Africana Studies,/offices-departments-organizations/africana-studies/people-africana-studies,Y
+People Accounting,/offices-departments-organizations/accounting/people-accounting,Y
+Advising American Indian Studies,/offices-departments-organizations/american-indian-studies/advising-american-indian-studies,Y
+People American Indian Studies,/offices-departments-organizations/american-indian-studies/people-american-indian-studies,Y
+Programs American Indian Studies,/offices-departments-organizations/american-indian-studies/programs-american-indian-studies,Y
+Programs Anthropology,/offices-departments-organizations/anthropology/programs-anthropology,Y
+Advising Anthropology,/offices-departments-organizations/anthropology/advising-anthropology,Y
+People Anthropology,/offices-departments-organizations/anthropology/people-anthropology,Y
+Advising Art,/offices-departments-organizations/art/advising-art,Y
+Programs Art,/offices-departments-organizations/art/programs-art,Y
+People Art,/offices-departments-organizations/art/people-art,Y
+Advising Asian American Studies,/offices-departments-organizations/asian-american-studies/advising-asian-american-studies,Y
+Programs Asian American Studies,/offices-departments-organizations/asian-american-studies/programs-asian-american-studies,Y
+People Asian American Studies,/offices-departments-organizations/asian-american-studies/people-asian-american-studies,Y
+Undergraduate Programs,/offices-departments-organizations/biology/undergraduate-programs,Y
+Advising Beca,/offices-departments-organizations/broadcast-and-electronic-communication-arts/advising-beca,Y
+Programs Beca,/offices-departments-organizations/broadcast-and-electronic-communication-arts/programs-beca,Y
+People Beca,/offices-departments-organizations/broadcast-and-electronic-communication-arts/people-beca,Y
+Advising Chemistry And Biochemistry,/offices-departments-organizations/chemistry-and-biochemistry/advising-chemistry-and-biochemistry,Y
+Programs Chemistry And Biochemistry,/offices-departments-organizations/chemistry-and-biochemistry/programs-chemistry-and-biochemistry,Y
+People Chemistry And Biochemistry,/offices-departments-organizations/chemistry-and-biochemistry/people-chemistry-and-biochemistry,Y
+Advising Cad,/offices-departments-organizations/child-and-adolescent-development/advising-cad,Y
+Programs Cad,/offices-departments-organizations/child-and-adolescent-development/programs-cad,Y
+People Cad,/offices-departments-organizations/child-and-adolescent-development/people-cad,Y
+Advising Cinema,/offices-departments-organizations/cinema/advising-cinema,Y
+Programs Cinema,/offices-departments-organizations/cinema/programs-cinema,Y
+People Cinema,/offices-departments-organizations/cinema/people-cinema,Y
+Advising Classics,/offices-departments-organizations/classics/advising-classics,Y
+Programs Classics,/offices-departments-organizations/classics/programs-classics,Y
+People Classics,/offices-departments-organizations/classics/people-classics,Y
+About Eed,/offices-departments-organizations/elementary-education/about-eed,Y
+Programs,/offices-departments-organizations/elementary-education/programs,Y
+People,/offices-departments-organizations/elementary-education/people,Y
+Advising,/offices-departments-organizations/elementary-education/advising,Y
+Resources And Opportunities,/offices-departments-organizations/elementary-education/resources-and-opportunities,Y
+Giving,/offices-departments-organizations/elementary-education/giving,Y
+About,/offices-departments-organizations/secondary-education/about,Y
+People,/offices-departments-organizations/secondary-education/people,Y
+Programs,/offices-departments-organizations/secondary-education/programs,Y
+Advising,/offices-departments-organizations/secondary-education/advising,Y
+Resources And Opportunities,/offices-departments-organizations/secondary-education/resources-and-opportunities,Y
+Giving,/offices-departments-organizations/secondary-education/giving,Y
+About,/offices-departments-organizations/equity-leadership-studies-and-instructional-technologies/about,Y
+People,/offices-departments-organizations/equity-leadership-studies-and-instructional-technologies/people,Y
+Programs,/offices-departments-organizations/equity-leadership-studies-and-instructional-technologies/programs,Y
+Advising,/offices-departments-organizations/equity-leadership-studies-and-instructional-technologies/advising,Y
+Resources And Opportunities,/offices-departments-organizations/equity-leadership-studies-and-instructional-technologies/resources-and-opportunities,Y
+Alumni News,/offices-departments-organizations/equity-leadership-studies-and-instructional-technologies/people/alumni-news,Y
+Giving,/offices-departments-organizations/equity-leadership-studies-and-instructional-technologies/giving,Y
+About,/offices-departments-organizations/speech-language-and-hearing-sciences/about,Y
+People,/offices-departments-organizations/speech-language-and-hearing-sciences/people,Y
+Programs,/offices-departments-organizations/speech-language-and-hearing-sciences/programs,Y
+Advising Communication Studies,/offices-departments-organizations/communication-studies/advising-communication-studies,Y
+Advising,/offices-departments-organizations/speech-language-and-hearing-sciences/advising,Y
+Programs Communication Studies,/offices-departments-organizations/communication-studies/programs-communication-studies,Y
+Resources And Opportunities,/offices-departments-organizations/speech-language-and-hearing-sciences/resources-and-opportunities,Y
+Research And Specializations,/offices-departments-organizations/speech-language-and-hearing-sciences/research-and-specializations,Y
+People Communication Studies,/offices-departments-organizations/communication-studies/people-communication-studies,Y
+Slhs Clinic,/offices-departments-organizations/speech-language-and-hearing-sciences/slhs-clinic,Y
+Accreditation,/offices-departments-organizations/speech-language-and-hearing-sciences/accreditation,Y
+Advising Computer Science,/offices-departments-organizations/computer-science/advising-computer-science,Y
+Giving,/offices-departments-organizations/speech-language-and-hearing-sciences/giving,Y
+Programs Computer Science,/offices-departments-organizations/computer-science/programs-computer-science,Y
+About,/offices-departments-organizations/edd-educational-leadership/about,Y
+People Computer Science,/offices-departments-organizations/computer-science/people-computer-science,Y
+People,/offices-departments-organizations/edd-educational-leadership/people,Y
+Programs,/offices-departments-organizations/edd-educational-leadership/programs,Y
+Current Students,/offices-departments-organizations/edd-educational-leadership/current-students,Y
+Resources And Opportunities,/offices-departments-organizations/edd-educational-leadership/resources-and-opportunities,Y
+Giving,/offices-departments-organizations/edd-educational-leadership/giving,Y
+Adivising Counseling,/offices-departments-organizations/counseling/adivising-counseling,Y
+Programs Counseling,/offices-departments-organizations/counseling/programs-counseling,Y
+People Counciling,/offices-departments-organizations/counseling/people-counciling,Y
+Advising Creative Writing,/offices-departments-organizations/creative-writing/advising-creative-writing,Y
+Programs Creative Writing,/offices-departments-organizations/creative-writing/programs-creative-writing,Y
+People Creative Writing,/offices-departments-organizations/creative-writing/people-creative-writing,Y
+Advising Cjs,/offices-departments-organizations/criminal-justice-studies/advising-cjs,Y
+Programs Cjs,/offices-departments-organizations/criminal-justice-studies/programs-cjs,Y
+People Cjs,/offices-departments-organizations/criminal-justice-studies/people-cjs,Y
+Advising Decision Sciences,/offices-departments-organizations/decision-sciences/advising-decision-sciences,Y
+Programs Decision Sciences,/offices-departments-organizations/decision-sciences/programs-decision-sciences,Y
+People Decision Sciences,/offices-departments-organizations/decision-sciences/people-decision-sciences,Y
+Advising Design,/offices-departments-organizations/design/advising-design,Y
+Programs Design,/offices-departments-organizations/design/programs-design,Y
+People Design,/offices-departments-organizations/design/people-design,Y
+About Economics,/offices-departments-organizations/economics/about-economics,Y
+College Business Fellowships,/offices-departments-organizations/fellowships-office-program/find-fellowship-opportunities/college-business-fellowships,Y
+Advising Economics,/offices-departments-organizations/economics/advising-economics,Y
+People Economics,/offices-departments-organizations/economics/people-economics,Y
+Advising Engineering,/offices-departments-organizations/engineering/advising-engineering,Y
+Programs Engineering,/offices-departments-organizations/engineering/programs-engineering,Y
+People Engineering,/offices-departments-organizations/engineering/people-engineering,Y
+Advising English,/offices-departments-organizations/english-language-and-literature/advising-english,Y
+Programs English,/offices-departments-organizations/english-language-and-literature/programs-english,Y
+People English,/offices-departments-organizations/english-language-and-literature/people-english,Y
+Advising Environment,/offices-departments-organizations/environment/advising-environment,Y
+Undergraduate Programs Environment,/offices-departments-organizations/environment/undergraduate-programs-environment,Y
+People Environment,/offices-departments-organizations/environment/people-environment,Y
+Advising Fina,/offices-departments-organizations/family-interiors-nutrition-apparel/advising-fina,Y
+Programs Fina,/offices-departments-organizations/family-interiors-nutrition-apparel/programs-fina,Y
+People Fina,/offices-departments-organizations/family-interiors-nutrition-apparel/people-fina,Y
+Advising Finance,/offices-departments-organizations/finance/advising-finance,Y
+Programs Finance,/offices-departments-organizations/finance/programs-finance,Y
+People Finance,/offices-departments-organizations/finance/people-finance,Y
+Advising History,/offices-departments-organizations/history/advising-history,Y
+Programs History,/offices-departments-organizations/history/programs-history,Y
+People History,/offices-departments-organizations/history/people-history,Y
+Advising Htem,/offices-departments-organizations/hospitality/advising-htem,Y
+People Htem,/offices-departments-organizations/hospitality/people-htem,Y
+College Education Fellowships,/offices-departments-organizations/fellowships-office-program/find-fellowship-opportunities/college-education-fellowships,Y
+College Ethnic Studies Fellowships,/offices-departments-organizations/fellowships-office-program/find-fellowship-opportunities/college-ethnic-studies-fellowships,Y
+Advising Hum Cwl,/offices-departments-organizations/humanities-and-comparative-world-literature/advising-hum-cwl,Y
+Programs Hum Cwl,/offices-departments-organizations/humanities-and-comparative-world-literature/programs-hum-cwl,Y
+People Hum Cwl,/offices-departments-organizations/humanities-and-comparative-world-literature/people-hum-cwl,Y
+Advising Information Systems,/offices-departments-organizations/information-systems/advising-information-systems,Y
+Programs Information Systems,/offices-departments-organizations/information-systems/programs-information-systems,Y
+People Information Systems,/offices-departments-organizations/information-systems/people-information-systems,Y
+Advising International Business,/offices-departments-organizations/international-business/advising-international-business,Y
+Programs International Business,/offices-departments-organizations/international-business/programs-international-business,Y
+People International Business,/offices-departments-organizations/international-business/people-international-business,Y
+Advising International Relations,/offices-departments-organizations/international-relations/advising-international-relations,Y
+Programs Ir,/offices-departments-organizations/international-relations/programs-ir,Y
+College Health And Social Sciences Fellowships,/offices-departments-organizations/fellowships-office-program/find-fellowship-opportunities/college-health-and-social-sciences-fellowships,Y
+People International Relations,/offices-departments-organizations/international-relations/people-international-relations,Y
+Advising Jewish Studies,/offices-departments-organizations/jewish-studies/advising-jewish-studies,Y
+Programs Jewish Studies,/offices-departments-organizations/jewish-studies/programs-jewish-studies,Y
+People Jewish Studies,/offices-departments-organizations/jewish-studies/people-jewish-studies,Y
+Advising Journalism,/offices-departments-organizations/journalism/advising-journalism,Y
+Programs Journalism,/offices-departments-organizations/journalism/programs-journalism,Y
+People Journalism,/offices-departments-organizations/journalism/people-journalism,Y
+College Liberal And Creative Arts Fellowships,/offices-departments-organizations/fellowships-office-program/find-fellowship-opportunities/college-liberal-and-creative-arts-fellowships,Y
+Services,/offices-departments-organizations/university-police-department/services,Y
+College Science And Engineering Fellowships,/offices-departments-organizations/fellowships-office-program/find-fellowship-opportunities/college-science-and-engineering-fellowships,Y
+Transparency,/offices-departments-organizations/university-police-department/transparency,Y
+Police Reports,/offices-departments-organizations/university-police-department/police-reports,Y
+Advising Kinesiology,/offices-departments-organizations/kinesiology/advising-kinesiology,Y
+Programs Kinesiology,/offices-departments-organizations/kinesiology/programs-kinesiology,Y
+People Kinesiology,/offices-departments-organizations/kinesiology/people-kinesiology,Y
+Advising Labor And Employment Studies,/offices-departments-organizations/labor-and-employment-studies/advising-labor-and-employment-studies,Y
+Programs Labor And Employment Studies,/offices-departments-organizations/labor-and-employment-studies/programs-labor-and-employment-studies,Y
+People Labor And Employment Studies,/offices-departments-organizations/labor-and-employment-studies/people-labor-and-employment-studies,Y
+Advising Latinalatino Studies,/offices-departments-organizations/latinalatino-studies/advising-latinalatino-studies,Y
+Programs Latinalatino Studies,/offices-departments-organizations/latinalatino-studies/programs-latinalatino-studies,Y
+People Latinalatino Studies,/offices-departments-organizations/latinalatino-studies/people-latinalatino-studies,Y
+Advising Liberal Studies,/offices-departments-organizations/liberal-studies/advising-liberal-studies,Y
+People Liberal Studies,/offices-departments-organizations/liberal-studies/people-liberal-studies,Y
+Advising Management,/offices-departments-organizations/management/advising-management,Y
+Programs Management,/offices-departments-organizations/management/programs-management,Y
+People Management,/offices-departments-organizations/management/people-management,Y
+Advising Marketing,/offices-departments-organizations/marketing/advising-marketing,Y
+Programs Marketing,/offices-departments-organizations/marketing/programs-marketing,Y
+People Marketing,/offices-departments-organizations/marketing/people-marketing,Y
+Advising Math,/offices-departments-organizations/mathematics/advising-math,Y
+Programs Undergraduate,/offices-departments-organizations/mathematics/programs-undergraduate,Y
+People Math,/offices-departments-organizations/mathematics/people-math,Y
+Advising Mll,/offices-departments-organizations/modern-languages-and-literatures/advising-mll,Y
+Programs Mll,/offices-departments-organizations/modern-languages-and-literatures/programs-mll,Y
+People Mll,/offices-departments-organizations/modern-languages-and-literatures/people-mll,Y
+Anonymous Tip Reporting,/offices-departments-organizations/university-police-department/anonymous-tip-reporting,Y
+Advising Music,/offices-departments-organizations/music/advising-music,Y
+Programs Music,/offices-departments-organizations/music/programs-music,Y
+People Music,/offices-departments-organizations/music/people-music,Y
+Advising Nursing,/offices-departments-organizations/nursing/advising-nursing,Y
+Programs Nursing,/offices-departments-organizations/nursing/programs-nursing,Y
+People Nursing,/offices-departments-organizations/nursing/people-nursing,Y
+Advising,/philosophy/advising,Y
+People,/philosophy/people,Y
+Advising Physical Therapy,/offices-departments-organizations/physical-therapy/advising-physical-therapy,Y
+Programs Physical Therapy,/offices-departments-organizations/physical-therapy/programs-physical-therapy,Y
+People Physical Therapy,/offices-departments-organizations/physical-therapy/people-physical-therapy,Y
+Advising Physics And Astronomy,/offices-departments-organizations/physics-and-astronomy/advising-physics-and-astronomy,Y
+Feedback And Complaints,/offices-departments-organizations/university-police-department/feedback-and-complaints,Y
+Programs Undergraduate,/offices-departments-organizations/physics-and-astronomy/programs-undergraduate,Y
+People Physics And Astronomy,/offices-departments-organizations/physics-and-astronomy/people-physics-and-astronomy,Y
+Advising Political Science,/offices-departments-organizations/political-science/advising-political-science,Y
+Programs Political Science,/offices-departments-organizations/political-science/programs-political-science,Y
+People Political Science,/offices-departments-organizations/political-science/people-political-science,Y
+Advising Psychology,/offices-departments-organizations/psychology/advising-psychology,Y
+Programs Psychology,/offices-departments-organizations/psychology/programs-psychology,Y
+People Psychology,/offices-departments-organizations/psychology/people-psychology,Y
+Advising Pace,/offices-departments-organizations/public-affairs-and-civic-engagement/advising-pace,Y
+Programs Pace,/offices-departments-organizations/public-affairs-and-civic-engagement/programs-pace,Y
+People Pace,/offices-departments-organizations/public-affairs-and-civic-engagement/people-pace,Y
+Advising Public Health,/offices-departments-organizations/public-health/advising-public-health,Y
+Programs Public Health,/offices-departments-organizations/public-health/programs-public-health,Y
+People Public Health,/offices-departments-organizations/public-health/people-public-health,Y
+Advising Rrs,/offices-departments-organizations/race-and-resistance-studies/advising-rrs,Y
+Programs Rrs,/offices-departments-organizations/race-and-resistance-studies/programs-rrs,Y
+People Rrs,/offices-departments-organizations/race-and-resistance-studies/people-rrs,Y
+Advising Rpt,/offices-departments-organizations/recreation-parks-and-tourism/advising-rpt,Y
+Programs Rpt,/offices-departments-organizations/recreation-parks-and-tourism/programs-rpt,Y
+People Rpt,/offices-departments-organizations/recreation-parks-and-tourism/people-rpt,Y
+Advising Social Work,/offices-departments-organizations/social-work/advising-social-work,Y
+Programs Social Work,/offices-departments-organizations/social-work/programs-social-work,Y
+People Social Work,/offices-departments-organizations/social-work/people-social-work,Y
+Advising Sss,/offices-departments-organizations/sociology-and-sexuality-studies/advising-sss,Y
+Programs Sss,/offices-departments-organizations/sociology-and-sexuality-studies/programs-sss,Y
+People Sss,/offices-departments-organizations/sociology-and-sexuality-studies/people-sss,Y
+Advising Theatre And Dance,/offices-departments-organizations/theatre-and-dance/advising-theatre-and-dance,Y
+Programs Theatre And Dance,/offices-departments-organizations/theatre-and-dance/programs-theatre-and-dance,Y
+People Theatre And Dance,/offices-departments-organizations/theatre-and-dance/people-theatre-and-dance,Y
+Advising Wgs,/offices-departments-organizations/women-and-gender-studies/advising-wgs,Y
+Programs Wgs,/offices-departments-organizations/women-and-gender-studies/programs-wgs,Y
+People Wgs,/offices-departments-organizations/women-and-gender-studies/people-wgs,Y
+Careers,/offices-departments-organizations/university-police-department/careers,Y
+Resources And Opportunities,/philosophy/resources-and-opportunities,Y
+Resources And Opportunities Accounting,/offices-departments-organizations/accounting/resources-and-opportunities-accounting,Y
+Resources And Opportunities Africana Studies,/offices-departments-organizations/africana-studies/resources-and-opportunities-africana-studies,Y
+Resources And Opportunities American Indian Studies,/offices-departments-organizations/american-indian-studies/resources-and-opportunities-american-indian-studies,Y
+Ba Special Major,/offices-departments-organizations/undergraduate-advising-center/advising-resources/ba-special-major,Y
+Resources And Opportunities Anthropology,/offices-departments-organizations/anthropology/resources-and-opportunities-anthropology,Y
+School Art Resources And Opportunities,/offices-departments-organizations/art/school-art-resources-and-opportunities,Y
+Resources And Opportunities Asian American Studies,/offices-departments-organizations/asian-american-studies/resources-and-opportunities-asian-american-studies,Y
+Resources And Opportunities Biology,/offices-departments-organizations/biology/resources-and-opportunities-biology,Y
+Resources And Opportunities Broadcast And Electronic Communication Arts Department,/offices-departments-organizations/broadcast-and-electronic-communication-arts/resources-and-opportunities-broadcast-and-electronic-communication-arts-department,Y
+Resources And Opportunities Chemistry And Biochemistry,/offices-departments-organizations/chemistry-and-biochemistry/resources-and-opportunities-chemistry-and-biochemistry,Y
+Resources And Opportunities Cad,/offices-departments-organizations/child-and-adolescent-development/resources-and-opportunities-cad,Y
+Resources And Opportunities Cinema,/offices-departments-organizations/cinema/resources-and-opportunities-cinema,Y
+Resources And Opportunities Classics,/offices-departments-organizations/classics/resources-and-opportunities-classics,Y
+Department Communication Studies Resources And Opportunities,/offices-departments-organizations/communication-studies/department-communication-studies-resources-and-opportunities,Y
+Academic Notice Support,/offices-departments-organizations/undergraduate-advising-center/advising-resources/academic-notice-support,Y
+Resources And Opportunities Counseling,/offices-departments-organizations/counseling/resources-and-opportunities-counseling,Y
+Department Creative Writing Resources And Opportunities,/offices-departments-organizations/creative-writing/department-creative-writing-resources-and-opportunities,Y
+Resources And Opportunities Cjs,/offices-departments-organizations/criminal-justice-studies/resources-and-opportunities-cjs,Y
+Resources And Opportunities Decision Sciences,/offices-departments-organizations/decision-sciences/resources-and-opportunities-decision-sciences,Y
+Resources And Opportunities Design,/offices-departments-organizations/design/resources-and-opportunities-design,Y
+Resources And Opportunities Economics,/offices-departments-organizations/economics/resources-and-opportunities-economics,Y
+Resources And Opportunities Engineering,/offices-departments-organizations/engineering/resources-and-opportunities-engineering,Y
+English Language And Literature Department Resources And Opportunities,/offices-departments-organizations/english-language-and-literature/english-language-and-literature-department-resources-and-opportunities,Y
+Resources And Opportunities Environment 0,/offices-departments-organizations/environment/resources-and-opportunities-environment-0,Y
+Resources And Opportunities Fina,/offices-departments-organizations/family-interiors-nutrition-apparel/resources-and-opportunities-fina,Y
+Resources And Opportunities Finance,/offices-departments-organizations/finance/resources-and-opportunities-finance,Y
+Department History Resources And Opportunities,/offices-departments-organizations/history/department-history-resources-and-opportunities,Y
+Resources And Opportunities Htem,/offices-departments-organizations/hospitality/resources-and-opportunities-htem,Y
+Resources And Opportunities Hum Cwl,/offices-departments-organizations/humanities-and-comparative-world-literature/resources-and-opportunities-hum-cwl,Y
+Resources And Opportunities Information Systems,/offices-departments-organizations/information-systems/resources-and-opportunities-information-systems,Y
+Class Enrollment Tools,/offices-departments-organizations/undergraduate-advising-center/advising-resources/orientation-advising-and-registration-resources/class-enrollment-tools,Y
+Resources And Opportunities International Business,/offices-departments-organizations/international-business/resources-and-opportunities-international-business,Y
+Department International Relations Resources And Opportunities,/offices-departments-organizations/international-relations/department-international-relations-resources-and-opportunities,Y
+Department Jewish Studies Resources And Opportunities,/offices-departments-organizations/jewish-studies/department-jewish-studies-resources-and-opportunities,Y
+Ournalism Department Resources And Opportunities,/offices-departments-organizations/journalism/ournalism-department-resources-and-opportunities,Y
+Resources And Opportunities Kinesiology,/offices-departments-organizations/kinesiology/resources-and-opportunities-kinesiology,Y
+Resources And Opportunities Labor And Employment Studies,/offices-departments-organizations/labor-and-employment-studies/resources-and-opportunities-labor-and-employment-studies,Y
+Resources And Opportunities Latinalatino Studies,/offices-departments-organizations/latinalatino-studies/resources-and-opportunities-latinalatino-studies,Y
+School Liberal Studies Resources And Opportunities,/offices-departments-organizations/liberal-studies/school-liberal-studies-resources-and-opportunities,Y
+Resources And Opportunities Management,/offices-departments-organizations/management/resources-and-opportunities-management,Y
+Resources And Opportunities Marketing,/offices-departments-organizations/marketing/resources-and-opportunities-marketing,Y
+Resources And Opportunities Math,/offices-departments-organizations/mathematics/resources-and-opportunities-math,Y
+Resources And Opportunities Mll,/offices-departments-organizations/modern-languages-and-literatures/resources-and-opportunities-mll,Y
+Resources And Opportunities Music,/offices-departments-organizations/music/resources-and-opportunities-music,Y
+Resources And Opportunities Nursing,/offices-departments-organizations/nursing/resources-and-opportunities-nursing,Y
+Resources And Opportunities Physical Therapy,/offices-departments-organizations/physical-therapy/resources-and-opportunities-physical-therapy,Y
+Resources And Opportunities Physics And Astronomy,/offices-departments-organizations/physics-and-astronomy/resources-and-opportunities-physics-and-astronomy,Y
+Resources And Opportunities Political Science,/offices-departments-organizations/political-science/resources-and-opportunities-political-science,Y
+Resources And Opportunities Psychology,/offices-departments-organizations/psychology/resources-and-opportunities-psychology,Y
+Resources And Opportunities Pace,/offices-departments-organizations/public-affairs-and-civic-engagement/resources-and-opportunities-pace,Y
+About Us,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/about-us,Y
+Announcements,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/announcements,Y
+Anti Oppression,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/anti-oppression,Y
+Faculty Development,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/faculty-development,Y
+Resources,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/resources,Y
+Initiatives,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/initiatives,Y
+Resources And Opportunities Public Health,/offices-departments-organizations/public-health/resources-and-opportunities-public-health,Y
+Resources And Opportunities Rrs,/offices-departments-organizations/race-and-resistance-studies/resources-and-opportunities-rrs,Y
+Resources And Opportunities Social Work,/offices-departments-organizations/social-work/resources-and-opportunities-social-work,Y
+Resources And Opportunities Sss,/offices-departments-organizations/sociology-and-sexuality-studies/resources-and-opportunities-sss,Y
+Resources And Opportunities Theatre And Dance,/offices-departments-organizations/theatre-and-dance/resources-and-opportunities-theatre-and-dance,Y
+Resources And Opportunities Wgs,/offices-departments-organizations/women-and-gender-studies/resources-and-opportunities-wgs,Y
+Teaching Awards,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/announcements/teaching-awards,Y
+Leadership,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/about-us/leadership,Y
+Faculty Directors,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/about-us/faculty-directors,Y
+Faculty Fellows Life,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/about-us/faculty-fellows-life,Y
+Asian Asian American And Pacific Islander Solidarity,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/anti-oppression/asian-asian-american-and-pacific-islander-solidarity,Y
+Undergraduate Pathways,/graduate-college-education/programs/undergraduate-pathways,Y
+Anti Racist Resources,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/anti-oppression/anti-racist-resources,Y
+Black Lives Matter Solidarity Statement,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/anti-oppression/black-lives-matter-solidarity-statement,Y
+Disability Solidarity,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/anti-oppression/disability-solidarity,Y
+Latinx Solidarity,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/anti-oppression/latinx-solidarity,Y
+Dalit And Caste Oppressed Communities Solidarity,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/anti-oppression/dalit-and-caste-oppressed-communities-solidarity,Y
+Teaching Support Context Israel Hamas War,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/anti-oppression/teaching-support-context-israel-hamas-war,Y
+Itep,/graduate-college-education/programs-gcoe/undergraduate-pathways-gcoe/itep,Y
+Courses And Programs,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/faculty-development/courses-and-programs,Y
+Consultations,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/faculty-development/consultations,Y
+Teaching Generative Ai,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/faculty-development/teaching-generative-ai,Y
+Targeting Critical Courses Equity,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/initiatives/targeting-critical-courses-equity,Y
+Conversations About Challenging Moments,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/resources/conversations-about-challenging-moments,Y
+Learning Modes,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/resources/learning-modes,Y
+University Accounting Services,/offices-departments-organizations/financial-services/university-accounting-services,Y
+Year End Deadlines,/offices-departments-organizations/financial-services/university-accounting-services/year-end-deadlines,Y
+Journal Entry Request,/offices-departments-organizations/financial-services/university-accounting-services/journal-entry-request,Y
+Policies And Procedures,/offices-departments-organizations/financial-services/university-accounting-services/policies-and-procedures,Y
+Accounting Forms And Documents,/offices-departments-organizations/financial-services/university-accounting-services/accounting-forms-and-documents,Y
+Advisory Board,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/about-us/advisory-board,Y
+Cost Recovery Fund Transfer Request,/offices-departments-organizations/financial-services/university-accounting-services/accounting-forms-and-documents/cost-recovery-fund-transfer-request,Y
+Interagency Financial Transaction Ift Request,/offices-departments-organizations/financial-services/university-accounting-services/accounting-forms-and-documents/interagency-financial-transaction-ift-request,Y
+Stop Payment And Check Replacement,/offices-departments-organizations/financial-services/university-accounting-services/accounting-forms-and-documents/stop-payment-and-check-replacement,Y
+Petty Cash Verification,/offices-departments-organizations/financial-services/university-accounting-services/accounting-forms-and-documents/petty-cash-verification,Y
+Scholarship Award Request,/offices-departments-organizations/financial-services/university-accounting-services/accounting-forms-and-documents/scholarship-award-request,Y
+Small Grant Budget Request,/offices-departments-organizations/financial-services/university-accounting-services/accounting-forms-and-documents/small-grant-budget-request,Y
+Trust Fund Agreement,/offices-departments-organizations/financial-services/university-accounting-services/accounting-forms-and-documents/trust-fund-agreement,Y
+Wire Transfer,/offices-departments-organizations/financial-services/university-accounting-services/accounting-forms-and-documents/wire-transfer,Y
+Account Usage And Chartfield Request,/offices-departments-organizations/financial-services/university-accounting-services/accounting-forms-and-documents/account-usage-and-chartfield-request,Y
+Accounts Payable,/offices-departments-organizations/financial-services/accounts-payable,Y
+Ceetl Circles Newsletter,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/announcements/ceetl-circles-newsletter,Y
+Business Reimbursement,/offices-departments-organizations/financial-services/accounts-payable/business-reimbursement,Y
+Hospitality Services,/offices-departments-organizations/financial-services/accounts-payable/hospitality-services,Y
+Payment Services,/offices-departments-organizations/financial-services/accounts-payable/payment-services,Y
+Procurement Card,/offices-departments-organizations/financial-services/accounts-payable/procurement-card,Y
+Travel,/offices-departments-organizations/financial-services/accounts-payable/travel,Y
+Advising,/offices-departments-organizations/special-education/advising,Y
+Travel Card,/offices-departments-organizations/financial-services/accounts-payable/travel-card,Y
+Fiscal Services,/offices-departments-organizations/financial-services/fiscal-services,Y
+Onecard,/offices-departments-organizations/financial-services/onecard,Y
+Add And Check Value,/offices-departments-organizations/financial-services/onecard/add-and-check-value,Y
+Gator Pass,/offices-departments-organizations/financial-services/onecard/gator-pass,Y
+Onecard Faqs,/offices-departments-organizations/financial-services/onecard/onecard-faqs,Y
+Merchants And Services,/offices-departments-organizations/financial-services/onecard/gator-pass/merchants-and-services,Y
+Lost Or Stolen Card,/offices-departments-organizations/financial-services/onecard/onecard-faqs/lost-or-stolen-card,Y
+Photo Submission,/offices-departments-organizations/financial-services/onecard/onecard-faqs/photo-submission,Y
+Resources Graduate Students,/philosophy/programs/resources-graduate-students,Y
+Tax Services,/offices-departments-organizations/financial-services/tax-services,Y
+Us Tax Information Nonresident Aliens,/offices-departments-organizations/financial-services/tax-services/us-tax-information-nonresident-aliens,Y
+Funding Ma Program,/philosophy/programs/funding-ma-program,Y
+Credential Programs,/graduate-college-education/programs/credential-programs,Y
+Masters And Graduate Certificate Programs,/graduate-college-education/programs/masters-and-graduate-certificate-programs,Y
+Doctoral Programs,/graduate-college-education/programs/doctoral-programs,Y
+Departments Lca,/college-liberal-creative-arts/departments-lca,Y
+Research And Community Lca,/college-liberal-creative-arts/research-and-community-lca,Y
+Students Lca,/college-liberal-creative-arts/students-lca,Y
+Faculty And Staff Lca,/college-liberal-creative-arts/faculty-and-staff-lca,Y
+Contact Lca,/college-liberal-creative-arts/contact-lca,Y
+Tax Faqs,/offices-departments-organizations/financial-services/tax-services/tax-faqs,Y
+University Business Income Taxes Ubit,/offices-departments-organizations/financial-services/tax-services/university-business-income-taxes-ubit,Y
+Tax Publications Forms And Other Resources,/offices-departments-organizations/financial-services/tax-services/tax-publications-forms-and-other-resources,Y
+Resources And Trainings,/offices-departments-organizations/financial-services/university-accounting-services/resources-and-trainings,Y
+Learning Spaces Lca,/college-liberal-creative-arts/about-lca/learning-spaces-lca,Y
+Alumni Lca,/college-liberal-creative-arts/about-lca/alumni-lca,Y
+Lca Live,/college-liberal-creative-arts/about-lca/lca-live,Y
+Units,/offices-departments-organizations/administration-and-finance/units,Y
+Audit Services,/offices-departments-organizations/administration-and-finance/departments/audit-services,Y
+Scholarships Lca,/college-liberal-creative-arts/students-lca/scholarships-lca,Y
+College Undergraduate Research Experience Lca,/college-liberal-creative-arts/students-lca/college-undergraduate-research-experience-lca,Y
+Student Clubs And Groups Lca,/college-liberal-creative-arts/students-lca/student-clubs-and-groups-lca,Y
+Ai Fast Challenge Grant,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/initiatives/ai-fast-challenge-grant,Y
+Csu Ai Educational Innovations Challenge Award,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/initiatives/csu-ai-educational-innovations-challenge-award,Y
+Custom Gpts,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/faculty-development/teaching-generative-ai/custom-gpts,Y
+Real Estate Development,/offices-departments-organizations/administration-and-finance/departments/real-estate-development,Y
+Risk And Safety Services,/offices-departments-organizations/administration-and-finance/units/risk-and-safety-services,Y
+Campus Governance,/offices-departments-organizations/administration-and-finance/campus-governance,Y
+Departments Ethnic Studies,/college-ethnic-studies/departments-ethnic-studies,Y
+Committees,/offices-departments-organizations/administration-and-finance/committees,Y
+Programs Ethnic Studies,/college-ethnic-studies/programs-ethnic-studies,Y
+Advising Ethnic Studies,/college-ethnic-studies/advising-ethnic-studies,Y
+University Budget Committee,/offices-departments-organizations/administration-and-finance/committees/university-budget-committee,Y
+Leadership,/offices-departments-organizations/administration-and-finance/leadership,Y
+Leadership Ethnic Studies,/college-ethnic-studies/about-ethnic-studies/leadership-ethnic-studies,Y
+Shared Principles Ethnic Studies,/college-ethnic-studies/about-ethnic-studies/shared-principles-ethnic-studies,Y
+Csu Council Ethnic Studies,/college-ethnic-studies/about-ethnic-studies/csu-council-ethnic-studies,Y
+Contact Ethnic Studies,/college-ethnic-studies/contact-ethnic-studies,Y
+Signage And Tabling Campus,/offices-departments-organizations/enterprise-risk-management-erm/signage-and-tabling-campus,Y
+Funding And Scholarships Ethnic Studies,/college-ethnic-studies/students-ethnic-studies/funding-and-scholarships-ethnic-studies,Y
+Students Ethnic Studies,/college-ethnic-studies/students-ethnic-studies,Y
+Student Travel Award Ethnic Studies,/college-ethnic-studies/students-ethnic-studies/student-travel-award-ethnic-studies,Y
+Ergonomics,/offices-departments-organizations/enterprise-risk-management-erm/ergonomics,Y
+Vehicle Accidents,/offices-departments-organizations/environment-health-and-safety/vehicle-accidents,Y
+Projects And Events Ethnic Studies,/college-ethnic-studies/projects-and-events-ethnic-studies,Y
+Release Liability,/offices-departments-organizations/enterprise-risk-management-erm/release-liability,Y
+Newsletters Ethnic Studies,/college-ethnic-studies/newsletters-ethnic-studies,Y
+Departments Chss,/college-health-and-social-sciences/departments-chss,Y
+Students Chss,/college-health-and-social-sciences/students-chss,Y
+Centers And Institutes Chss,/college-health-and-social-sciences/centers-and-institutes-chss,Y
+Faculty And Staff Chss,/college-health-and-social-sciences/faculty-and-staff-chss,Y
+People Chss,/college-health-and-social-sciences/about-chss/people-chss,Y
+Contact Chss,/college-health-and-social-sciences/contact-chss,Y
+Departments Cose,/college-science-and-engineering/departments-cose,Y
+Centers And Research Cose,/college-science-and-engineering/centers-and-research-cose,Y
+Students Cose,/college-science-and-engineering/students-cose,Y
+Faculty And Staff Cose,/college-science-and-engineering/faculty-and-staff-cose,Y
+Contact Cose,/college-science-and-engineering/contact-cose,Y
+Student Resources Lfcob,/lam-family-college-business/student-resources-lfcob,Y
+Contact Lfcob,/lam-family-college-business/contact-lfcob,Y
+Insurance Programs,/offices-departments-organizations/enterprise-risk-management-erm/insurance-programs,Y
+Special Event Liability Insurance,/offices-departments-organizations/enterprise-risk-management-erm/insurance-programs/special-event-liability-insurance,Y
+Youth Protection Program,/offices-departments-organizations/enterprise-risk-management-erm/youth-protection-program,Y
+Protecting Youth Virtual Settings,/offices-departments-organizations/enterprise-risk-management-erm/youth-protection-program/protecting-youth-virtual-settings,Y
+Apply Elementary Education,/offices-departments-organizations/elementary-education/programs/apply-elementary-education,Y
+How File Claim,/offices-departments-organizations/enterprise-risk-management-erm/how-file-claim,Y
+Single Subject Credential Intern Program,/offices-departments-organizations/secondary-education/programs/single-subject-credential-intern-program,Y
+Single Subject Credential Program Policies,/offices-departments-organizations/secondary-education/resources-and-opportunities/single-subject-credential-program-policies,Y
+Alerts And Notifications,/offices-departments-organizations/facilities-services/alerts-and-notifications,Y
+Reporting,/offices-departments-organizations/civil-rights-and-title-ix/reporting,Y
+Support And Resources,/offices-departments-organizations/civil-rights-and-title-ix/support-and-resources,Y
+Policy And Procedures,/offices-departments-organizations/civil-rights-and-title-ix/policy-and-procedures,Y
+Education And Prevention,/offices-departments-organizations/office-civil-rights-and-title-ix/education-and-prevention,Y
+Fleet Services,/offices-departments-organizations/facilities-services/operating-units/fleet-services,Y
+Fleet Program Policies And Procedures,/offices-departments-organizations/facilities-services/operating-units/fleet-services/fleet-program-policies-and-procedures,Y
+Pregnant Employees And Students,/offices-departments-organizations/office-civil-rights-and-title-ix/support-and-resources/pregnant-employees-and-students,Y
+Students Dependent Children,/offices-departments-organizations/office-civil-rights-and-title-ix/support-and-resources/students-dependent-children,Y
+Building Coordinators,/offices-departments-organizations/facilities-services/building-coordinators,Y
+What We Do,/offices-departments-organizations/academic-technology/what-we-do,Y
+Get Help,/offices-departments-organizations/academic-technology/get-help,Y
+Students,/offices-departments-organizations/academic-technology/students,Y
+Laptop Checkout,/offices-departments-organizations/academic-technology/students/laptop-checkout,Y
+Learning Technologies,/offices-departments-organizations/academic-technology/what-we-do/learning-technologies,Y
+It And Desktop Support,/offices-departments-organizations/academic-technology/what-we-do/it-and-desktop-support,Y
+Classrooms And Computer Labs,/offices-departments-organizations/academic-technology/what-we-do/classrooms-and-computer-labs,Y
+Digital Media Studio And Makerspace,/offices-departments-organizations/academic-technology/digital-media-studio-and-makerspace,Y
+Training,/offices-departments-organizations/academic-technology/training,Y
+Affordable Learning,/offices-departments-organizations/academic-technology/teaching-learning-and-innovation/affordable-learning,Y
+Student Evaluations Teaching Effectiveness,/offices-departments-organizations/academic-technology/student-evaluations-teaching-effectiveness,Y
+Sete Policies And Procedures,/offices-departments-organizations/academic-technology/student-evaluations-teaching-effectiveness/sete-policies-and-procedures,Y
+Sete Portal Guide,/offices-departments-organizations/academic-technology/student-evaluations-teaching-effectiveness/sete-portal-guide,Y
+Teaching Learning And Innovation,/offices-departments-organizations/academic-technology/teaching-learning-and-innovation,Y
+Tuition And Fees Breakdown,/offices-departments-organizations/bursar/tuition-and-fees-breakdown,Y
+Payment Due Dates,/offices-departments-organizations/bursar/payment-due-dates,Y
+Refunds,/offices-departments-organizations/bursar/refunds,Y
+1098 T Tax Information,/offices-departments-organizations/bursar/1098-t-tax-information,Y
+Bursar Resources,/offices-departments-organizations/bursar/bursar-resources,Y
+Parking Permits,/offices-departments-organizations/parking-and-transportation/parking-permits,Y
+Paybyphone,/offices-departments-organizations/parking-and-transportation/paybyphone,Y
+Enforcement And Citations,/offices-departments-organizations/parking-and-transportation/enforcement-and-citations,Y
+Transportation,/offices-departments-organizations/parking-and-transportation/transportation,Y
+Visitors And Maps,/offices-departments-organizations/parking-and-transportation/visitors-and-maps,Y
+Parking And Transportation Employee Programs,/offices-departments-organizations/parking-and-transportation/parking-and-transportation-employee-programs,Y
+Sustainability,/offices-departments-organizations/parking-and-transportation/sustainability,Y
+About Csu Gis Specialty Center,/offices-departments-organizations/gis-specialty-center/about-csu-gis-specialty-center,Y
+Gis Specialty Center Annual Meetings,/offices-departments-organizations/gis-specialty-center/gis-specialty-center-annual-meetings,Y
+Csu Drone Use Policy,/offices-departments-organizations/gis-specialty-center/csu-drone-use-policy,Y
+Geographic Information Systems Gis,/offices-departments-organizations/gis-specialty-center/about-csu-gis-specialty-center/geographic-information-systems-gis,Y
+Software Available Your Campus,/offices-departments-organizations/gis-specialty-center/software-available-your-campus,Y
+Conferences Workshops And Trainings,/offices-departments-organizations/gis-specialty-center/conferences-workshops-and-trainings,Y
+Student Parking Permits,/offices-departments-organizations/parking-and-transportation/parking-permits/student-parking-permits,Y
+Employee Parking Permits,/offices-departments-organizations/parking-and-transportation/parking-permits/employee-parking-permits,Y
+California Residency,/admission-aid/tuition-fees/california-residency,Y
+Resources Students,/offices-departments-organizations/institute-civic-and-community-engagement/resources-students,Y
+Willie L Brown Jr Fellowship Program,/offices-departments-organizations/institute-civic-and-community-engagement/program-and-initiatives/willie-l-brown-jr-fellowship-program,Y
+Willie L Brown Jr Fellows,/offices-departments-organizations/institute-civic-and-community-engagement/resources-students/willie-l-brown-jr-fellowship-program/willie-l-brown-jr-fellows,Y
+Resources Faculty And Staff,/offices-departments-organizations/institute-civic-and-community-engagement/resources-faculty-and-staff,Y
+Community Engaged Scholarship,/offices-departments-organizations/institute-civic-and-community-engagement/resources-faculty-and-staff/community-engaged-scholarship,Y
+Call Service Grants,/offices-departments-organizations/institute-civic-and-community-engagement/resources-faculty-and-staff/community-engaged-scholarship/call-service-grants,Y
+Partner Us,/offices-departments-organizations/institute-civic-and-community-engagement/partner-us,Y
+Working Students,/offices-departments-organizations/institute-civic-and-community-engagement/partner-us/working-students,Y
+Working Faculty,/offices-departments-organizations/institute-civic-and-community-engagement/partner-us/working-faculty,Y
+Program And Initiatives,/offices-departments-organizations/institute-civic-and-community-engagement/program-and-initiatives,Y
+Sfsu Ulink,/offices-departments-organizations/institute-civic-and-community-engagement/sfsu-ulink,Y
+Adobe Sign,/offices-departments-organizations/quality-assurance/adobe-sign,Y
+Terms Guide,/offices-departments-organizations/quality-assurance/adobe-sign/terms-guide,Y
+Sensitive Data Policy,/offices-departments-organizations/administration-and-finance/departments/audit-services/policy-management-and-development/campuswide-policies/sensitive-data-policy,Y
+Support Biology,/offices-departments-organizations/biology/support-biology,Y
+Change Management,/offices-departments-organizations/quality-assurance/change-management,Y
+Parking Services Requests,/offices-departments-organizations/parking-and-transportation/parking-permits/parking-services-requests,Y
+Students Slhs Department,/offices-departments-organizations/speech-language-and-hearing-sciences/about/students-slhs-department,Y
+Applying Slhs,/offices-departments-organizations/speech-language-and-hearing-sciences/applying-slhs,Y
+Process Improvement,/offices-departments-organizations/quality-assurance/process-improvement,Y
+Public Records Requests And Subpoenas,/offices-departments-organizations/quality-assurance/public-records-requests-and-subpoenas,Y
+Policy Management And Development,/offices-departments-organizations/administration-and-finance/departments/audit-services/policy-management-and-development,Y
+Campuswide Policies,/offices-departments-organizations/administration-and-finance/departments/audit-services/policy-management-and-development/campuswide-policies,Y
+University Executive Directives,/offices-departments-organizations/administration-and-finance/departments/audit-services/policy-management-and-development/university-executive-directives,Y
+Drafts Under Review,/offices-departments-organizations/administration-and-finance/departments/audit-services/policy-management-and-development/drafts-under-review,Y
+Policy Development And Approval,/offices-departments-organizations/administration-and-finance/departments/audit-services/policy-management-and-development/policy-development-and-approval,Y
+Direct Paymentlow Value Purchase,/offices-departments-organizations/administration-and-finance/departments/audit-services/policy-management-and-development/campuswide-policies/direct-paymentlow-value-purchase,Y
+Climate Action Plan,/offices-departments-organizations/office-sustainability/climate-action-plan,Y
+How We Commute,/offices-departments-organizations/office-sustainability/climate-action-plan/how-we-commute,Y
+How We Build,/offices-departments-organizations/office-sustainability/climate-action-plan/how-we-build,Y
+Campus Wireless Wi Fi,/offices-departments-organizations/information-technology-services/campus-wireless-wi-fi,Y
+Sfsu Account Help,/offices-departments-organizations/information-technology-services/sfsu-account-help,Y
+How We Collaborate,/offices-departments-organizations/office-sustainability/climate-action-plan/how-we-collaborate,Y
+How We Learn,/offices-departments-organizations/office-sustainability/climate-action-plan/how-we-learn,Y
+Faculty Affairs Open Positions,/offices-departments-organizations/faculty-affairs-and-professional-development/faculty-affairs-open-positions,Y
+New Faculty,/offices-departments-organizations/faculty-affairs-and-professional-development/new-faculty,Y
+How We Power,/offices-departments-organizations/office-sustainability/climate-action-plan/how-we-power,Y
+How We Operate,/offices-departments-organizations/office-sustainability/climate-action-plan/how-we-operate,Y
+New Faculty Get Started,/offices-departments-organizations/faculty-affairs-and-professional-development/new-faculty/new-faculty-get-started,Y
+Arabic Program Mll,/offices-departments-organizations/modern-languages-and-literatures/programs-mll/arabic-program-mll,Y
+How We Invest,/offices-departments-organizations/office-sustainability/climate-action-plan/how-we-invest,Y
+Chinese Program Mll,/offices-departments-organizations/modern-languages-and-literatures/programs-mll/chinese-program-mll,Y
+Refilling Your Water Bottle,/offices-departments-organizations/office-sustainability/climate-action-plan/how-we-operate/refilling-your-water-bottle,Y
+Current Faculty,/offices-departments-organizations/faculty-affairs-and-professional-development/current-faculty,Y
+Sustainability Initiatives,/offices-departments-organizations/office-sustainability/sustainability-initiatives,Y
+Take Action And Climate Careers,/offices-departments-organizations/office-sustainability/take-action-and-climate-careers,Y
+French Program Mll,/offices-departments-organizations/modern-languages-and-literatures/programs-mll/french-program-mll,Y
+Faculty Awards,/offices-departments-organizations/faculty-affairs-and-professional-development/faculty-awards,Y
+German Program Mll,/offices-departments-organizations/modern-languages-and-literatures/programs-mll/german-program-mll,Y
+Italian Program Mll,/offices-departments-organizations/modern-languages-and-literatures/programs-mll/italian-program-mll,Y
+Japanese Program Mll,/offices-departments-organizations/modern-languages-and-literatures/programs-mll/japanese-program-mll,Y
+Persian And Iranian Studies Program Mll,/offices-departments-organizations/modern-languages-and-literatures/programs-mll/persian-and-iranian-studies-program-mll,Y
+Russian Program Mll,/offices-departments-organizations/modern-languages-and-literatures/programs-mll/russian-program-mll,Y
+Spanish Program Mll,/offices-departments-organizations/modern-languages-and-literatures/programs-mll/spanish-program-mll,Y
+Grant Development,/offices-departments-organizations/research-and-sponsored-programs/grant-development,Y
+Proposal Preparation And Submission,/offices-departments-organizations/research-and-sponsored-programs/proposal-preparation-and-submission,Y
+Award Management,/offices-departments-organizations/research-and-sponsored-programs/award-management,Y
+Research Integrity And Compliance,/offices-departments-organizations/research-and-sponsored-programs/research-integrity-and-compliance,Y
+Student Research Sf State Create,/offices-departments-organizations/research-and-sponsored-programs/student-research-sf-state-create,Y
+Centers And Institutes,/offices-departments-organizations/research-and-sponsored-programs/centers-and-institutes,Y
+Grants Management System,/offices-departments-organizations/research-and-sponsored-programs/grants-management-system,Y
+Retention Tenure And Promotion,/offices-departments-organizations/faculty-affairs-and-professional-development/retention-tenure-and-promotion,Y
+Rtp Criteria,/offices-departments-organizations/faculty-affairs-and-professional-development/retention-tenure-and-promotion/rtp-criteria,Y
+Rtp Review Process,/offices-departments-organizations/faculty-affairs-and-professional-development/retention-tenure-and-promotion/rtp-review-process,Y
+Ewpaf,/offices-departments-organizations/faculty-affairs-and-professional-development/retention-tenure-and-promotion/ewpaf,Y
+Professional Development,/offices-departments-organizations/faculty-affairs-and-professional-development/professional-development,Y
+National Center Faculty Development And Diversity,/offices-departments-organizations/faculty-affairs-and-professional-development/professional-development/national-center-faculty-development-and-diversity,Y
+Research Scholarship And Creative Activities,/offices-departments-organizations/faculty-affairs-and-professional-development/professional-development/research-scholarship-and-creative-activities,Y
+Leave Withwithout Pay,/offices-departments-organizations/faculty-affairs-and-professional-development/professional-development/leave-withwithout-pay,Y
+Faculty Funding,/offices-departments-organizations/faculty-affairs-and-professional-development/professional-development/faculty-funding,Y
+Faculty Retirement,/offices-departments-organizations/faculty-affairs-and-professional-development/faculty-retirement,Y
+Faculty Related Career Resources,/offices-departments-organizations/faculty-affairs-and-professional-development/faculty-related-career-resources,Y
+Appointment Employment Types,/offices-departments-organizations/faculty-affairs-and-professional-development/faculty-related-career-resources/appointment-employment-types,Y
+Additional Employment Faculty,/offices-departments-organizations/faculty-affairs-and-professional-development/faculty-related-career-resources/additional-employment-faculty,Y
+Ai Training,/offices-departments-organizations/generative-ai/ai-training,Y
+Ai Literacy Education Program,/offices-departments-organizations/generative-ai/ai-training/ai-literacy-education-program,Y
+Ai Tools,/offices-departments-organizations/generative-ai-sfsu/ai-tools,Y
+Ai Students,/offices-departments-organizations/generative-ai/ai-students,Y
+Ai Faculty,/offices-departments-organizations/generative-ai-sfsu/ai-faculty,Y
+Ai Staff,/offices-departments-organizations/generative-ai-sfsu/ai-staff,Y
+Ai Latest Highlights,/offices-departments-organizations/generative-ai/ai-latest-highlights,Y
+Award Setup,/offices-departments-organizations/research-and-sponsored-programs/award-management/award-setup,Y
+Grant Fund Expenditure,/offices-departments-organizations/research-and-sponsored-programs/award-management/grant-fund-expenditure,Y
+Closeout Procedure,/offices-departments-organizations/research-and-sponsored-programs/award-management/closeout-procedure,Y
+Orsp Human Resources,/offices-departments-organizations/research-and-sponsored-programs/award-management/orsp-human-resources,Y
+Indirect Cost Reports,/offices-departments-organizations/research-and-sponsored-programs/award-management/indirect-cost-reports,Y
+Animal Research Iacuc,/offices-departments-organizations/research-and-sponsored-programs/research-integrity-and-compliance/animal-research-iacuc,Y
+Human Subjects Research Irb,/offices-departments-organizations/research-and-sponsored-programs/research-integrity-and-compliance/human-subjects-research-irb,Y
+Uncrewed Aircraft Vehicle Drone,/offices-departments-organizations/research-and-sponsored-programs/research-integrity-and-compliance/uncrewed-aircraft-vehicle-drone,Y
+Graduate Programs,/offices-departments-organizations/biology/graduate-programs,Y
+Student Research Opportunities,/offices-departments-organizations/research-and-sponsored-programs/student-research-sf-state-create/student-research-opportunities,Y
+Promoting Student Research,/offices-departments-organizations/research-and-sponsored-programs/student-research-sf-state-create/promoting-student-research,Y
+Student Research Mentorship,/offices-departments-organizations/research-and-sponsored-programs/student-research-sf-state-create/student-research-mentorship,Y
+Research Faculty,/offices-departments-organizations/research-and-sponsored-programs/student-research-sf-state-create/research-faculty,Y
+Research Alumni And Employers,/offices-departments-organizations/research-and-sponsored-programs/student-research-sf-state-create/research-alumni-and-employers,Y
+Resources And Opportunities Computer Science,/offices-departments-organizations/computer-science/resources-and-opportunities-computer-science,Y
+Alli Chat,/offices-departments-organizations/enrollment-management/alli-chat,Y
+Strategic Enrollment Management Plan,/offices-departments-organizations/enrollment-management/strategic-enrollment-management-plan,Y
+Procurement,/offices-departments-organizations/procurement-and-support-services/procurement,Y
+Property Office,/offices-departments-organizations/procurement-and-support-services/property-office,Y
+Shipping And Receiving,/offices-departments-organizations/procurement-and-support-services/shipping-and-receiving,Y
+Mail Services,/offices-departments-organizations/procurement-and-support-services/mail-services,Y
+Eop History,/offices-departments-organizations/educational-opportunity-and-pathway-programs/eop-history,Y
+Project Aac All,/offices-departments-organizations/speech-language-and-hearing-sciences/research-and-specializations/project-aac-all,Y
+Services Students,/offices-departments-organizations/tutoring-and-academic-support-center/services-students,Y
+Eop Summer Bridge,/offices-departments-organizations/educational-opportunity-and-pathway-programs/eop-summer-bridge,Y
+Tutoring Jobs And Opportunities,/offices-departments-organizations/tutoring-and-academic-support-center/tutoring-jobs-and-opportunities,Y
+Resources Facultystaff,/offices-departments-organizations/tutoring-and-academic-support-center/resources-facultystaff,Y
+Augmentative And Alternative Communication Studies,/offices-departments-organizations/speech-language-and-hearing-sciences/research-and-specializations/augmentative-and-alternative-communication-studies,Y
+Culturally Responsive Aac,/offices-departments-organizations/speech-language-and-hearing-sciences/research-and-specializations/culturally-responsive-aac,Y
+Aac Research And Innovation,/offices-departments-organizations/speech-language-and-hearing-sciences/research-and-specializations/aac-research-and-innovation,Y
+Eop Scholarhips,/offices-departments-organizations/educational-opportunity-and-pathway-programs/eop-scholarhips,Y
+Academic Counseling,/offices-departments-organizations/educational-opportunity-and-pathway-programs/academic-counseling,Y
+Learning Support,/offices-departments-organizations/educational-opportunity-and-pathway-programs/learning-support,Y
+Peer Mentor Program,/offices-departments-organizations/educational-opportunity-and-pathway-programs/peer-mentor-program,Y
+Help Support Eop,/offices-departments-organizations/educational-opportunity-and-pathway-programs/help-support-eop,Y
+Eop Alumni,/offices-departments-organizations/educational-opportunity-and-pathway-programs/eop-alumni,Y
+School Year Core Bilingue,/offices-departments-organizations/speech-language-and-hearing-sciences/research-and-specializations/school-year-core-bilingue,Y
+Project Ascend,/offices-departments-organizations/speech-language-and-hearing-sciences/research-and-specializations/project-ascend,Y
+Tutoring Handouts,/offices-departments-organizations/tutoring-and-academic-support-center/services-students/tutoring-handouts,Y
+Additional Tutoring,/offices-departments-organizations/tutoring-and-academic-support-center/services-students/additional-tutoring,Y
+Student Leadership Opportunities,/offices-departments-organizations/gator-health-and-well-being/learn-about-us/student-leadership-opportunities,Y
+Tutoring Scheduling,/offices-departments-organizations/tutoring-and-academic-support-center/tutoring-scheduling,Y
+About Tasc,/offices-departments-organizations/tutoring-and-academic-support-center/about-tasc,Y
+Get Started Doie,/offices-departments-organizations/division-international-education/get-started-doie,Y
+F 1 International Students,/offices-departments-organizations/division-international-education/f-1-international-students,Y
+J 1 Exchange Visitors,/offices-departments-organizations/division-international-education/j-1-exchange-visitors,Y
+Doie Partners,/offices-departments-organizations/international-education/doie-partners,Y
+F 1 Resources,/offices-departments-organizations/international-education/f-1-resources,Y
+International Education Exchange Council Ieec,/offices-departments-organizations/international-education/international-education-exchange-council-ieec,Y
+Health Education Team,/offices-departments-organizations/gator-health-and-well-being/learn-about-us/health-education-team,Y
+Leadership,/offices-departments-organizations/gator-health-and-well-being/learn-about-us/leadership,Y
+Counseling And Mental Health Services Team,/offices-departments-organizations/gator-health-and-well-being/learn-about-us/counseling-and-mental-health-services-team,Y
+Medical Health Services Team,/offices-departments-organizations/gator-health-and-well-being/learn-about-us/medical-health-services-team,Y
+Maintaining Status,/offices-departments-organizations/division-international-education/f-1-international-students/maintaining-status,Y
+F 1 Enrollment,/offices-departments-organizations/division-international-education/f-1-international-students/f-1-enrollment,Y
+Undergraduate Advising Manual,/offices-departments-organizations/speech-language-and-hearing-sciences/programs/undergraduate-advising-manual,Y
+Graduate Advising Manual,/offices-departments-organizations/speech-language-and-hearing-sciences/programs/graduate-advising-manual,Y
+Frequently Asked Questions,/offices-departments-organizations/speech-language-and-hearing-sciences/programs/frequently-asked-questions,Y
+Computer Science Education Research,/offices-departments-organizations/computer-science/research-computer-science/computer-science-education-research,Y
+I 20 Information,/offices-departments-organizations/division-international-education/f-1-international-students/i-20-information,Y
+F 1 Transfer Inout,/offices-departments-organizations/division-international-education/f-1-international-students/f-1-transfer-inout,Y
+Change F 1 Status,/offices-departments-organizations/division-international-education/f-1-international-students/change-f-1-status,Y
+How Support,/offices-departments-organizations/guardian-scholars-program/how-support,Y
+Student Team,/offices-departments-organizations/gator-health-and-wellbeing/learn-about-us/student-team,Y
+Orientation Leaders,/offices-departments-organizations/student-activities-and-events/new-student-orientation/orientation-leaders,Y
+Adding F 2 Dependents,/offices-departments-organizations/division-international-education/f-1-international-students/adding-f-2-dependents,Y
+Completing F 1 Study,/offices-departments-organizations/division-international-education/f-1-international-students/completing-f-1-study,Y
+Dates And Deadlines,/offices-departments-organizations/registrars-office/dates-and-deadlines,Y
+International Recruiting Agents,/offices-departments-organizations/division-international-education/doie-partners/international-recruiting-agents,Y
+Student Reflections,/offices-departments-organizations/edd-educational-leadership/current-students/student-reflections,Y
+Workshop Resources And Recordings,/workshop-resources-and-recordings,Y
+Nursing Pathways,/nursing-pathways,Y
+Resources And Opportunities Rpt,/offices-departments-organizations/recreation-parks-and-tourism/resources-and-opportunities-rpt,Y
+Graduate Programs Environment,/offices-departments-organizations/environment/graduate-programs-environment,Y
+J 1 Visiting Scholars,/offices-departments-organizations/division-international-education/j-1-exchange-visitors/j-1-visiting-scholars,Y
+J 1 Academic Training,/offices-departments-organizations/division-international-education/j-1-exchange-visitors/j-1-academic-training,Y
+About Olli,/offices-departments-organizations/osher-lifelong-learning-institute/about-olli,Y
+Membership Olli,/offices-departments-organizations/osher-lifelong-learning-institute/membership-olli,Y
+Courses Olli,/offices-departments-organizations/osher-lifelong-learning-institute/courses-olli,Y
+Program Calendar Olli,/offices-departments-organizations/osher-lifelong-learning-institute/program-calendar-olli,Y
+Interest Groups Olli,/offices-departments-organizations/osher-lifelong-learning-institute/interest-groups-olli,Y
+Student Guides,/offices-departments-organizations/registrars-office/student-guides,Y
+Giving Olli,/offices-departments-organizations/osher-lifelong-learning-institute/giving-olli,Y
+Faq Olli,/offices-departments-organizations/osher-lifelong-learning-institute/faq-olli,Y
+Programs Graduate,/programs-graduate,Y
+Programs Graduate,/offices-departments-organizations/mathematics/programs-graduate,Y
+Ieec Committees,/offices-departments-organizations/division-international-education/international-education-exchange-council-ieec/ieec-committees,Y
+Ieec Language Exchange,/offices-departments-organizations/division-international-education/international-education-exchange-council-ieec/ieec-language-exchange,Y
+Ieec Country Ambassadors,/offices-departments-organizations/division-international-education/international-education-exchange-council-ieec/ieec-country-ambassadors,Y
+Faculty And Staff Forms And Guides,/offices-departments-organizations/registrars-office/faculty-and-staff-forms-and-guides,Y
+Forms And Policies,/offices-departments-organizations/registrars-office/forms-and-policies,Y
+Transcripts,/offices-departments-organizations/registrars-office/transcripts,Y
+Research Biology,/offices-departments-organizations/biology/research-biology,Y
+Facilities Biology,/offices-departments-organizations/biology/facilities-biology,Y
+Qualifying Exam,/offices-departments-organizations/edd-educational-leadership/resources-and-opportunities/qualifying-exam,Y
+F 1 And J 1 Employment,/offices-departments-organizations/international-education/f-1-resources/f-1-and-j-1-employment,Y
+International Students Health Insurance,/offices-departments-organizations/division-international-education/doie-resources/international-students-health-insurance,Y
+Living San Francisco International Student,/offices-departments-organizations/international-education/f-1-resources/living-san-francisco-international-student,Y
+Eddl Cohort 19,/offices-departments-organizations/edd-educational-leadership/current-students/eddl-cohort-19,Y
+Graduation,/offices-departments-organizations/registrars-office/graduation,Y
+Doie Student Travel,/offices-departments-organizations/international-education/f-1-resources/doie-student-travel,Y
+Doie Optional Practical Training,/offices-departments-organizations/division-international-education/doie-resources/f-1-and-j-1-employment/doie-optional-practical-training,Y
+Giving Social Work,/offices-departments-organizations/social-work/giving-social-work,Y
+Stem Opt Extension,/offices-departments-organizations/division-international-education/doie-resources/f-1-and-j-1-employment/stem-opt-extension,Y
+Doie Economic Hardship,/offices-departments-organizations/division-international-education/doie-resources/f-1-and-j-1-employment/doie-economic-hardship,Y
+Doie Special Student Relief,/offices-departments-organizations/division-international-education/doie-resources/f-1-and-j-1-employment/doie-special-student-relief,Y
+Doie Volunteering And Unpaid Internship,/offices-departments-organizations/division-international-education/doie-resources/f-1-and-j-1-employment/doie-volunteering-and-unpaid-internship,Y
+Doie Social Security Number,/offices-departments-organizations/division-international-education/doie-resources/f-1-and-j-1-employment/doie-social-security-number,Y
+Prospective International Students,/offices-departments-organizations/division-international-education/get-started-doie/prospective-international-students,Y
+Pre Arrival Checklist,/offices-departments-organizations/division-international-education/get-started-doie/pre-arrival-checklist,Y
+Current International Students,/offices-departments-organizations/division-international-education/get-started-doie/current-international-students,Y
+Dropping And Withdrawing,/offices-departments-organizations/registrars-office/student-guides/dropping-and-withdrawing,Y
+New International Students,/offices-departments-organizations/division-international-education/get-started-doie/new-international-students,Y
+Financial Aid Disbursement,/offices-departments-organizations/office-student-financial-aid/financial-aid-disbursement,Y
+Returning Students,/offices-departments-organizations/registrars-office/student-guides/returning-students,Y
+Change Major Or Minor,/offices-departments-organizations/registrars-office/student-guides/change-major-or-minor,Y
+Find Your Program Abroad,/offices-departments-organizations/study-abroad/find-your-program-abroad,Y
+Abroad Academic Advising,/offices-departments-organizations/study-abroad/find-your-program-abroad/abroad-academic-advising,Y
+Study Abroad Application Help,/apply-study-abroad/study-abroad-application-help,Y
+Get Support Study Abroad,/offices-departments-organizations/study-abroad/get-support-study-abroad,Y
+Study Abroad Financial Planning,/offices-departments-organizations/study-abroad/study-abroad-financial-planning,Y
+Study Abroad Budget Workshop,/offices-departments-organizations/study-abroad/study-abroad-financial-planning/study-abroad-budget-workshop,Y
+Study Abroad Scholarships,/offices-departments-organizations/study-abroad/study-abroad-financial-planning/study-abroad-scholarships,Y
+Gilman Workshops,/offices-departments-organizations/study-abroad/study-abroad-financial-planning/gilman-workshops,Y
+Prepare Travel Abroad,/offices-departments-organizations/study-abroad/prepare-travel-abroad,Y
+Return Abroad,/offices-departments-organizations/study-abroad/return-abroad,Y
+Study Abroad Resources,/offices-departments-organizations/study-abroad/study-abroad-resources,Y
+Cost Attendance,/offices-departments-organizations/office-student-financial-aid/cost-attendance,Y
+Types Financial Aid,/offices-departments-organizations/financial-aid/types-financial-aid,Y
+Grants,/offices-departments-organizations/financial-aid/types-financial-aid/grants,Y
+Csu Fully Online And Coursematch,/offices-departments-organizations/registrars-office/student-guides/csu-fully-online-and-coursematch,Y
+Loans,/offices-departments-organizations/financial-aid/types-financial-aid/loans,Y
+Scholarships,/offices-departments-organizations/financial-aid/types-financial-aid/scholarships,Y
+Work Programs,/offices-departments-organizations/financial-aid/types-financial-aid/work-programs,Y
+Academic Senate And Committee Rosters,/offices-departments-organizations/academic-senate/academic-senate-and-committee-rosters,Y
+Academic Senate Roster,/offices-departments-organizations/academic-senate/academic-senate-and-committee-rosters/academic-senate-roster,Y
+Academic Senate Committee Rosters,/offices-departments-organizations/academic-senate/academic-senate-and-committee-rosters/academic-senate-committee-rosters,Y
+Academic Senate Academic Policies Committee,/academic-senate-academic-policies-committee,Y
+Academic Senate Campus Curriculum Committee,/academic-senate-campus-curriculum-committee,Y
+Academic Affairs Provost Amy Sueyoshi,/offices-departments-organizations/academic-affairs-and-office-provost/academic-affairs-provost-amy-sueyoshi,Y
+Academic Affairs Resources And Support,/offices-departments-organizations/academic-affairs-and-office-provost/academic-affairs-resources-and-support,Y
+Academic Senate Educational Policies Council,/academic-senate-educational-policies-council,Y
+Academic Senate Faculty Affairs Committee,/academic-senate-faculty-affairs-committee,Y
+Academic Senate Strategic Issues Committee,/academic-senate-strategic-issues-committee,Y
+Academic Senate Student Affairs Committee,/academic-senate-student-affairs-committee,Y
+Academic Senate Academic Program Assessment Committee,/academic-senate-academic-program-assessment-committee,Y
+Academic Senate Academic Freedom Committee,/academic-senate-academic-freedom-committee,Y
+Academic Senate Academic Program Review Committee,/academic-senate-academic-program-review-committee,Y
+Academic Senate All University Committee Disability,/academic-senate-all-university-committee-disability,Y
+Academic Senate All University Committee International Programs,/academic-senate-all-university-committee-international-programs,Y
+Academic Senate Athletic Advisory Board,/academic-senate-athletic-advisory-board,Y
+Academic Senate Baccalaureate Requirements Committee,/academic-senate-baccalaureate-requirements-committee,Y
+Academic Senate Baccalaureate Requirements Certification Committee,/academic-senate-baccalaureate-requirements-certification-committee,Y
+Academic Senate Baccalaureate Requirements Assessment Committee,/academic-senate-baccalaureate-requirements-assessment-committee,Y
+Academic Senate Board Appeals And Review,/academic-senate-board-appeals-and-review,Y
+Academic Senate Center Equity And Excellence Teaching And Learning Advisory Board,/academic-senate-center-equity-and-excellence-teaching-and-learning-advisory-board,Y
+Academic Senate Enrollment Management Committee,/academic-senate-enrollment-management-committee,Y
+Academic Senate Exceptional Assigned Time Awards Committee,/academic-senate-exceptional-assigned-time-awards-committee,Y
+Academic Senate Faculty And Staff Awards Committee,/academic-senate-faculty-and-staff-awards-committee,Y
+Academic Senate Fellowship Committee,/academic-senate-fellowship-committee,Y
+Academic Senate First Year Experience Committee,/academic-senate-first-year-experience-committee,Y
+Academic Senate Graduate Council,/academic-senate-graduate-council,Y
+Academic Senate Honorary Degree Committee,/academic-senate-honorary-degree-committee,Y
+Academic Senate Institutional Review Committee Irc,/academic-senate-institutional-review-committee-irc,Y
+Research Computer Science,/offices-departments-organizations/computer-science/research-computer-science,Y
+Academic Senate Library Advisory Committee,/academic-senate-library-advisory-committee,Y
+Academic Senate Online Education Committee,/academic-senate-online-education-committee,Y
+Academic Senate Professional Development Council,/academic-senate-professional-development-council,Y
+Academic Senate University Advancement Activities Advisory Committee,/academic-senate-university-advancement-activities-advisory-committee,Y
+Academic Senate University Committee Written English Proficiency,/academic-senate-university-committee-written-english-proficiency,Y
+Academic Senate University Interdisciplinary Council,/academic-senate-university-interdisciplinary-council,Y
+Academic Senate University Research Scholarship And Creative Activities Council,/academic-senate-university-research-scholarship-and-creative-activities-council,Y
+Academic Senate University Sabbatical Committee,/academic-senate-university-sabbatical-committee,Y
+Academic Senate University Tenure And Promotion Committee,/academic-senate-university-tenure-and-promotion-committee,Y
+Academic Senate Committee Protection Human Subjects,/academic-senate-committee-protection-human-subjects,Y
+Academic Senate Senate Schedule,/offices-departments-organizations/academic-senate/academic-senate-senate-schedule,Y
+Academic Senate Distinguished Awards,/offices-departments-organizations/academic-senate/academic-senate-distinguished-awards,Y
+Advanced Computational Technology Research,/offices-departments-organizations/computer-science/research-computer-science/advanced-computational-technology-research,Y
+Cybersecurity Research,/offices-departments-organizations/computer-science/research-computer-science/cybersecurity-research,Y
+Artificial Intelligencemachine Learning Research,/offices-departments-organizations/computer-science/research-computer-science/artificial-intelligencemachine-learning-research,Y
+Data Perceptualization And User Experience Research,/offices-departments-organizations/computer-science/research-computer-science/data-perceptualization-and-user-experience-research,Y
+Dissertations,/offices-departments-organizations/edd-educational-leadership/current-students/dissertations,Y
+Recognition Ceremonies,/offices-departments-organizations/edd-educational-leadership/current-students/recognition-ceremonies,Y
+University Advancement,/offices-departments-organizations/university-advancement/university-advancement,Y
+Advancement Services And Operations,/offices-departments-organizations/university-advancement/advancement-services-and-operations,Y
+Special Enrollment Programs,/offices-departments-organizations/registrars-office/student-guides/special-enrollment-programs,Y
+Report Summer Units Financial Aid,/offices-departments-organizations/office-student-financial-aid/disbursement/report-summer-units-financial-aid,Y
+Giving American Indian Studies,/offices-departments-organizations/american-indian-studies/giving-american-indian-studies,Y
+Track Your Financial Aid Disbursements,/offices-departments-organizations/office-student-financial-aid/disbursement/track-your-financial-aid-disbursements,Y
+Financial Aid Policies,/offices-departments-organizations/office-student-financial-aid/financial-aid-policies,Y
+Office Student Financial Aid Resources,/offices-departments-organizations/financial-aid/office-student-financial-aid-resources,Y
+Mural American Indian Studies,/offices-departments-organizations/american-indian-studies/about-american-indian-studies/mural-american-indian-studies,Y
+Land Acknowledgement American Indian Studies,/offices-departments-organizations/american-indian-studies/about-american-indian-studies/land-acknowledgement-american-indian-studies,Y
+Mission Statement Asian American Studies,/offices-departments-organizations/asian-american-studies/about-asian-american-studies/mission-statement-asian-american-studies,Y
+Giving Asian American Studies,/offices-departments-organizations/asian-american-studies/giving-asian-american-studies,Y
+Message Chair,/offices-departments-organizations/latinalatino-studies/about-latinalatino-studies/message-chair,Y
+Statement Student Center Name,/offices-departments-organizations/latinalatino-studies/about-latinalatino-studies/statement-student-center-name,Y
+Daca Statement Latinalatino Studies,/offices-departments-organizations/latinalatino-studies/about-latinalatino-studies/daca-statement-latinalatino-studies,Y
+Rrs Initiatives,/offices-departments-organizations/race-and-resistance-studies/rrs-initiatives,Y
+About,/offices-departments-organizations/university-advancement/university-advancement/about,Y
+Academic Affairs People,/offices-departments-organizations/academic-affairs-and-office-provost/academic-affairs-people,Y
+Academic Affairs Initiatives And Priorities,/offices-departments-organizations/academic-affairs-and-office-provost/academic-affairs-initiatives-and-priorities,Y
+Academic Affairs Instructional Related Activities Fees,/offices-departments-organizations/academic-affairs-and-office-provost/academic-affairs-resources-and-support/academic-affairs-instructional-related-activities-fees,Y
+Academic Affairs Ira Student Travel,/offices-departments-organizations/academic-affairs-and-office-provost/academic-affairs-resources-and-support/academic-affairs-ira-student-travel,Y
+Branded Tools And Templates,/offices-departments-organizations/strategic-marketing-and-communications/branded-tools-and-templates,Y
+How Order Stationery,/offices-departments-organizations/strategic-marketing-and-communications/branded-tools-and-templates/how-order-stationery,Y
+Email Signatures,/offices-departments-organizations/strategic-marketing-and-communications/branded-tools-and-templates/email-signatures,Y
+Visual Identity Standards,/offices-departments-organizations/strategic-marketing-and-communications/visual-identity-standards,Y
+Content Guidelines,/offices-departments-organizations/strategic-marketing-and-communications/content-guidelines,Y
+Describing University,/offices-departments-organizations/strategic-marketing-and-communications/content-guidelines/describing-university,Y
+Editorial Style,/offices-departments-organizations/strategic-marketing-and-communications/content-guidelines/editorial-style,Y
+Social Media,/offices-departments-organizations/strategic-marketing-and-communications/content-guidelines/social-media,Y
+Career,/career,Y
+Website Content,/offices-departments-organizations/strategic-marketing-and-communications/content-guidelines/website-content,Y
+Smc Resources,/offices-departments-organizations/strategic-marketing-and-communications/smc-resources,Y
+Sfsu Facts,/offices-departments-organizations/strategic-marketing-and-communications/smc-resources/sfsu-facts,Y
+Website Redesign Project,/offices-departments-organizations/strategic-marketing-and-communications/smc-resources/website-redesign-project,Y
+Policies,/offices-departments-organizations/strategic-marketing-and-communications/policies,Y
+Vendor Licensing,/offices-departments-organizations/strategic-marketing-and-communications/policies/vendor-licensing,Y
+Media Policy,/offices-departments-organizations/strategic-marketing-and-communications/policies/media-policy,Y
+Share Your Story,/offices-departments-organizations/strategic-marketing-and-communications/share-your-story,Y
+Campus Digital Signage,/offices-departments-organizations/strategic-marketing-and-communications/share-your-story/campus-digital-signage,Y
+Smc Contacts,/offices-departments-organizations/strategic-marketing-and-communications/smc-contacts,Y
+Hot Jobs,/career-and-leadership-development/hot-jobs,Y
+Message Chair Africana Studies,/offices-departments-organizations/africana-studies/about/message-chair-africana-studies,Y
+Career Development,/career-development,Y
+Leadership Programs,/career/leadership-programs,Y
+Study Abroad Faqs,/offices-departments-organizations/study-abroad/get-support-study-abroad/study-abroad-faqs,Y
+Alumni,/career/alumni,Y
+Faculty And Staff,/career/faculty-and-staff,Y
+Employers,/career/employers,Y
+Office Student Financial Aid Apply Aid,/offices-departments-organizations/financial-aid/office-student-financial-aid-apply-aid,Y
+Appealing Your Financial Aid Offer,/offices-departments-organizations/office-student-financial-aid/appealing-your-financial-aid-offer,Y
+Submit Documents Online,/offices-departments-organizations/financial-aid/submit-documents-online,Y
+Your Right Know,/offices-departments-organizations/registrars-office/forms-and-policies/your-right-know,Y
+Veteran Future Students,/offices-departments-organizations/veterans-services/veteran-future-students,Y
+Funding Your Degree Veteran,/offices-departments-organizations/veterans-services/funding-your-degree-veteran,Y
+Veteran Benefits,/offices-departments-organizations/veterans-services/veteran-benefits,Y
+Certification Veterans,/offices-departments-organizations/veterans-services/certification-veterans,Y
+Veteran Community,/offices-departments-organizations/veterans-services/veteran-community,Y
+Resources Veterans,/offices-departments-organizations/veterans-services/resources-veterans,Y
+Downtown Campus,/offices-departments-organizations/administration-and-finance/departments/downtown-campus,Y
+Cinema Facilities Labs And Equipment,/offices-departments-organizations/cinema/cinema-facilities-labs-and-equipment,Y
+Auxiliary Business Services,/offices-departments-organizations/university-corporation/auxiliary-business-services,Y
+Satisfactory Academic Progress Sap,/offices-departments-organizations/office-student-financial-aid/financial-aid-policies/satisfactory-academic-progress-sap,Y
+About Ucorp,/offices-departments-organizations/university-corporation/about-ucorp,Y
+Withdrawal Refunds And Return Aid,/offices-departments-organizations/office-student-financial-aid/financial-aid-policies/withdrawal-refunds-and-return-aid,Y
+Ucorp Board Directors,/offices-departments-organizations/university-corporation/ucorp-board-directors,Y
+Ucorp Commercial Services,/offices-departments-organizations/university-corporation/ucorp-commercial-services,Y
+Verification,/offices-departments-organizations/office-student-financial-aid/submit-documents-online/verification,Y
+Project Directors,/offices-departments-organizations/university-corporation/project-directors,Y
+Ucorp Policies And Procedures,/offices-departments-organizations/university-corporation/ucorp-policies-and-procedures,Y
+Ucorp Human Resources,/offices-departments-organizations/university-corporation/ucorp-human-resources,Y
+Cost Recovery Oversight Committee,/offices-departments-organizations/administration-and-finance/committees/cost-recovery-oversight-committee,Y
+Graduate Studies Admissions,/offices-departments-organizations/graduate-studies/graduate-studies-admissions,Y
+Graduate Studies Prepare Apply,/offices-departments-organizations/graduate-studies/graduate-studies-admissions/graduate-studies-prepare-apply,Y
+Graduate Studies California Residency,/offices-departments-organizations/graduate-studies/graduate-studies-admissions/graduate-studies-california-residency,Y
+Graduate Studies International,/offices-departments-organizations/graduate-studies/graduate-studies-admissions/graduate-studies-international,Y
+Graduate Studies Funding Your Education,/offices-departments-organizations/graduate-studies/graduate-studies-admissions/graduate-studies-funding-your-education,Y
+Graduate Studies Graduate Equity Fellowship,/graduate-studies-graduate-equity-fellowship,Y
+Graduate Studies Explore Programs,/offices-departments-organizations/graduate-studies/graduate-studies-explore-programs,Y
+Graduate Studies Masters Programs,/offices-departments-organizations/graduate-studies/graduate-studies-explore-programs/graduate-studies-masters-programs,Y
+Graduate Studies Sfsu Accelerated Bachelors Masters,/offices-departments-organizations/graduate-studies/graduate-studies-explore-programs/graduate-studies-sfsu-accelerated-bachelors-masters,Y
+Graduate Studies Certificate Programs,/offices-departments-organizations/graduate-studies/graduate-studies-explore-programs/graduate-studies-certificate-programs,Y
+Graduate Studies Interdisciplinary Studies,/offices-departments-organizations/graduate-studies/graduate-studies-explore-programs/graduate-studies-interdisciplinary-studies,Y
+Graduate Studies Second Bachelors Degree,/offices-departments-organizations/graduate-studies/graduate-studies-explore-programs/graduate-studies-second-bachelors-degree,Y
+Graduate Studies Newly Admitted Students,/offices-departments-organizations/graduate-studies/graduate-studies-newly-admitted-students,Y
+Graduate Studies Orientation,/offices-departments-organizations/graduate-studies/graduate-studies-newly-admitted-students/graduate-studies-orientation,Y
+Graduate Studies Current Students,/offices-departments-organizations/graduate-studies/graduate-studies-current-students,Y
+Graduate Studies Advancement Candidacy,/offices-departments-organizations/graduate-studies/graduate-studies-current-students/graduate-studies-advancement-candidacy,Y
+Graduate Studies Apply Graduation,/offices-departments-organizations/graduate-studies/graduate-studies-current-students/graduate-studies-apply-graduation,Y
+Graduate Studies Continuous Enrollment,/offices-departments-organizations/graduate-studies/graduate-studies-current-students/graduate-studies-continuous-enrollment,Y
+Graduate Studies Pay Graduate Fees Online,/offices-departments-organizations/graduate-studies/graduate-studies-current-students/graduate-studies-pay-graduate-fees-online,Y
+Graduate Studies Graduate Student Research,/offices-departments-organizations/graduate-studies/graduate-studies-graduate-student-research,Y
+Graduate Studies Graduate Research And Creative Works Showcase,/offices-departments-organizations/graduate-studies/graduate-studies-graduate-student-research/graduate-studies-graduate-research-and-creative-works-showcase,Y
+Graduate Studies Csu Research Competition,/offices-departments-organizations/graduate-studies/graduate-studies-graduate-student-research/graduate-studies-csu-research-competition,Y
+Graduate Studies Sfsu Grad Slam,/offices-departments-organizations/graduate-studies/graduate-studies-graduate-student-research/graduate-studies-sfsu-grad-slam,Y
+Graduate Studies Graduate Award Distinguished Achievement,/offices-departments-organizations/graduate-studies/graduate-studies-graduate-student-research/graduate-studies-graduate-award-distinguished-achievement,Y
+Graduate Studies Advising,/offices-departments-organizations/graduate-studies/graduate-studies-advising,Y
+Graduate Studies People,/offices-departments-organizations/graduate-studies/graduate-studies-people,Y
+Graduate Studies Graduate Coordinators,/offices-departments-organizations/graduate-studies/graduate-studies-people/graduate-studies-graduate-coordinators,Y
+Graduate Studies Graduate Program Specialists,/offices-departments-organizations/graduate-studies/graduate-studies-people/graduate-studies-graduate-program-specialists,Y
+Graduate Studies Graduate Ambassadors,/offices-departments-organizations/graduate-studies/graduate-studies-people/graduate-studies-graduate-ambassadors,Y
+Graduate Studies Forms,/offices-departments-organizations/graduate-studies/graduate-studies-forms,Y
+Graduate Studies Sso,/offices-departments-organizations/graduate-studies/graduate-studies-sso,Y
+Office President,/offices-departments-organizations/president/office-president,Y
+Coordinating Committees,/offices-departments-organizations/president/office-president/coordinating-committees,Y
+Strategic Planning Committee,/offices-departments-organizations/president/office-president/strategic-planning-committee,Y
+President Lynn Mahoney,/offices-departments-organizations/president/president-lynn-mahoney,Y
+Black Student Success Initiative,/black-student-success-initiative,Y
+Make Request,/office-president/make-request,Y
+Excelencia,/excelencia,Y
+Strategic Planning,/strategic-planning,Y
+Messages President,/offices-departments-organizations/president/messages-president,Y
+Student Organizations Aas,/offices-departments-organizations/asian-american-studies/resources-and-opportunities-asian-american-studies/student-organizations-aas,Y
+Electronic Signatures Policy,/offices-departments-organizations/administration-and-finance/departments/audit-services/policy-management-and-development/campuswide-policies/electronic-signatures-policy,Y
+Workstation Management Policy,/offices-departments-organizations/administration-and-finance/departments/audit-services/policy-management-and-development/campuswide-policies/workstation-management-policy,Y
+Incident Management Policy,/offices-departments-organizations/administration-and-finance/departments/audit-services/policy-management-and-development/campuswide-policies/incident-management-policy,Y
+Animals Campus,/offices-departments-organizations/administration-and-finance/departments/audit-services/policy-management-and-development/university-executive-directives/animals-campus,Y
+Electronic Security System,/offices-departments-organizations/administration-and-finance/departments/audit-services/policy-management-and-development/university-executive-directives/electronic-security-system,Y
+Youth Protection Program Policy,/offices-departments-organizations/administration-and-finance/departments/audit-services/policy-management-and-development/university-executive-directives/youth-protection-program-policy,Y
+Smoke Free Campus,/offices-departments-organizations/administration-and-finance/departments/audit-services/policy-management-and-development/university-executive-directives/smoke-free-campus,Y
+Risk Management Policy,/offices-departments-organizations/administration-and-finance/departments/audit-services/policy-management-and-development/university-executive-directives/risk-management-policy,Y
+Skateboard And Roller Skates,/offices-departments-organizations/administration-and-finance/departments/audit-services/policy-management-and-development/university-executive-directives/skateboard-and-roller-skates,Y
+Records Retention,/offices-departments-organizations/quality-assurance/adobe-sign/records-retention,Y
+Outreach Ethnic Studies,/college-ethnic-studies/about-ethnic-studies/outreach-ethnic-studies,Y
+Delegation Authority Financial Services,/offices-departments-organizations/financial-services/fiscal-services/delegation-authority-financial-services,Y
+25Live,/offices-departments-organizations/quality-assurance/25live,Y
+Adobe Sign Processes,/offices-departments-organizations/quality-assurance/adobe-sign/adobe-sign-processes,Y
+About Dprc,/offices-departments-organizations/disability-programs-and-resource-center/about-dprc,Y
+Accommodation Information,/offices-departments-organizations/disability-programs-and-resource-center/accommodation-information,Y
+Dprc Resources,/offices-departments-organizations/disability-programs-and-resource-center/dprc-resources,Y
+Dprc Students,/offices-departments-organizations/disability-programs-and-resource-center/dprc-students,Y
+Dprc Faculty,/offices-departments-organizations/disability-programs-and-resource-center/dprc-faculty,Y
+Dprc Policies And Procedures,/offices-departments-organizations/disability-programs-and-resource-center/dprc-policies-and-procedures,Y
+Dprc Trainings And Faqs,/offices-departments-organizations/disability-programs-and-resource-center/dprc-trainings-and-faqs,Y
+Dprc Forms,/offices-departments-organizations/disability-programs-and-resource-center/dprc-policies-and-procedures/dprc-forms,Y
+Foreign Travel Insurance Study Abroad Program Students,/offices-departments-organizations/enterprise-risk-management-erm/insurance-programs/foreign-travel-insurance-study-abroad-program-students,Y
+Foreign Travel Insurance,/offices-departments-organizations/enterprise-risk-management-erm/insurance-programs/foreign-travel-insurance,Y
+Workers Compensation,/offices-departments-organizations/human-resources/workers-compensation,Y
+Sfsu Student Conduct Process Explained,/sfsu-student-conduct-process-explained,Y
+Student Conduct Process Explained,/offices-departments-organizations/office-student-conduct/resources/student-conduct-process-explained,Y
+Key Management,/offices-departments-organizations/facilities-services/operating-units/fleet-services/fleet-program-policies-and-procedures/key-management,Y
+Community Work Study And Internship Program,/offices-departments-organizations/institute-civic-and-community-engagement/program-and-initiatives/community-work-study-and-internship-program,Y
+College Corps,/offices-departments-organizations/institute-civic-and-community-engagement/program-and-initiatives/college-corps,Y
+Gator Votes,/offices-departments-organizations/institute-civic-and-community-engagement/program-and-initiatives/gator-votes,Y
+Golden Gate National Parks Academic Internship Program,/offices-departments-organizations/institute-civic-and-community-engagement/program-and-initiatives/golden-gate-national-parks-academic-internship-program,Y
+Panetta Institute Public Policy,/offices-departments-organizations/institute-civic-and-community-engagement/program-and-initiatives/panetta-institute-public-policy,Y
+Faqs Goods And Services,/faqs-goods-and-services,Y
+Goods And Services Faqs,/offices-departments-organizations/procurement-and-support-services/procurement/goods-and-services-faqs,Y
+Unique Classroom Experiences Biology,/offices-departments-organizations/biology/resources-and-opportunities-biology/unique-classroom-experiences-biology,Y
+Art Facilities And Exhibition Spaces,/offices-departments-organizations/art/art-facilities-and-exhibition-spaces,Y
+Faculty Resources Cinema,/offices-departments-organizations/cinema/faculty-resources-cinema,Y
+School Cinema Student Policies,/offices-departments-organizations/cinema/resources-and-opportunities-cinema/school-cinema-student-policies,Y
+Shops Archives And Centers Design,/offices-departments-organizations/design/shops-archives-and-centers-design,Y
+Chemistry And Biochemistry Student Association Chemistry And Biochemistry,/offices-departments-organizations/chemistry-and-biochemistry/resources-and-opportunities-chemistry-and-biochemistry/chemistry-and-biochemistry-student-association-chemistry-and-biochemistry,Y
+Auditions And Placement Evaluations Music,/offices-departments-organizations/music/auditions-and-placement-evaluations-music,Y
+Research Chemistry And Biochemistry,/offices-departments-organizations/chemistry-and-biochemistry/research-chemistry-and-biochemistry,Y
+Music Student Handbook,/offices-departments-organizations/music/resources-and-opportunities-music/music-student-handbook,Y
+Department Seminar Chemistry And Biochemistry,/offices-departments-organizations/chemistry-and-biochemistry/resources-and-opportunities-chemistry-and-biochemistry/department-seminar-chemistry-and-biochemistry,Y
+Coursematch,/offices-departments-organizations/academic-technology/teaching-learning-and-innovation/coursematch,Y
+Quality Online Teaching,/offices-departments-organizations/academic-technology/teaching-learning-and-innovation/quality-online-teaching,Y
+Excellence Online Pedagogies Eop,/offices-departments-organizations/academic-technology/training/excellence-online-pedagogies-eop,Y
+One Little Thing Olt,/offices-departments-organizations/academic-technology/training/one-little-thing-olt,Y
+Facilities Broadcast And Electronic Communication Arts,/offices-departments-organizations/broadcast-and-electronic-communication-arts/facilities-broadcast-and-electronic-communication-arts,Y
+Dms Equipment Checkout,/offices-departments-organizations/academic-technology/digital-media-studio-and-makerspace/dms-equipment-checkout,Y
+Dms Rooms And Spaces,/offices-departments-organizations/academic-technology/digital-media-studio-and-makerspace/dms-rooms-and-spaces,Y
+Dms Innovation Services,/offices-departments-organizations/academic-technology/digital-media-studio-and-makerspace/dms-innovation-services,Y
+Publications Creative Writing,/offices-departments-organizations/creative-writing/publications-creative-writing,Y
+Al Student Resources,/offices-departments-organizations/academic-technology/affordable-learning/al-student-resources,Y
+Productions Creative Writing,/offices-departments-organizations/creative-writing/productions-creative-writing,Y
+Al Faculty Resources,/offices-departments-organizations/academic-technology/affordable-learning/al-faculty-resources,Y
+Al Faculty Showcase,/offices-departments-organizations/academic-technology/affordable-learning/al-faculty-showcase,Y
+Publications English,/offices-departments-organizations/english-language-and-literature/publications-english,Y
+International Relations Journal,/offices-departments-organizations/international-relations/international-relations-journal,Y
+Internships Political Science,/offices-departments-organizations/political-science/internships-political-science,Y
+Moot Court Club,/offices-departments-organizations/political-science/moot-court-club,Y
+Plagiarism Policy Political Science,/offices-departments-organizations/political-science/resources-and-opportunities-political-science/plagiarism-policy-political-science,Y
+Immigration Resources,/offices-departments-organizations/women-and-gender-studies/resources-and-opportunities-wgs/immigration-resources,Y
+Student Publications Wgs,/offices-departments-organizations/women-and-gender-studies/student-publications-wgs,Y
+Faculty Publications Wgs,/offices-departments-organizations/women-and-gender-studies/faculty-publications-wgs,Y
+Faculty Resources Wgs,/offices-departments-organizations/women-and-gender-studies/faculty-resources-wgs,Y
+Research And Facilities Environment,/offices-departments-organizations/environment/research-and-facilities-environment,Y
+Research Physics And Astronomy,/offices-departments-organizations/physics-and-astronomy/research-physics-and-astronomy,Y
+Planetarium And Observatory,/offices-departments-organizations/physics-and-astronomy/planetarium-and-observatory,Y
+Research Psychology,/offices-departments-organizations/psychology/research-psychology,Y
+Psychology Training Clinic,/offices-departments-organizations/psychology/psychology-training-clinic,Y
+Student Expectations And Safety Journalism,/offices-departments-organizations/journalism/resources-and-opportunities-journalism/student-expectations-and-safety-journalism,Y
+Dprc Complaints And Grievances,/offices-departments-organizations/disability-programs-and-resource-center/dprc-policies-and-procedures/dprc-complaints-and-grievances,Y
+Dprc Documentation Guidelines,/offices-departments-organizations/disability-programs-and-resource-center/dprc-policies-and-procedures/dprc-documentation-guidelines,Y
+Accessible Media Program,/offices-departments-organizations/disability-programs-and-resource-center/accommodation-information/accessible-media-program,Y
+Assistive Technology,/offices-departments-organizations/disability-programs-and-resource-center/accommodation-information/assistive-technology,Y
+Media Captioning,/offices-departments-organizations/disability-programs-and-resource-center/accommodation-information/media-captioning,Y
+Deaf And Hard Hearing,/offices-departments-organizations/disability-programs-and-resource-center/accommodation-information/deaf-and-hard-hearing,Y
+Exam Accommodations,/offices-departments-organizations/disability-programs-and-resource-center/accommodation-information/exam-accommodations,Y
+Housing Accommodations,/offices-departments-organizations/disability-programs-and-resource-center/accommodation-information/housing-accommodations,Y
+Notetaking,/offices-departments-organizations/disability-programs-and-resource-center/accommodation-information/notetaking,Y
+Physical Accessibility,/offices-departments-organizations/disability-programs-and-resource-center/accommodation-information/physical-accessibility,Y
+Career Resources,/career/career-resources,Y
+Undergrad Students,/career/undergrad-students,Y
+About Us,/career/about-us,Y
+Online And Continuing Education,/academics/online-and-continuing-education,Y
+Study Abroad And Experience Programs,/academics/study-abroad-and-experience-programs,Y
+Academic Catalog,/academics/academic-catalog,Y
+Presidents Office People,/presidents-office-people,Y
+Meet Our President,/about/meet-our-president,Y
+Applications And Enrollment,/offices-departments-organizations/institutional-research-0/applications-and-enrollment,Y
+Transfer Students Coes,/college-ethnic-studies/students-ethnic-studies/transfer-students-coes,Y
+Mydprc Training Portal,/offices-departments-organizations/disability-programs-and-resource-center/dprc-trainings-and-faqs/mydprc-training-portal,Y
+Race Empowerment And Justice Project,/college-ethnic-studies/projects-and-events-ethnic-studies/race-empowerment-and-justice-project,Y
+55Th Anniversary 1968 Student Strike,/college-ethnic-studies/projects-and-events-ethnic-studies/55th-anniversary-1968-student-strike,Y
+Mydprc Faculty Training Materials,/offices-departments-organizations/disability-programs-and-resource-center/dprc-trainings-and-faqs/mydprc-faculty-training-materials,Y
+Accessible Events,/offices-departments-organizations/disability-programs-and-resource-center/dprc-trainings-and-faqs/accessible-events,Y
+Adobe Sign Announcements,/offices-departments-organizations/quality-assurance/adobe-sign/adobe-sign-announcements,Y
+Adobe Sign Faqs,/offices-departments-organizations/quality-assurance/adobe-sign/adobe-sign-faqs,Y
+Staff Directory,/offices-departments-organizations/academic-technology/what-we-do/staff-directory,Y
+Community Aas,/offices-departments-organizations/asian-american-studies/community-aas,Y
+Ehs About Us,/offices-departments-organizations/environment-health-and-safety/ehs-about-us,Y
+Student Assistant Directory,/offices-departments-organizations/environment-health-and-safety/ehs-about-us/student-assistant-directory,Y
+Ehs Org Chart,/offices-departments-organizations/environment-health-and-safety/ehs-about-us/ehs-org-chart,Y
+Forms,/offices-departments-organizations/environment-health-and-safety/forms,Y
+Ehs Programs,/offices-departments-organizations/environment-health-and-safety/ehs-programs,Y
+Rsca Faculty Publications And Productions Aas,/offices-departments-organizations/asian-american-studies/community-aas/rsca-faculty-publications-and-productions-aas,Y
+Service And Leadership Aas,/offices-departments-organizations/asian-american-studies/community-aas/service-and-leadership-aas,Y
+Membership,/offices-departments-organizations/campus-recreation/membership,Y
+Facilities,/offices-departments-organizations/campus-recreation/facilities,Y
+Fitness And Wellness,/offices-departments-organizations/campus-recreation/fitness-and-wellness,Y
+Sports,/offices-departments-organizations/campus-recreation/sports,Y
+Aquatics And Safety,/offices-departments-organizations/campus-recreation/aquatics-and-safety,Y
+Outdoor Adventures,/offices-departments-organizations/campus-recreation/outdoor-adventures,Y
+Graduate Studies Graduate Awards Lam Family College Business,/graduate-studies-graduate-awards-lam-family-college-business,Y
+Social Environmental And Policy Influences Health Research Lab Soepi,/offices-departments-organizations/public-health/social-environmental-and-policy-influences-health-research-lab-soepi,Y
+Esa Policy,/offices-departments-organizations/residential-life/living-campus/esa-policy,Y
+Emergency And Confidential Contact Information,/offices-departments-organizations/residential-life/living-campus/emergency-and-confidential-contact-information,Y
+Graduate Studies Graduate Awards Graduate College Education,/graduate-studies-graduate-awards-graduate-college-education,Y
+Graduate Studies Graduate Awards College Ethnic Studies,/graduate-studies-graduate-awards-college-ethnic-studies,Y
+Graduate Studies Graduate Awards College Health Social Sciences,/graduate-studies-graduate-awards-college-health-social-sciences,Y
+Graduate Studies Graduate Awards College Liberal Creative Arts,/graduate-studies-graduate-awards-college-liberal-creative-arts,Y
+Graduate Studies Graduate Awards College Science Engineering,/graduate-studies-graduate-awards-college-science-engineering,Y
+Faculty Recognition,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/announcements/faculty-recognition,Y
+Ai Symposium,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/announcements/ai-symposium,Y
+Csu Offerings,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/faculty-development/csu-offerings,Y
+We Wednesdays,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/initiatives/we-wednesdays,Y
+Support Teaching Canvas,/offices-departments-organizations/center-equity-and-excellence-teaching-and-learning/resources/support-teaching-canvas,Y
+Supporting Dhoh Students,/offices-departments-organizations/disability-programs-and-resource-center/dprc-faculty/supporting-dhoh-students,Y
+Accessible Media Quick Converter,/offices-departments-organizations/disability-programs-and-resource-center/dprc-resources/accessible-media-quick-converter,Y
+Report Access Barrier,/offices-departments-organizations/disability-programs-and-resource-center/dprc-resources/report-access-barrier,Y
+Red Tawks,/offices-departments-organizations/american-indian-studies/red-tawks,Y
+Health Insurance Portability And Accountability Act,/offices-departments-organizations/gator-health-and-well-being/services/health-insurance-portability-and-accountability-act,Y
+About Student Enrichment Opportunities,/offices-departments-organizations/student-enrichment-opportunities/about-student-enrichment-opportunities,Y
+Black Student Union,/offices-departments-organizations/africana-studies/black-student-union,Y
+About Museum Studies,/offices-departments-organizations/museum/about-museum-studies,Y
+Facilities Museum Studies,/offices-departments-organizations/museum/about-museum-studies/facilities-museum-studies,Y
+Programs Museum Studies,/offices-departments-organizations/museum/programs-museum-studies,Y
+Global Museum,/offices-departments-organizations/museum/global-museum,Y
+Collection,/offices-departments-organizations/museum/museum/collection,Y
+Virtual Exhibits,/offices-departments-organizations/museum/museum/virtual-exhibits,Y
+Get Involved,/offices-departments-organizations/museum/museum/get-involved,Y
+People,/offices-departments-organizations/museum/people,Y
+Research Museum Studies,/offices-departments-organizations/museum/research-museum-studies,Y
+Contact Museum Studies,/offices-departments-organizations/museum/contact-museum-studies,Y
+Spotlight Alumni,/offices-departments-organizations/institute-civic-and-community-engagement/program-and-initiatives/willie-l-brown-jr-fellowship-program/spotlight-alumni,Y
+Information Applicants Incoming Freshmen Student Entrichment Opportunities,/offices-departments-organizations/student-enrichment-opportunities/information-applicants-incoming-freshmen-student-entrichment-opportunities,Y
+Incoming Freshmen Student Entrichment Opportunities,/offices-departments-organizations/student-enrichment-opportunities/information-applicants/incoming-freshmen-student-entrichment-opportunities,Y
+Undergraduate Scholarships Student Enrichment Opportunities,/offices-departments-organizations/student-enrichment-opportunities/information-applicants-incoming-freshmen-student-entrichment-opportunities/undergraduate-scholarships-student-enrichment-opportunities,Y
+Graduate Fellowships Student Enrichment Opportunities,/offices-departments-organizations/student-enrichment-opportunities/information-applicants-incoming-freshmen-student-entrichment-opportunities/graduate-fellowships-student-enrichment-opportunities,Y
+Other Funding Student Enrichment Opportunities,/offices-departments-organizations/student-enrichment-opportunities/information-applicants-incoming-freshmen-student-entrichment-opportunities/other-funding-student-enrichment-opportunities,Y
+General Information Scholars Student Enrichment Opportunities,/offices-departments-organizations/student-enrichment-opportunities/general-information-scholars-student-enrichment-opportunities,Y
+U 300,/offices-departments-organizations/institute-civic-and-community-engagement/program-and-initiatives/u-300,Y
+Cce Intern Blog,/offices-departments-organizations/institute-civic-and-community-engagement/program-and-initiatives/community-work-study-and-internship-program/cce-intern-blog,Y
+Policies And Deadlines Chss,/college-health-and-social-sciences/students-chss/policies-and-deadlines-chss,Y
+Course Data Program Reviews And Faculty Workload,/offices-departments-organizations/institutional-research-0/course-data-program-reviews-and-faculty-workload,Y
+Soar Student Support Services Health Sciences,/college-health-and-social-sciences/students-chss/soar-student-support-services-health-sciences,Y
+Technology Resources Faculty,/offices-departments-organizations/academic-technology/get-help/technology-resources-faculty,Y
+Student Success Retention And Graduation,/offices-departments-organizations/institutional-research-0/student-success-retention-and-graduation,Y
+Shoes Crews,/offices-departments-organizations/facilities-services/shoes-crews,Y
+Library,/academics/library,Y
+Administration And Finance Policies,/offices-departments-organizations/administration-and-finance/departments/audit-services/policy-management-and-development/campuswide-policies/administration-and-finance-policies,Y
+Budget Transfers Policy,/budget-transfers-policy,Y
+New Position Request,/new-position-request,Y
+Solicitation Directive Policy,/solicitation-directive-policy,Y
+University Tabling Policy,/university-tabling-policy,Y
+Asbestos Policy,/asbestos-policy,Y
+Environment Health And Safety Policy,/environment-health-and-safety-policy,Y
+Injury Illness Prevention Program Policy,/injury-illness-prevention-program-policy,Y
+Regulatory Inspections Policy,/regulatory-inspections-policy,Y
+Required Attire Entry Laboratories Policy,/required-attire-entry-laboratories-policy,Y
+Energy Services Policy,/energy-services-policy,Y
+Facilities Service Requests Policy,/facilities-service-requests-policy,Y
+Internships And Work Study,/academics/study-abroad-and-experience-programs/internships-and-work-study,Y
+Fleet Services Policy,/fleet-services-policy,Y
+Key Management Policy,/key-management-policy,Y
+Recharge Policy,/recharge-policy,Y
+Altering Or Waiving Established Hdcs Fees Practice Policy,/altering-or-waiving-established-hdcs-fees-practice-policy,Y
+Direct Paymentlow Value Purchase Policy,/direct-paymentlow-value-purchase-policy,Y
+Shipping And Receiving And Mail Services Policy,/shipping-and-receiving-and-mail-services-policy,Y
+Hospitality Policy,/hospitality-policy,Y
+Miscellaneous Trust And Special Projects Policy,/miscellaneous-trust-and-special-projects-policy,Y
+Procurement Card And University Liability Cards Policy,/procurement-card-and-university-liability-cards-policy,Y
+Academic Preparation And Learning Assessment,/academics/undergraduate-students/academic-preparation-and-learning-assessment,Y
+Record Retention Sponsored Programs Policy,/record-retention-sponsored-programs-policy,Y
+Record Retention Bursars Office Policy,/record-retention-bursars-office-policy,Y
+Red Flags Policy,/red-flags-policy,Y
+Business Expense Reimbursement Policy,/business-expense-reimbursement-policy,Y
+Us Bank Departmental Travel Card Policy,/us-bank-departmental-travel-card-policy,Y
+Department Advising Chss,/college-health-and-social-sciences/students-chss/department-advising-chss,Y
+Academic Notice Grade Point Deficit Calculator,/offices-departments-organizations/undergraduate-advising-center/advising-resources/academic-notice-support/academic-notice-grade-point-deficit-calculator,Y
+University Executive Directive 01 23 Non Resident Alien Taxation,/university-executive-directive-01-23-non-resident-alien-taxation,Y
+University Executive Directive 89 12 Alcohol And Drugs,/university-executive-directive-89-12-alcohol-and-drugs,Y
+Pre Health Advising,/pre-health-advising,Y
+Process Testing,/process-testing,Y
+First Year Undergraduate,/admission-aid/how-apply/first-year-undergraduate,Y
+Transfer Undergraduate,/admission-aid/how-apply/transfer-undergraduate,Y
+Graduate,/admission-aid/how-apply/graduate,Y
+International Undergraduate,/admission-aid/how-apply/international-undergraduate,Y
+Financial Aid Process,/admission-aid/affordability-financial-aid/financial-aid-process,Y
+Major Exploration,/major-exploration,Y
+Open Ge Courses,/open-ge-courses,Y
+Online Service Request Guests,/online-service-request-guests,Y
+Online Service Request Faculty Staff And Students,/online-service-request-faculty-staff-and-students,Y
+Online Key And Building Access Card Request,/online-key-and-building-access-card-request,Y
+Open Ge Courses 0,/open-ge-courses-0,Y
+How Get Your Onecard Students,/how-get-your-onecard-students,Y
+How Get Your Onecard Faculty And Staff,/how-get-your-onecard-faculty-and-staff,Y
+Audit Process,/audit-process,Y
+Student Fee Payment Methods,/student-fee-payment-methods,Y
+How Enroll Installment Payment Plan,/how-enroll-installment-payment-plan,Y
+Budget Transfer Form Guide,/budget-transfer-form-guide,Y
+Sfpbcs User Guide,/sfpbcs-user-guide,Y
+Find Opportunities And Placement Steps,/find-opportunities-and-placement-steps,Y
+How Propose Cslccel Designated Course,/how-propose-cslccel-designated-course,Y
+How Revise Existing Course Not Previously Cslccel,/how-revise-existing-course-not-previously-cslccel,Y
+How Record Csl Hours,/how-record-csl-hours,Y
+Register Your Organization,/register-your-organization,Y
+How Apply Eop,/offices-departments-organizations/educational-opportunity-and-pathway-programs/how-apply-eop,Y
+How Apply Sfsu Guardian Scholars Program,/how-apply-sfsu-guardian-scholars-program,Y
+Undergraduate Graduation Checklist,/offices-departments-organizations/registrars-office/undergraduate-graduation-checklist,Y
+How Enroll Registration Guide,/how-enroll-registration-guide,Y
+How Use Degree Planner,/how-use-degree-planner,Y
+How Request Withdraw,/how-request-withdraw,Y
+Dropping And Withdrawing Appeals,/dropping-and-withdrawing-appeals,Y
+When Drop Or Withdraw,/when-drop-or-withdraw,Y
+How Request Change Major Or Minor,/how-request-change-major-or-minor,Y
+Verifications,/verifications,Y
+Enrolling Csu Fully Online Courses,/enrolling-csu-fully-online-courses,Y
+Dropping Coursematch Or Csu Fully Online Course,/dropping-coursematch-or-csu-fully-online-course,Y
+Using Your Degree Progress Report,/using-your-degree-progress-report,Y
+How Use Gator Scheduler,/how-use-gator-scheduler,Y
+Registration Holds And Alerts,/registration-holds-and-alerts,Y
+Apply Study Abroad,/apply-study-abroad,Y
+How Request And Accept Incomplete,/how-request-and-accept-incomplete,Y
+How Change Grading Options,/how-change-grading-options,Y
+Textbooks And Course Materials,/textbooks-and-course-materials,Y
+Student Center Guides,/student-center-guides,Y
+Faculty Center,/faculty-center,Y
+Roster And Prerequsite Guides,/roster-and-prerequsite-guides,Y
+Permission Number Guides,/permission-number-guides,Y
+Add Or Drop Students Guides,/add-or-drop-students-guides,Y
+Grades And Exception Guides,/grades-and-exception-guides,Y
+Advisor Center Guides,/advisor-center-guides,Y
+Administrative Actions Guides,/administrative-actions-guides,Y
+Gator Edegree Information Faculty And Staff,/gator-edegree-information-faculty-and-staff,Y
+How Approve Majors And Minors,/how-approve-majors-and-minors,Y
+How Process Online Withdrawal Requests Faculty,/how-process-online-withdrawal-requests-faculty,Y
+How Process Online Withdrawal Requests Dept Chairs,/how-process-online-withdrawal-requests-dept-chairs,Y
+How Order Online Transcripts Through Gateway,/how-order-online-transcripts-through-gateway,Y
+Veteran Certification Request Instructions,/veteran-certification-request-instructions,Y
+How Order Transcripts Through Parchment,/how-order-transcripts-through-parchment,Y
+Labor Cost Distribution Change Requests,/labor-cost-distribution-change-requests,Y
+Academic Affairs Academic Field Trips,/offices-departments-organizations/academic-affairs-and-office-provost/academic-affairs-resources-and-support/academic-affairs-academic-field-trips,Y
+Graduate Studies Culminating Experience,/offices-departments-organizations/graduate-studies/graduate-studies-current-students/graduate-studies-culminating-experience,Y
+Graduate Studies Thesis Dissertation Guidelines,/offices-departments-organizations/graduate-studies/graduate-studies-current-students/graduate-studies-thesis-dissertation-guidelines,Y
+How Create Custom Tables Sfsu Ir Enrolled Students Dashboard,/how-create-custom-tables-sfsu-ir-enrolled-students-dashboard,Y
+3970,/node/3970,Y
+Michael Mccourt 0,/faculty-staff/michael-mccourt-0,Y
+Ricky Paran 0,/faculty-staff/ricky-paran-0,Y
+Barbara Franklin 0,/faculty-staff/barbara-franklin-0,Y
+Makiko Asano 0,/faculty-staff/makiko-asano-0,Y
+Nicholas Certo 0,/faculty-staff/nicholas-certo-0,Y
+Nancy Rabolt 0,/faculty-staff/nancy-rabolt-0,Y
+Lawrence Eilenberg 0,/faculty-staff/lawrence-eilenberg-0,Y
+Maureen Fitzgerald 0,/faculty-staff/maureen-fitzgerald-0,Y
+Ronald Caltabiano 0,/faculty-staff/ronald-caltabiano-0,Y
+Martin Linder 0,/faculty-staff/martin-linder-0,Y
+Rachelle Waksler 0,/faculty-staff/rachelle-waksler-0,Y
+Michael Zimmerman 0,/faculty-staff/michael-zimmerman-0,Y
+Emilio Cabezaolias 0,/faculty-staff/emilio-cabezaolias-0,Y
+Elizabeth Spinner 0,/faculty-staff/elizabeth-spinner-0,Y
+David Ellis 0,/faculty-staff/david-ellis-0,Y
+Charles Shapiro 0,/faculty-staff/charles-shapiro-0,Y
+Judith Bettelheim 0,/faculty-staff/judith-bettelheim-0,Y
+Whitney Chadwick 0,/faculty-staff/whitney-chadwick-0,Y
+Philip Dreyfus 0,/faculty-staff/philip-dreyfus-0,Y
+Drew Borland 0,/faculty-staff/drew-borland-0,Y
+Dan Fendel 0,/faculty-staff/dan-fendel-0,Y
+Janet Newman 0,/faculty-staff/janet-newman-0,Y
+Peter Palmer 0,/faculty-staff/peter-palmer-0,Y
+Doreen Deicke 0,/faculty-staff/doreen-deicke-0,Y
+Dina Redman 0,/faculty-staff/dina-redman-0,Y
+Richard Giardina 0,/faculty-staff/richard-giardina-0,Y
+Oswaldo Garcia 0,/faculty-staff/oswaldo-garcia-0,Y
+Amanda Lueck 0,/faculty-staff/amanda-lueck-0,Y
+L Rifkin 0,/faculty-staff/l-rifkin-0,Y
+Geoffrey Green 0,/faculty-staff/geoffrey-green-0,Y
+Mitch Turitz 0,/faculty-staff/mitch-turitz-0,Y
+Charlotte Ferretti 0,/faculty-staff/charlotte-ferretti-0,Y
+Erwin Seibel 0,/faculty-staff/erwin-seibel-0,Y
+Edward Luby 0,/faculty-staff/edward-luby-0,Y
+Eileen Levy 0,/faculty-staff/eileen-levy-0,Y
+Steven Weinstein 0,/faculty-staff/steven-weinstein-0,Y
+Terry Gutkin 0,/faculty-staff/terry-gutkin-0,Y
+Connie Marie Gaglio 0,/faculty-staff/connie-marie-gaglio-0,Y
+Mark Phillips 0,/faculty-staff/mark-phillips-0,Y
+Karen Hossfeld 0,/faculty-staff/karen-hossfeld-0,Y
+Derethia Duval 0,/faculty-staff/derethia-duval-0,Y
+Roblyn Simeon 0,/faculty-staff/roblyn-simeon-0,Y
+Victoria Holder 0,/faculty-staff/victoria-holder-0,Y
+Barry Rothman 0,/faculty-staff/barry-rothman-0,Y
+Cecelia Wambach Schmidt 0,/faculty-staff/cecelia-wambach-schmidt-0,Y
+Julyan Peard 0,/faculty-staff/julyan-peard-0,Y
+Scott Jerris 0,/faculty-staff/scott-jerris-0,Y
+Steven Leikin 0,/faculty-staff/steven-leikin-0,Y
+Maureen Whalen 0,/faculty-staff/maureen-whalen-0,Y
+Susan Tapper 0,/faculty-staff/susan-tapper-0,Y
+Susann Novalis Burton 0,/faculty-staff/susann-novalis-burton-0,Y
+Raymond Trautman 0,/faculty-staff/raymond-trautman-0,Y
+Carol Silverman 0,/faculty-staff/carol-silverman-0,Y
+Richard Castaldi 0,/faculty-staff/richard-castaldi-0,Y
+Gary Selnow 0,/faculty-staff/gary-selnow-0,Y
+Loretta Stec 0,/faculty-staff/loretta-stec-0,Y
+Gerard Heather 0,/faculty-staff/gerard-heather-0,Y
+Margareta Sequin 0,/faculty-staff/margareta-sequin-0,Y
+Ronald Compesi 0,/faculty-staff/ronald-compesi-0,Y
+Barry Taylor 0,/faculty-staff/barry-taylor-0,Y
+Hal Markowitz 0,/faculty-staff/hal-markowitz-0,Y
+Renwanz Boyle 0,/faculty-staff/renwanz-boyle-0,Y
+Chih Yih Cheng 0,/faculty-staff/chih-yih-cheng-0,Y
+Hugo Auleb 0,/faculty-staff/hugo-auleb-0,Y
+Jose Ramon Fernandez Pena 0,/faculty-staff/jose-ramon-fernandez-pena-0,Y
+James Bebee 0,/faculty-staff/james-bebee-0,Y
+Linda Blackwood 0,/faculty-staff/linda-blackwood-0,Y
+Kenneth Danko 0,/faculty-staff/kenneth-danko-0,Y
+Gerardo Ungson 0,/faculty-staff/gerardo-ungson-0,Y
+Deborah Masters 0,/faculty-staff/deborah-masters-0,Y
+Pamela Baj 0,/faculty-staff/pamela-baj-0,Y
+Vera Lane 0,/faculty-staff/vera-lane-0,Y
+Carolyn Chaney 0,/faculty-staff/carolyn-chaney-0,Y
+Susan Bronstein 0,/faculty-staff/susan-bronstein-0,Y
+Jerome Schwab 0,/faculty-staff/jerome-schwab-0,Y
+Patricia Hess 0,/faculty-staff/patricia-hess-0,Y
+Zhigang Chen 0,/faculty-staff/zhigang-chen-0,Y
+Eric Routman 0,/faculty-staff/eric-routman-0,Y
+William Michaelis 0,/faculty-staff/william-michaelis-0,Y
+Pat Jackson 0,/faculty-staff/pat-jackson-0,Y
+Theophile Obenga 0,/faculty-staff/theophile-obenga-0,Y
+Andrea Kevech 0,/faculty-staff/andrea-kevech-0,Y
+Anita Cabrera 0,/faculty-staff/anita-cabrera-0,Y
+Murray Silverman 0,/faculty-staff/murray-silverman-0,Y
+David Franz 0,/faculty-staff/david-franz-0,Y
+Austin Long Scott 0,/faculty-staff/austin-long-scott-0,Y
+Stanley Bailis 0,/faculty-staff/stanley-bailis-0,Y
+Gerald Eisman 0,/faculty-staff/gerald-eisman-0,Y
+Carolynn Lindeman 0,/faculty-staff/carolynn-lindeman-0,Y
+Edward Connor 0,/faculty-staff/edward-connor-0,Y
+Margaret Lynch 0,/faculty-staff/margaret-lynch-0,Y
+Erna Smith 0,/faculty-staff/erna-smith-0,Y
+Joel Schechter 0,/faculty-staff/joel-schechter-0,Y
+Karen Grove 0,/faculty-staff/karen-grove-0,Y
+Paul Pratchenko 0,/faculty-staff/paul-pratchenko-0,Y
+Nancy Sours 0,/faculty-staff/nancy-sours-0,Y
+Johnetta Richards 1,/faculty-staff/johnetta-richards-1,Y
+Mary Anne Warren 0,/faculty-staff/mary-anne-warren-0,Y
+Ellen Peel 0,/faculty-staff/ellen-peel-0,Y
+Melanie Wise 0,/faculty-staff/melanie-wise-0,Y
+Virginia Saunders 0,/faculty-staff/virginia-saunders-0,Y
+Bonnie Homan 0,/faculty-staff/bonnie-homan-0,Y
+Jean Van Keulen 0,/faculty-staff/jean-van-keulen-0,Y
+Norman Owen 0,/faculty-staff/norman-owen-0,Y
+Catharine Lucas 0,/faculty-staff/catharine-lucas-0,Y
+Peter Weltner 0,/faculty-staff/peter-weltner-0,Y
+Jan Millsapps 0,/faculty-staff/jan-millsapps-0,Y
+David Xiques 0,/faculty-staff/david-xiques-0,Y
+Sacha Bunge 0,/faculty-staff/sacha-bunge-0,Y
+Jensen Chung 0,/faculty-staff/jensen-chung-0,Y
+Mary Scott 0,/faculty-staff/mary-scott-0,Y
+Penelope Flores 0,/faculty-staff/penelope-flores-0,Y
+Raymond Miller 0,/faculty-staff/raymond-miller-0,Y
+L Hunter 0,/faculty-staff/l-hunter-0,Y
+Elizabeth Wright 0,/faculty-staff/elizabeth-wright-0,Y
+Sergio Aragon 0,/faculty-staff/sergio-aragon-0,Y
+Dianne Mahan 0,/faculty-staff/dianne-mahan-0,Y
+David Leitao 0,/faculty-staff/david-leitao-0,Y
+Karen Lovaas 0,/faculty-staff/karen-lovaas-0,Y
+David Chao 0,/faculty-staff/david-chao-0,Y
+R Rutsky 0,/faculty-staff/r-rutsky-0,Y
+Anabel Pelham 0,/faculty-staff/anabel-pelham-0,Y
+Stanley Goldberg 0,/faculty-staff/stanley-goldberg-0,Y
+Gina Castro 0,/faculty-staff/gina-castro-0,Y
+John Sullivan 0,/faculty-staff/john-sullivan-0,Y
+Minnie Graham 0,/faculty-staff/minnie-graham-0,Y
+Paul Yarbrough 0,/faculty-staff/paul-yarbrough-0,Y
+Kenneth Kobre 0,/faculty-staff/kenneth-kobre-0,Y
+Sheldon Axler 0,/faculty-staff/sheldon-axler-0,Y
+Robin Wagner 0,/faculty-staff/robin-wagner-0,Y
+Marilyn Mitchell 0,/faculty-staff/marilyn-mitchell-0,Y
+Michael Krasny 0,/faculty-staff/michael-krasny-0,Y
+John Dopp 0,/faculty-staff/john-dopp-0,Y
+Jerry Shapiro 0,/faculty-staff/jerry-shapiro-0,Y
+Deborah Van Dommelen 0,/faculty-staff/deborah-van-dommelen-0,Y
+Yea Mow Chen 0,/faculty-staff/yea-mow-chen-0,Y
+Pamela Wolfberg 0,/faculty-staff/pamela-wolfberg-0,Y
+Karen Wiederholt 0,/faculty-staff/karen-wiederholt-0,Y
+Katherine Danforth 0,/faculty-staff/katherine-danforth-0,Y
+Kathleen Odonnell 0,/faculty-staff/kathleen-odonnell-0,Y
+Sarah Josef 0,/faculty-staff/sarah-josef-0,Y
+Donald Mar 0,/faculty-staff/donald-mar-0,Y
+Dale Kistemaker 0,/faculty-staff/dale-kistemaker-0,Y
+James Lockhart 0,/faculty-staff/james-lockhart-0,Y
+Thomas Scovel 0,/faculty-staff/thomas-scovel-0,Y
+Mary Winegarden 0,/faculty-staff/mary-winegarden-0,Y
+Rufus Browning 0,/faculty-staff/rufus-browning-0,Y
+Ronald Mayer 0,/faculty-staff/ronald-mayer-0,Y
+James Smith 0,/faculty-staff/james-smith-0,Y
+Ronald Epstein 0,/faculty-staff/ronald-epstein-0,Y
+Tony Bushman 0,/faculty-staff/tony-bushman-0,Y
+James Peters 0,/faculty-staff/james-peters-0,Y
+Barbara Neuhauser 0,/faculty-staff/barbara-neuhauser-0,Y
+Julia Lewis 0,/faculty-staff/julia-lewis-0,Y
+Gloria Soto 0,/faculty-staff/gloria-soto-0,Y
+Rodger Birt 0,/faculty-staff/rodger-birt-0,Y
+Francis Neely 0,/faculty-staff/francis-neely-0,Y
+John Blando 0,/faculty-staff/john-blando-0,Y
+Ali Tabatabaian 0,/faculty-staff/ali-tabatabaian-0,Y
+Nancy Carnal 0,/faculty-staff/nancy-carnal-0,Y
+Don Taylor 0,/faculty-staff/don-taylor-0,Y
+Zorica Pantic Tanner 0,/faculty-staff/zorica-pantic-tanner-0,Y
+Isabel Quita 0,/faculty-staff/isabel-quita-0,Y
+Jenny Lau 0,/faculty-staff/jenny-lau-0,Y
+John Mcwilliams 0,/faculty-staff/john-mcwilliams-0,Y
+Cherie Raciti 0,/faculty-staff/cherie-raciti-0,Y
+Barbara Holzman 0,/faculty-staff/barbara-holzman-0,Y
+Patricia Amlin 0,/faculty-staff/patricia-amlin-0,Y
+Susan Connell 0,/faculty-staff/susan-connell-0,Y
+Manly Staley 0,/faculty-staff/manly-staley-0,Y
+Sandra Rosen 0,/faculty-staff/sandra-rosen-0,Y
+Rick Houlberg 0,/faculty-staff/rick-houlberg-0,Y
+Helen Gillotte Tropp 0,/faculty-staff/helen-gillotte-tropp-0,Y
+Pamela Vaughn 0,/faculty-staff/pamela-vaughn-0,Y
+Ming Yeh Lee 0,/faculty-staff/ming-yeh-lee-0,Y
+George Lee 0,/faculty-staff/george-lee-0,Y
+Lee Davis 0,/faculty-staff/lee-davis-0,Y
+Mohsen Naser Tavakolian 0,/faculty-staff/mohsen-naser-tavakolian-0,Y
+Anne Krause 0,/faculty-staff/anne-krause-0,Y
+Brenda Mak 0,/faculty-staff/brenda-mak-0,Y
+Philip King 0,/faculty-staff/philip-king-0,Y
+Ellen Hines 0,/faculty-staff/ellen-hines-0,Y
+L Stark 0,/faculty-staff/l-stark-0,Y
+May Shih 0,/faculty-staff/may-shih-0,Y
+Richard Wiersba 0,/faculty-staff/richard-wiersba-0,Y
+John Johnson 0,/faculty-staff/john-johnson-0,Y
+Flo Kimmerling 0,/faculty-staff/flo-kimmerling-0,Y
+Maxine Chernoff 0,/faculty-staff/maxine-chernoff-0,Y
+John Wilson 0,/faculty-staff/john-wilson-0,Y
+Victoria Neve 0,/faculty-staff/victoria-neve-0,Y
+Mercilee Jenkins 0,/faculty-staff/mercilee-jenkins-0,Y
+Burke 0,/faculty-staff/burke-0,Y
+Kathleen Osullivan 0,/faculty-staff/kathleen-osullivan-0,Y
+Eugene Michaels 0,/faculty-staff/eugene-michaels-0,Y
+Kathleen Mosier 0,/faculty-staff/kathleen-mosier-0,Y
+Stanley Kowalczyk 0,/faculty-staff/stanley-kowalczyk-0,Y
+Grace Hardie 0,/faculty-staff/grace-hardie-0,Y
+Joseph Gubeladze 0,/faculty-staff/joseph-gubeladze-0,Y
+John Lemmon 0,/faculty-staff/john-lemmon-0,Y
+Arthur Chandler 0,/faculty-staff/arthur-chandler-0,Y
+Nathan Avani 0,/faculty-staff/nathan-avani-0,Y
+Jane Bernard Powers 0,/faculty-staff/jane-bernard-powers-0,Y
+Louise Rehling 0,/faculty-staff/louise-rehling-0,Y
+Marilyn Stepney 0,/faculty-staff/marilyn-stepney-0,Y
+Cathleen Platt 0,/faculty-staff/cathleen-platt-0,Y
+Robert Chope 0,/faculty-staff/robert-chope-0,Y
+Billie Sands 0,/faculty-staff/billie-sands-0,Y
+Diann Ellis 0,/faculty-staff/diann-ellis-0,Y
+Dan Wardlow 0,/faculty-staff/dan-wardlow-0,Y
+Betsy Blosser 0,/faculty-staff/betsy-blosser-0,Y
+Caran Colvin 0,/faculty-staff/caran-colvin-0,Y
+Jerry Platt 0,/faculty-staff/jerry-platt-0,Y
+Barbara Cooper 0,/faculty-staff/barbara-cooper-0,Y
+Mary Hamm 0,/faculty-staff/mary-hamm-0,Y
+Susan Whipp 0,/faculty-staff/susan-whipp-0,Y
+Aguibou Yansane 0,/faculty-staff/aguibou-yansane-0,Y
+John Kay 0,/faculty-staff/john-kay-0,Y
+Roma Guy 0,/faculty-staff/roma-guy-0,Y
+Robert Daniels 0,/faculty-staff/robert-daniels-0,Y
+Kent Bach 0,/faculty-staff/kent-bach-0,Y
+H Ericson 0,/faculty-staff/h-ericson-0,Y
+Michelle Wolf 0,/faculty-staff/michelle-wolf-0,Y
+Jonathan Middlebrook 0,/faculty-staff/jonathan-middlebrook-0,Y
+Sergio Franco 0,/faculty-staff/sergio-franco-0,Y
+Jono Kornfeld 0,/faculty-staff/jono-kornfeld-0,Y
+Jim Kitses 0,/faculty-staff/jim-kitses-0,Y
+Robert Corrigan 0,/faculty-staff/robert-corrigan-0,Y
+Leonard Sklar 0,/faculty-staff/leonard-sklar-0,Y
+Wade Nobles 0,/faculty-staff/wade-nobles-0,Y
+Kenneth Monteiro 0,/faculty-staff/kenneth-monteiro-0,Y
+James Orenberg 0,/faculty-staff/james-orenberg-0,Y
+Jim Steele 0,/faculty-staff/jim-steele-0,Y
+Jamie Eng 0,/faculty-staff/jamie-eng-0,Y
+Mark Johnson 0,/faculty-staff/mark-johnson-0,Y
+Frederick Lifsitz 0,/faculty-staff/frederick-lifsitz-0,Y
+Carol Langbort 0,/faculty-staff/carol-langbort-0,Y
+Beverly Ovrebo 0,/faculty-staff/beverly-ovrebo-0,Y
+William Nichols 0,/faculty-staff/william-nichols-0,Y
+Alexander Walsh Wilson 0,/faculty-staff/alexander-walsh-wilson-0,Y
+Ned Fielden 0,/faculty-staff/ned-fielden-0,Y
+Newell Garfield 0,/faculty-staff/newell-garfield-0,Y
+William Peters 0,/faculty-staff/william-peters-0,Y
+Sara Sally Berlowitz 0,/faculty-staff/sara-sally-berlowitz-0,Y
+Andrew Levine 0,/faculty-staff/andrew-levine-0,Y
+Francisco Perez 0,/faculty-staff/francisco-perez-0,Y
+Barbara Damashek 0,/faculty-staff/barbara-damashek-0,Y
+Josephine Keroes 0,/faculty-staff/josephine-keroes-0,Y
+Jack Osman 0,/faculty-staff/jack-osman-0,Y
+Lynbarbra Mahler 0,/faculty-staff/lynbarbra-mahler-0,Y
+Charles Rope 0,/faculty-staff/charles-rope-0,Y
+Nini Yang 0,/faculty-staff/nini-yang-0,Y
+Richard Sammons 0,/faculty-staff/richard-sammons-0,Y
+Anatole Anton 0,/faculty-staff/anatole-anton-0,Y
+Kevin Conway 0,/faculty-staff/kevin-conway-0,Y
+Katy Azoury 0,/faculty-staff/katy-azoury-0,Y
+Michael Albert 0,/faculty-staff/michael-albert-0,Y
+James Quesada 0,/faculty-staff/james-quesada-0,Y
+Mark Schleunes 0,/faculty-staff/mark-schleunes-0,Y
+C Soh Boucher 0,/faculty-staff/c-soh-boucher-0,Y
+Marguerite Conrad 0,/faculty-staff/marguerite-conrad-0,Y
+Herlinda Cancino 0,/faculty-staff/herlinda-cancino-0,Y
+Ralph Larson 0,/faculty-staff/ralph-larson-0,Y
+Antony Lepire 0,/faculty-staff/antony-lepire-0,Y
+F Isaacson 0,/faculty-staff/f-isaacson-0,Y
+Joann Aviel 0,/faculty-staff/joann-aviel-0,Y
+John Oshaughnessy 0,/faculty-staff/john-oshaughnessy-0,Y
+David Shipp 0,/faculty-staff/david-shipp-0,Y
+Helene Whitson 0,/faculty-staff/helene-whitson-0,Y
+Val Sakovich 0,/faculty-staff/val-sakovich-0,Y
+Rosemarie Bowler 0,/faculty-staff/rosemarie-bowler-0,Y
+Sibylla Herbrich 0,/faculty-staff/sibylla-herbrich-0,Y
+Gail Dawson 0,/faculty-staff/gail-dawson-0,Y
+Marialice Kern 0,/faculty-staff/marialice-kern-0,Y
+Dorothy Seiden 0,/faculty-staff/dorothy-seiden-0,Y
+Frank Verducci 0,/faculty-staff/frank-verducci-0,Y
+Stanford Lamb 0,/faculty-staff/stanford-lamb-0,Y
+Lawrence Medcalf 0,/faculty-staff/lawrence-medcalf-0,Y
+Wendy Scheffers 0,/faculty-staff/wendy-scheffers-0,Y
+Karen Coopman 0,/faculty-staff/karen-coopman-0,Y
+Joseph Higgins 0,/faculty-staff/joseph-higgins-0,Y
+Ronald Henley 0,/faculty-staff/ronald-henley-0,Y
+Anita Leal Idrogo 0,/faculty-staff/anita-leal-idrogo-0,Y
+Bruce Macher 0,/faculty-staff/bruce-macher-0,Y
+Marian Stevens 0,/faculty-staff/marian-stevens-0,Y
+Dawn Terrell 0,/faculty-staff/dawn-terrell-0,Y
+Lawford Goddard 0,/faculty-staff/lawford-goddard-0,Y
+Sugie Goen Salter 0,/faculty-staff/sugie-goen-salter-0,Y
+Robert Rogers 0,/faculty-staff/robert-rogers-0,Y
+Allen Abraham 0,/faculty-staff/allen-abraham-0,Y
+Jean Pierre Langlois 0,/faculty-staff/jean-pierre-langlois-0,Y
+D Renaker 0,/faculty-staff/d-renaker-0,Y
+Sherry Keith 0,/faculty-staff/sherry-keith-0,Y
+Joanne Duke 0,/faculty-staff/joanne-duke-0,Y
+Mamdouh Aboelata 0,/faculty-staff/mamdouh-aboelata-0,Y
+Susan Sherwood 0,/faculty-staff/susan-sherwood-0,Y
+Joel Calabrese 0,/faculty-staff/joel-calabrese-0,Y
+Rene Dahl 0,/faculty-staff/rene-dahl-0,Y
+Jagdish Jain 0,/faculty-staff/jagdish-jain-0,Y
+Eric Hayashi 0,/faculty-staff/eric-hayashi-0,Y
+Pamela Hood 0,/faculty-staff/pamela-hood-0,Y
+Peter Biella 0,/faculty-staff/peter-biella-0,Y
+Anthony Dagostino 0,/faculty-staff/anthony-dagostino-0,Y
+Carol Fields 0,/faculty-staff/carol-fields-0,Y
+Danilo Begonia 0,/faculty-staff/danilo-begonia-0,Y
+James Edwards 0,/faculty-staff/james-edwards-0,Y
+Michael Simpson 0,/faculty-staff/michael-simpson-0,Y
+Lyn Motai 0,/faculty-staff/lyn-motai-0,Y
+Victoria Chen 0,/faculty-staff/victoria-chen-0,Y
+Gregory Antipa 0,/faculty-staff/gregory-antipa-0,Y
+Dora Ng 0,/faculty-staff/dora-ng-0,Y
+Sergei Ovchinnikov 0,/faculty-staff/sergei-ovchinnikov-0,Y
+Stephen Gabow 0,/faculty-staff/stephen-gabow-0,Y
+Ariel Vigo 0,/faculty-staff/ariel-vigo-0,Y
+Frieda Lee 0,/faculty-staff/frieda-lee-0,Y
+Marlon Hom 0,/faculty-staff/marlon-hom-0,Y
+Catherine Siskron 0,/faculty-staff/catherine-siskron-0,Y
+Peter Pfaelzer 0,/faculty-staff/peter-pfaelzer-0,Y
+Robert Nickerson 0,/faculty-staff/robert-nickerson-0,Y
+James Kohn 0,/faculty-staff/james-kohn-0,Y
+Radhakris Aiyar 0,/faculty-staff/radhakris-aiyar-0,Y
+Robert Mutti 0,/faculty-staff/robert-mutti-0,Y
+David Mustart 0,/faculty-staff/david-mustart-0,Y
+Malcolm Collier 0,/faculty-staff/malcolm-collier-0,Y
+Blaine Garfolo 0,/faculty-staff/blaine-garfolo-0,Y
+William Jones 0,/faculty-staff/william-jones-0,Y
+Lynette Landry 0,/faculty-staff/lynette-landry-0,Y
+Anita Kitses 0,/faculty-staff/anita-kitses-0,Y
+David Sisk 0,/faculty-staff/david-sisk-0,Y
+John Burke 0,/faculty-staff/john-burke-0,Y
+James Murphy 0,/faculty-staff/james-murphy-0,Y
+Robert Patterson 0,/faculty-staff/robert-patterson-0,Y
+Nancy Noda 0,/faculty-staff/nancy-noda-0,Y
+Felix Kury 0,/faculty-staff/felix-kury-0,Y
+Delphine Perret 0,/faculty-staff/delphine-perret-0,Y
+Oona Patchen 0,/faculty-staff/oona-patchen-0,Y
+John Barsotti 0,/faculty-staff/john-barsotti-0,Y
+Frances Phillips 0,/faculty-staff/frances-phillips-0,Y
+Astrid Proboll 0,/faculty-staff/astrid-proboll-0,Y
+Robert Marcucci 0,/faculty-staff/robert-marcucci-0,Y
+Christina Yao 0,/faculty-staff/christina-yao-0,Y
+Claudia Wilson 0,/faculty-staff/claudia-wilson-0,Y
+Joan Flippin 0,/faculty-staff/joan-flippin-0,Y
+Frederick Choo 0,/faculty-staff/frederick-choo-0,Y
+Albirda Rose 0,/faculty-staff/albirda-rose-0,Y
+Theodore Steiner 0,/faculty-staff/theodore-steiner-0,Y
+David Hemphill 0,/faculty-staff/david-hemphill-0,Y
+Nobuko Takamatsu 0,/faculty-staff/nobuko-takamatsu-0,Y
+Sandra Luft 0,/faculty-staff/sandra-luft-0,Y
+Summer T H Hsia 0,/faculty-staff/summer-t-h-hsia-0,Y
+Karen Holmes 0,/faculty-staff/karen-holmes-0,Y
+Chris Mays 0,/faculty-staff/chris-mays-0,Y
+Carel Bertram 0,/faculty-staff/carel-bertram-0,Y
+Jane Baack 0,/faculty-staff/jane-baack-0,Y
+Victoria Quijano 0,/faculty-staff/victoria-quijano-0,Y
+Ping Hsiao 0,/faculty-staff/ping-hsiao-0,Y
+Gary Pahl 0,/faculty-staff/gary-pahl-0,Y
+Inara Morgenstern 0,/faculty-staff/inara-morgenstern-0,Y
+Joanna Moss 0,/faculty-staff/joanna-moss-0,Y
+Christina Yee 0,/faculty-staff/christina-yee-0,Y
+Mary Hughes Stone 0,/faculty-staff/mary-hughes-stone-0,Y
+25524,/node/25524,Y
+Krissy Moffett 4,/faculty-staff/krissy-moffett-4,Y
+Jessica Cardenas 9,/faculty-staff/jessica-cardenas-9,Y
+33639,/node/33639,Y
+Barry Levine 0,/faculty-staff/barry-levine-0,Y
+Penelope Warren 0,/faculty-staff/penelope-warren-0,Y
+Bernard Wong 0,/faculty-staff/bernard-wong-0,Y
+Joseph Mc Bride 0,/faculty-staff/joseph-mc-bride-0,Y
+Yukihiro Goto 0,/faculty-staff/yukihiro-goto-0,Y
+Elizabeth Whalley 0,/faculty-staff/elizabeth-whalley-0,Y
+Joan Arhelger 0,/faculty-staff/joan-arhelger-0,Y
+Matt Horrigan 0,/faculty-staff/matt-horrigan-0,Y
+Sylvia Walters 0,/faculty-staff/sylvia-walters-0,Y
+Helen Heise 0,/faculty-staff/helen-heise-0,Y
+Virginiaann Shadwick 0,/faculty-staff/virginiaann-shadwick-0,Y
+James Royse 0,/faculty-staff/james-royse-0,Y
+Carol Fox 0,/faculty-staff/carol-fox-0,Y
+James Glenn 0,/faculty-staff/james-glenn-0,Y
+Vicki Casella 0,/faculty-staff/vicki-casella-0,Y
+Jerry Duke 0,/faculty-staff/jerry-duke-0,Y
+Anne Galjour 0,/faculty-staff/anne-galjour-0,Y
+Oliver Johns 0,/faculty-staff/oliver-johns-0,Y
+Michael Graham 0,/faculty-staff/michael-graham-0,Y
+Wan Lee Cheng 0,/faculty-staff/wan-lee-cheng-0,Y
+Ron Beall 0,/faculty-staff/ron-beall-0,Y
+Jiunn Huang 0,/faculty-staff/jiunn-huang-0,Y
+James Wong 0,/faculty-staff/james-wong-0,Y
+Norma Carr Ruffino 0,/faculty-staff/norma-carr-ruffino-0,Y
+Tom Parker 0,/faculty-staff/tom-parker-0,Y
+Rhonnie Washington 0,/faculty-staff/rhonnie-washington-0,Y
+Jeff Rosen 0,/faculty-staff/jeff-rosen-0,Y
+Shy Shenq Liou 0,/faculty-staff/shy-shenq-liou-0,Y
+Shawn Whalen 0,/faculty-staff/shawn-whalen-0,Y
+Larry Whitney 0,/faculty-staff/larry-whitney-0,Y
+Jose Cuellar 0,/faculty-staff/jose-cuellar-0,Y
+Joyce Liou 0,/faculty-staff/joyce-liou-0,Y
+Richard Blood 0,/faculty-staff/richard-blood-0,Y
+Pi Ching Hsu 0,/faculty-staff/pi-ching-hsu-0,Y
+Bruce Robertson 0,/faculty-staff/bruce-robertson-0,Y
+Julia Marshall 0,/faculty-staff/julia-marshall-0,Y
+Steve Dickison 0,/faculty-staff/steve-dickison-0,Y
+Elise Wormuth 0,/faculty-staff/elise-wormuth-0,Y
+Fred Astren 0,/faculty-staff/fred-astren-0,Y
+Yu Chen 0,/faculty-staff/yu-chen-0,Y
+William Mason 0,/faculty-staff/william-mason-0,Y
+Edwin Williams 0,/faculty-staff/edwin-williams-0,Y
+Mary Luckey 0,/faculty-staff/mary-luckey-0,Y
+Don Menn 0,/faculty-staff/don-menn-0,Y
+John Stubbs 0,/faculty-staff/john-stubbs-0,Y
+Luiz Barbosa 0,/faculty-staff/luiz-barbosa-0,Y
+Gayle Davis 0,/faculty-staff/gayle-davis-0,Y
+Corless Smith 0,/faculty-staff/corless-smith-0,Y
+Patricia Porter 0,/faculty-staff/patricia-porter-0,Y
+Robert Cherny 0,/faculty-staff/robert-cherny-0,Y
+Linda Wanek 0,/faculty-staff/linda-wanek-0,Y
+Susan Waldman 0,/faculty-staff/susan-waldman-0,Y
+Larry Kroeker 0,/faculty-staff/larry-kroeker-0,Y
+Asayehgn Desta 0,/faculty-staff/asayehgn-desta-0,Y
+Gilbert Herdt 0,/faculty-staff/gilbert-herdt-0,Y
+Daphne Stannard 0,/faculty-staff/daphne-stannard-0,Y
+Roger Cummings 0,/faculty-staff/roger-cummings-0,Y

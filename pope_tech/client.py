@@ -16,6 +16,7 @@ from .resources import (
     Account,
     Crawls,
     Dashboard,
+    Documents,
     Groups,
     Organizations,
     Reports,
@@ -80,6 +81,7 @@ class PopeTechClient:
         self.groups = Groups(self)
         self.users = Users(self)
         self.websites = Websites(self)
+        self.documents = Documents(self)
         self.scans = Scans(self)
         self.scan_containers = ScanContainers(self)
         self.crawls = Crawls(self)

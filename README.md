@@ -177,6 +177,7 @@ python -m pope_tech request GET /organizations/<slug>/scans -q limit=10 -q page=
 | `client.groups` | `list` |
 | `client.users` | `list`, `iterate`, `get`, `create`, `update`, `delete` |
 | `client.websites` | `list`, `iterate`, `get`, `create`, `update`, `delete`, `list_pages`, `iterate_pages`, `add_pages`, `delete_pages`, `latest_scan_container`, `latest_scan_container_aggregates`, `start_scan` |
+| `client.documents` | `list`, `iterate` — PDF/Word **document accessibility** inventory for a website. Distinct from WAVE "link to PDF" page errors: a site can show 0 page-level PDF errors yet have many inaccessible *documents*. Each doc has `type`, `is_tagged`, `errors`, `alerts`, `passed`, and `scan_items.status` (`error` = the file returned 403/404 to the scanner). `iterate` pages manually because this endpoint returns no pagination metadata. |
 | `client.scans` | `list`, `iterate`, `get`, `pages`, `iterate_pages`, `page_detail`, `accessibility_report`, `start`, `cancel` |
 | `client.scan_containers` | `list`, `iterate`, `active`, `get`, `aggregates`, `cancel`, `cancel_active`, `start_group_scan` |
 | `client.crawls` | `list`, `iterate`, `get`, `start` |

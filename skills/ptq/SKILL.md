@@ -63,6 +63,7 @@ pip install -e .
 | Snapshot of one org | `ptq summary --org <slug>` |
 | Find sites by name/URL fragment | `ptq find <text> [--org <slug>]` |
 | Everything about one site | `ptq site <name\|id> --org <slug>` |
+| **PDF/Word documents that need fixing** on a site | `ptq documents <name\|id> --org <slug>` |
 | Issue totals per category (+ worst items) | `ptq aggregates [--org <slug>] [--top N]` |
 | Ranked / filtered list of any resource | `ptq list <resource> --where … --sort … --top …` |
 | Users in an org | `ptq users --org <slug>` |
@@ -86,6 +87,11 @@ ptq find sonoma                                # fuzzy, across all orgs
 # One website: details + trimmed latest-scan totals
 ptq site library.sonoma.edu --org sonoma
 ptq site adc1e085-194f-428d-a2ef-7c94ef33088b --org sonoma   # by public_id
+
+# Document (PDF/Word) accessibility inventory for one site.
+# For "which PDFs need fixing", use THIS — not WAVE page errors. A site can have
+# 0 "link to PDF" page errors yet 100+ untagged/failing documents.
+ptq documents financialaid --org sonoma   # -> total, untagged, with_errors, scan_failed, accessible
 
 # Dashboard aggregates: per-category totals; --top adds the worst N named items
 ptq aggregates --org east-bay --top 5

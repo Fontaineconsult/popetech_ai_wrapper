@@ -78,6 +78,10 @@ CATALOG = {
         "summary": "per-org snapshot: plan, website/user totals, issue totals",
         "find <text>": "find websites by name/URL fragment + key metrics",
         "site <name|id>": "one website: details + latest-scan issue totals",
+        "documents <name|id>": (
+            "PDF/Word document accessibility summary for one website "
+            "(total, untagged, with-errors, scan-failed, accessible)"
+        ),
         "aggregates": "dashboard issue totals per category (--top N items)",
         "list <resource>": (
             "generic list with --fields/--where/--sort/--desc/--top; "
@@ -92,6 +96,7 @@ CATALOG = {
         "ptq summary",
         "ptq find sonoma",
         "ptq site www.sonoma.edu --org sonoma",
+        "ptq documents financialaid --org sonoma",
         "ptq aggregates --all-orgs --top 5",
         "ptq list websites --all-orgs --where scan_count>0 --sort latest_scan_errors_per_page --top 10 --fields name,latest_scan_errors_per_page",
     ],
@@ -124,6 +129,12 @@ def build_parser() -> argparse.ArgumentParser:
 
     s = sub.add_parser("site", parents=[common], help="One website overview.")
     s.add_argument("name")
+
+    dq = sub.add_parser(
+        "documents", parents=[common],
+        help="Document (PDF/Word) accessibility summary for a website.",
+    )
+    dq.add_argument("name")
 
     a = sub.add_parser("aggregates", parents=[common], help="Dashboard issue totals.")
     a.add_argument("--top", type=int, default=3)
@@ -195,6 +206,8 @@ def _dispatch(agent: Agent, args: argparse.Namespace) -> Any:
         )
     if cmd == "site":
         return agent.website_overview(args.name, org=args.org)
+    if cmd == "documents":
+        return agent.documents_summary(args.name, org=args.org)
     if cmd == "aggregates":
         return agent.aggregates(
             org=args.org, all_orgs=all_orgs, top=args.top, **_kv(args.query)

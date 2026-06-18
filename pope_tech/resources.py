@@ -324,6 +324,68 @@ class Websites(_Resource):
 
 
 # --------------------------------------------------------------------------
+# Documents (PDF / Word accessibility)
+# --------------------------------------------------------------------------
+
+
+class Documents(_Resource):
+    """Document accessibility: PDFs/Word files discovered on a website.
+
+    Pope Tech inventories and scans linked documents (the "Documents" view in
+    the UI) **separately** from page scans, using the Grackle engine. This is
+    NOT the same as the WAVE "Link to PDF" page errors under
+    ``dashboard``/``reports`` aggregates - a page can have zero PDF *link*
+    errors while the site still has many inaccessible *documents*.
+
+    Each document carries ``type`` (``pdf``/``word``), ``is_tagged``,
+    ``errors``, ``alerts``, ``passed``, and a nested ``scan_items`` whose
+    ``status`` is ``error`` when the file itself could not be fetched/scanned
+    (e.g. a 403/404). A document is effectively remediated only when it is
+    tagged, has zero errors, and scanned successfully.
+    """
+
+    def _base(self, website_public_id: str, org: Optional[str]) -> str:
+        return (
+            f"/organizations/{self._org(org)}"
+            f"/websites/{_enc(website_public_id)}/documents"
+        )
+
+    def list(
+        self, website_public_id: str, org: Optional[str] = None, **params: Any
+    ) -> Any:
+        """GET /organizations/{org}/websites/{public_id}/documents (one page)."""
+        return self._http.get(self._base(website_public_id, org), params=params)
+
+    def iterate(
+        self,
+        website_public_id: str,
+        org: Optional[str] = None,
+        *,
+        limit: int = 100,
+        **params: Any,
+    ) -> Iterator[Any]:
+        """Yield every document for a website.
+
+        This endpoint does **not** return pagination metadata, so
+        :meth:`client.paginate` / the shared paginator stop after one page.
+        Here we page manually (``limit``/``page``) until a page shorter than
+        ``limit`` is returned.
+        """
+        page = 1
+        while True:
+            query = {**params, "limit": limit, "page": page}
+            resp = self._http.get(self._base(website_public_id, org), params=query)
+            data = resp.get("data", resp) if isinstance(resp, Mapping) else resp
+            if not isinstance(data, list) or not data:
+                return
+            for item in data:
+                yield item
+            if len(data) < limit:
+                return
+            page += 1
+
+
+# --------------------------------------------------------------------------
 # Scans (deprecated family, still functional)
 # --------------------------------------------------------------------------
 
