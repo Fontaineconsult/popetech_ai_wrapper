@@ -22,6 +22,7 @@ from .resources import (
     Reports,
     Scans,
     ScanContainers,
+    Settings,
     Tokens,
     Users,
     Websites,
@@ -78,6 +79,7 @@ class PopeTechClient:
         # Resource namespaces.
         self.account = Account(self)
         self.organizations = Organizations(self)
+        self.settings = Settings(self)
         self.groups = Groups(self)
         self.users = Users(self)
         self.websites = Websites(self)

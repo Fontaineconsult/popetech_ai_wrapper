@@ -193,8 +193,9 @@ def test_paginate_respects_max_items():
 def test_client_resource_namespaces():
     client = PopeTechClient(token="x")
     for attr in (
-        "account", "organizations", "groups", "users", "websites",
-        "scans", "scan_containers", "crawls", "reports", "dashboard", "tokens",
+        "account", "organizations", "settings", "groups", "users", "websites",
+        "documents", "scans", "scan_containers", "crawls", "reports",
+        "dashboard", "tokens",
     ):
         assert hasattr(client, attr)
 

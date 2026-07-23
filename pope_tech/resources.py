@@ -14,9 +14,9 @@ methods (create/update/delete/start/cancel) are blocked when the client is in
 
 from __future__ import annotations
 
-from typing import Any, Iterator, List, Mapping, Optional
+from typing import Any, Iterator, List, Mapping, Optional, Union
 
-from .exceptions import PopeTechError
+from .exceptions import PopeTechError, ValidationError
 from .http import Transport
 
 
@@ -91,6 +91,154 @@ class Organizations(_Resource):
     def get(self, org: Optional[str] = None) -> Any:
         """GET /organizations/{org} - name, slug, limits, status."""
         return self._http.get(f"/organizations/{self._org(org)}")
+
+
+class Settings(_Resource):
+    """Organization settings (the Admin -> Settings screens in the UI).
+
+    ``GET /organizations/{org}/settings`` returns every setting keyed by name,
+    each as ``{"key": ..., "value": ...}``. Values are simple strings/ints or
+    nested objects (``emails``, ``organization_defaults``, ``shibboleth``).
+
+    Writes go to ``PUT /organizations/{org}/settings?type={type}`` where
+    ``type`` names the settings *form* being saved and the JSON body carries
+    only that form's fields. Sending a body without a type fails with
+    400 "Must provide settings type". These shapes are not in the public API
+    docs; they were confirmed against the official web app's network calls
+    (app.pope.tech JS bundle, chunk ``671.*.js``).
+
+    Known types and their body fields:
+
+    - ``email-reports``: ``report_subject`` (<=255 chars), ``report_body``
+      (required, <=500 chars).
+    - ``email-invites``: ``invite_subject``, ``invite_message``,
+      ``support_team_name``, ``support_team_email`` (email required whenever
+      name is set). Both email types read from and write into the single
+      stored ``emails`` setting; the server merges fields per type.
+    - ``organization_defaults``: the org-wide default crawl/scan options
+      (same shape as the stored ``organization_defaults`` value).
+    - ``security``: e.g. ``session_expire_on_close`` (boolean).
+    - ``shibboleth``: SSO configuration (``enabled`` and ``create_users``
+      are booleans).
+    - ``accessibility_progress_report``: ``report_email``, ``support_email``.
+    - ``default_timezone``: ``default_timezone`` (IANA zone name).
+
+    Feature toggles use a separate sub-path (:meth:`update_features`).
+    """
+
+    #: Max lengths enforced by the web UI's report-email form.
+    REPORT_SUBJECT_MAX = 255
+    REPORT_BODY_MAX = 500
+
+    def _base(self, org: Optional[str]) -> str:
+        return f"/organizations/{self._org(org)}/settings"
+
+    def all(self, org: Optional[str] = None) -> Any:
+        """GET /organizations/{org}/settings - every setting, raw envelope."""
+        return self._http.get(self._base(org))
+
+    def get(self, key: str, org: Optional[str] = None) -> Any:
+        """The ``value`` of one setting (e.g. ``emails``), or None if absent."""
+        body = self.all(org)
+        data = body.get("data", body) if isinstance(body, Mapping) else {}
+        entry = data.get(key) if isinstance(data, Mapping) else None
+        if isinstance(entry, Mapping):
+            return entry.get("value")
+        return entry
+
+    def update(
+        self, type: str, values: Mapping[str, Any], org: Optional[str] = None
+    ) -> Any:
+        """PUT /organizations/{org}/settings?type={type} - save one form.
+
+        ``values`` is the complete field set for that form (see the class
+        docstring). The server rejects unknown/missing types with 400.
+        """
+        return self._http.put(
+            self._base(org), params={"type": type}, json=dict(values)
+        )
+
+    def update_report_email(
+        self,
+        *,
+        subject: Optional[str] = None,
+        body: Optional[str] = None,
+        org: Optional[str] = None,
+    ) -> Any:
+        """Update the scan-report notification email (type ``email-reports``).
+
+        The UI always submits both fields together, so when one is omitted the
+        current value is fetched and re-sent to avoid clobbering it.
+        """
+        if subject is None or body is None:
+            current = self.get("emails", org) or {}
+            if subject is None:
+                subject = current.get("report_subject", "")
+            if body is None:
+                body = current.get("report_body", "")
+        if len(subject) > self.REPORT_SUBJECT_MAX:
+            raise ValidationError(
+                f"report_subject exceeds {self.REPORT_SUBJECT_MAX} characters "
+                f"({len(subject)}); the API/UI rejects longer subjects.",
+                errors={"report_subject": ["max length exceeded"]},
+            )
+        if len(body) > self.REPORT_BODY_MAX:
+            raise ValidationError(
+                f"report_body exceeds {self.REPORT_BODY_MAX} characters "
+                f"({len(body)}); the API/UI rejects longer bodies.",
+                errors={"report_body": ["max length exceeded"]},
+            )
+        return self.update(
+            "email-reports",
+            {"report_subject": subject, "report_body": body},
+            org,
+        )
+
+    def update_invite_email(
+        self,
+        *,
+        subject: Optional[str] = None,
+        message: Optional[str] = None,
+        support_team_name: Optional[str] = None,
+        support_team_email: Optional[str] = None,
+        org: Optional[str] = None,
+    ) -> Any:
+        """Update the user-invite email (type ``email-invites``).
+
+        Omitted fields keep their current value (fetched and re-sent, matching
+        how the UI submits the whole form). ``support_team_email`` must be set
+        whenever ``support_team_name`` is - the server validates the pair.
+        """
+        fields = {
+            "invite_subject": subject,
+            "invite_message": message,
+            "support_team_name": support_team_name,
+            "support_team_email": support_team_email,
+        }
+        if any(v is None for v in fields.values()):
+            current = self.get("emails", org) or {}
+            for key, value in fields.items():
+                if value is None:
+                    fields[key] = current.get(key, "")
+        return self.update("email-invites", fields, org)
+
+    def update_features(
+        self,
+        features: Union[Mapping[str, Any], List[Mapping[str, Any]]],
+        org: Optional[str] = None,
+    ) -> Any:
+        """PUT /organizations/{org}/settings/features - toggle feature flags.
+
+        ``features`` is either ``{key: value, ...}`` or the API's native
+        ``[{"key": ..., "value": ...}, ...]`` list.
+        """
+        if isinstance(features, Mapping):
+            payload = [{"key": k, "value": v} for k, v in features.items()]
+        else:
+            payload = [dict(f) for f in features]
+        return self._http.put(
+            f"{self._base(org)}/features", json={"features": payload}
+        )
 
 
 class Groups(_Resource):

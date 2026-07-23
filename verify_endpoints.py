@@ -88,6 +88,7 @@ class Verifier:
                 continue
             print(f"{DIM}-- org: {slug} --{RESET}")
             self.check(f"[{slug}] GET org", lambda s=slug: c.organizations.get(s))
+            self.check(f"[{slug}] GET settings", lambda s=slug: c.settings.all(s))
             self.check(f"[{slug}] GET groups", lambda s=slug: c.groups.list(s))
             self.check(f"[{slug}] GET users", lambda s=slug: c.users.list(s))
             self.check(f"[{slug}] GET scans", lambda s=slug: c.scans.list(s, limit=5))

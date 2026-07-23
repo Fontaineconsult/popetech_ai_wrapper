@@ -344,6 +344,66 @@ class Agent:
             return len(resp)
         return None
 
+    # -- settings ----------------------------------------------------------
+
+    def org_settings(
+        self,
+        org: Optional[str] = None,
+        key: Optional[str] = None,
+        *,
+        full: bool = False,
+    ) -> Any:
+        """Org settings, trimmed for querying.
+
+        With ``key`` (e.g. ``"emails"``) returns just that setting's value.
+        Otherwise returns ``{key: value}`` for every setting; bulky blobs
+        (the shibboleth certificate/metadata) are elided unless ``full``.
+        """
+        slug = self.resolve_org(org)
+        if key:
+            return self.client.settings.get(key, org=slug)
+        raw = self.client.settings.all(org=slug)
+        data = _unwrap(raw) or {}
+        out: Dict[str, Any] = {}
+        for name, entry in data.items():
+            value = entry.get("value") if isinstance(entry, Mapping) else entry
+            if not full and isinstance(value, Mapping):
+                value = {
+                    k: ("<elided>" if isinstance(v, str) and len(v) > 500 else v)
+                    for k, v in value.items()
+                }
+            out[name] = value
+        return out
+
+    def update_setting(
+        self, type: str, values: Mapping[str, Any], *, org: Optional[str] = None
+    ) -> Any:
+        """Save one settings form (``PUT settings?type=...``).
+
+        Requires a writable agent; in read-only mode this raises
+        :class:`SafeModeError` before touching the network. See
+        :class:`pope_tech.resources.Settings` for the known types/shapes.
+        """
+        return self.client.settings.update(type, values, org=self.resolve_org(org))
+
+    def set_report_email(
+        self,
+        *,
+        subject: Optional[str] = None,
+        body: Optional[str] = None,
+        org: Optional[str] = None,
+    ) -> Any:
+        """Update the scan-report notification email (subject and/or body)."""
+        return self.client.settings.update_report_email(
+            subject=subject, body=body, org=self.resolve_org(org)
+        )
+
+    def set_invite_email(self, *, org: Optional[str] = None, **fields: Any) -> Any:
+        """Update the user-invite email; omitted fields keep current values."""
+        return self.client.settings.update_invite_email(
+            org=self.resolve_org(org), **fields
+        )
+
     # -- generic analytical list ------------------------------------------
 
     _LISTABLE = {

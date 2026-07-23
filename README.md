@@ -174,6 +174,7 @@ python -m pope_tech request GET /organizations/<slug>/scans -q limit=10 -q page=
 |---|---|
 | `client.account` | `status`, `me`, `organizations`, `wave_documentation` |
 | `client.organizations` | `get` |
+| `client.settings` | `all`, `get`, `update`, `update_report_email`, `update_invite_email`, `update_features` — org settings (see below) |
 | `client.groups` | `list` |
 | `client.users` | `list`, `iterate`, `get`, `create`, `update`, `delete` |
 | `client.websites` | `list`, `iterate`, `get`, `create`, `update`, `delete`, `list_pages`, `iterate_pages`, `add_pages`, `delete_pages`, `latest_scan_container`, `latest_scan_container_aggregates`, `start_scan` |
@@ -187,6 +188,43 @@ python -m pope_tech request GET /organizations/<slug>/scans -q limit=10 -q page=
 
 Every org-scoped method takes an `org="slug"` argument that defaults to
 `client.default_org`.
+
+## Organization settings (incl. notification emails)
+
+The settings endpoints are **not in the public API docs**; the payload shapes
+were confirmed against the official web app's network calls. Reads return every
+setting keyed by name; writes go to `PUT /organizations/{org}/settings?type={type}`
+where `type` names the settings *form* and the body carries only that form's
+fields (a body without a type fails with 400 "Must provide settings type").
+
+Known types: `email-reports` (`report_subject` ≤255, `report_body` ≤500),
+`email-invites` (`invite_subject`, `invite_message`, `support_team_name`,
+`support_team_email`), `organization_defaults`, `security`, `shibboleth`,
+`accessibility_progress_report`, `default_timezone`. Feature toggles use
+`PUT settings/features` with `{"features": [{"key", "value"}, ...]}`.
+
+Both email types read from and write into the single stored `emails` setting;
+the server merges per type (verified live: a report-only PUT left the invite
+fields untouched). The convenience methods prefill omitted fields from current
+values, so partial updates are safe:
+
+```python
+client.settings.get("emails", org="sonoma-state-university")
+client.settings.update_report_email(
+    subject="New subject [date]", body="New body ...",
+    org="sonoma-state-university",
+)
+```
+
+Or via the query CLI:
+
+```bash
+ptq settings emails --org sonoma
+ptq settings-set email-reports --org sonoma --write \
+    -f 'report_subject=New subject [date]' -f 'report_body=New body'
+ptq settings-set default_timezone --org sonoma --write \
+    -f default_timezone=America/Los_Angeles
+```
 
 ## Verifying endpoints
 
@@ -207,7 +245,7 @@ Offline unit tests (no network) cover transport, error mapping, pagination, and
 the safe-mode guard:
 
 ```bash
-python -m pytest -q     # 18 passed
+python -m pytest -q     # 48 passed
 ```
 
 ## Safety notes
@@ -235,4 +273,5 @@ verify_endpoints.py  # live read-only endpoint verification
 tests/
   test_smoke.py      # offline tests: transport, errors, pagination, safe-mode
   test_agent.py      # offline tests: projection + Agent facade
+  test_settings.py   # offline tests: settings payload shapes + safety
 ```

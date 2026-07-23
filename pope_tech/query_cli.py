@@ -88,6 +88,18 @@ CATALOG = {
             "resources: websites, scans, scan-containers, crawls, reports, users"
         ),
         "users": "list users in an org",
+        "settings [key]": (
+            "org settings, trimmed ('--full' keeps big blobs); with a key "
+            "(e.g. 'emails') just that value"
+        ),
+        "settings-set <type>": (
+            "save one settings form (--write required); -f k=v fields or -d "
+            "JSON body; types: email-reports (report_subject, report_body), "
+            "email-invites (invite_subject, invite_message, support_team_name, "
+            "support_team_email), organization_defaults, security, shibboleth, "
+            "accessibility_progress_report, default_timezone; email types "
+            "prefill omitted fields from current values"
+        ),
         "raw <METHOD> <path>": "call any endpoint; -q k=v query, -d JSON body",
         "catalog": "print this capability catalog",
     },
@@ -153,6 +165,21 @@ def build_parser() -> argparse.ArgumentParser:
     u = sub.add_parser("users", parents=[common], help="List users in an org.")
     u.add_argument("--fields", type=_split_fields, default=None)
 
+    st = sub.add_parser("settings", parents=[common], help="Org settings (trimmed).")
+    st.add_argument("key", nargs="?", default=None, help="One setting, e.g. emails.")
+    st.add_argument("--full", action="store_true", help="Keep large blobs.")
+
+    ss = sub.add_parser(
+        "settings-set", parents=[common],
+        help="Save one settings form (requires --write).",
+    )
+    ss.add_argument("type", help="Settings type, e.g. email-reports.")
+    ss.add_argument(
+        "-f", "--field", action="append", default=[], metavar="K=V",
+        help="Form field; repeatable. Email types prefill omitted fields.",
+    )
+    ss.add_argument("-d", "--data", default=None, help="JSON body (overrides -f).")
+
     r = sub.add_parser("raw", parents=[common], help="Call any endpoint directly.")
     r.add_argument("method")
     r.add_argument("path")
@@ -214,6 +241,29 @@ def _dispatch(agent: Agent, args: argparse.Namespace) -> Any:
         )
     if cmd == "users":
         return agent.query("users", org=args.org, all_orgs=all_orgs, fields=args.fields)
+    if cmd == "settings":
+        return agent.org_settings(args.org, args.key, full=args.full)
+    if cmd == "settings-set":
+        values = json.loads(args.data) if args.data else _kv(args.field)
+        if not values:
+            raise SystemExit("settings-set needs -f k=v fields or a -d JSON body")
+        # Email forms get partial-update semantics: omitted fields are
+        # prefilled from the current values instead of being blanked.
+        if args.type == "email-reports" and not args.data:
+            return agent.set_report_email(
+                subject=values.get("report_subject"),
+                body=values.get("report_body"),
+                org=args.org,
+            )
+        if args.type == "email-invites" and not args.data:
+            return agent.set_invite_email(
+                subject=values.get("invite_subject"),
+                message=values.get("invite_message"),
+                support_team_name=values.get("support_team_name"),
+                support_team_email=values.get("support_team_email"),
+                org=args.org,
+            )
+        return agent.update_setting(args.type, values, org=args.org)
     if cmd == "list":
         return agent.query(
             args.resource, org=args.org, all_orgs=all_orgs,
