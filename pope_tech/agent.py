@@ -14,10 +14,14 @@ It is read-only by default (``safe_mode=True``); construct with
 
 from __future__ import annotations
 
+import datetime as dt
 import difflib
+import hashlib
+import json
 import re
 from typing import Any, Dict, List, Mapping, Optional, Sequence
 
+from . import wave_categories as wc
 from .client import PopeTechClient
 from .projection import apply_filters, pluck, project, sort_items
 
@@ -38,6 +42,17 @@ WEBSITE_FIELDS = (
 )
 
 _UUID_RE = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-", re.IGNORECASE)
+_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+SNAPSHOT_SCHEMA = "popetech-metric-snapshot/1"
+
+
+def _today() -> dt.date:
+    return dt.date.today()
+
+
+def _utcnow() -> dt.datetime:
+    return dt.datetime.now(dt.timezone.utc)
 
 
 def _unwrap(value: Any) -> Any:
@@ -45,10 +60,21 @@ def _unwrap(value: Any) -> Any:
 
 
 def _num(value: Any) -> float:
+    if isinstance(value, str):
+        value = value.replace(",", "")  # counts can arrive as "1,112"
     try:
         return float(value)
     except (TypeError, ValueError):
         return 0.0
+
+
+def _item_rows(items: Any) -> List[Any]:
+    """Aggregate ``items`` as a list: errors/alerts send a list, others a dict."""
+    if isinstance(items, Mapping):
+        return list(items.values())
+    if isinstance(items, list):
+        return items
+    return []
 
 
 class Agent:
@@ -273,9 +299,9 @@ class Agent:
             if total is None and not items:
                 continue  # skip empty/placeholder blocks (e.g. "totals": null)
             entry: Dict[str, Any] = {"total": total}
-            if top and isinstance(items, Mapping):
+            if top and items:
                 ranked = sorted(
-                    (i for i in items.values() if isinstance(i, Mapping)),
+                    (i for i in _item_rows(items) if isinstance(i, Mapping)),
                     key=lambda i: _num(i.get("count")),
                     reverse=True,
                 )[:top]
@@ -304,6 +330,195 @@ class Agent:
             raw = self.client.dashboard.aggregates(org=slug, **filters)
             out[slug] = self.summarize_aggregates(raw, top=top)
         return out if (all_orgs or len(out) != 1) else next(iter(out.values()))
+
+    # -- metric snapshots --------------------------------------------------
+
+    def metric_snapshot(
+        self,
+        org: Optional[str] = None,
+        as_of: Optional[str] = None,
+        include_breakdown: bool = False,
+    ) -> Dict[str, Any]:
+        """One ``popetech-metric-snapshot/1`` record for an org on a date.
+
+        ``as_of`` is ``YYYY-MM-DD``; ``None`` means today, pulled without a
+        ``date_filter``. Read-only. With ``include_breakdown`` the result also
+        carries the serialized breakdown file under ``_breakdown``, which is not
+        part of the contract: callers write it out and drop the key.
+        """
+        slug = self.resolve_org(org)
+        today = _today().isoformat()
+        if as_of is not None:
+            as_of = as_of.strip()
+            try:
+                if not _DATE_RE.match(as_of):
+                    raise ValueError
+                dt.date.fromisoformat(as_of)
+            except ValueError:
+                # The API ignores any other format and returns current data.
+                raise ValueError(f"as_of must be YYYY-MM-DD, got {as_of!r}") from None
+        query = {"date_filter": as_of or today}
+        retrieved_at = _utcnow().replace(microsecond=0).isoformat().replace("+00:00", "Z")
+        filters = {"date_filter": as_of} if as_of else {}
+        raw = self.client.dashboard.aggregates(org=slug, **filters)
+        as_of = as_of or today
+
+        sites: Optional[List[Any]] = None
+        if as_of == today:
+            sites = list(self.client.websites.iterate(org=slug))
+
+        name = next((o["name"] for o in self.orgs() if o["slug"] == slug), None)
+        snapshot: Dict[str, Any] = {
+            "schema": SNAPSHOT_SCHEMA,
+            "category_map_version": wc.CATEGORY_MAP_VERSION,
+            "org": {"slug": slug, "campus": wc.CAMPUS_CODES.get(slug), "name": name},
+            "as_of": as_of,
+            "source": {
+                "tool": "pope-tech",
+                "endpoint": f"/organizations/{slug}/reports/aggregates",
+                "query": query,
+                "retrieved_at": retrieved_at,
+            },
+        }
+        snapshot.update(self._snapshot_metrics(raw, sites))
+
+        if include_breakdown:
+            breakdown = {"aggregates": raw, "websites": sites}
+            text = json.dumps(
+                breakdown, sort_keys=True, indent=2, ensure_ascii=False, default=str
+            ) + "\n"
+            stem = snapshot["org"]["campus"] or slug
+            snapshot["breakdown_file"] = {
+                "path": f"{stem}_{as_of}_breakdown.json",
+                "sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(),
+            }
+            snapshot["_breakdown"] = text
+        else:
+            snapshot["breakdown_file"] = None
+        return snapshot
+
+    def metric_snapshots(
+        self,
+        orgs: Sequence[Optional[str]],
+        dates: Sequence[Optional[str]],
+        include_breakdown: bool = False,
+    ) -> List[Dict[str, Any]]:
+        """Snapshots for every org x date, one request at a time (rate limits)."""
+        return [
+            self.metric_snapshot(org, as_of, include_breakdown=include_breakdown)
+            for org in orgs
+            for as_of in dates
+        ]
+
+    @staticmethod
+    def _snapshot_metrics(
+        raw: Any, sites: Optional[List[Any]]
+    ) -> Dict[str, Any]:
+        """The data part of a snapshot: has_data, coverage, errors, alerts."""
+        results = pluck(raw, "data.results")
+        if results is None:
+            results = pluck(raw, "results", {})
+        if not isinstance(results, Mapping):
+            results = {}
+        errors_block = results.get("errors") or {}
+        alerts_block = results.get("alerts") or {}
+        pages = int(_num(pluck(results, "totals.pages")))
+        # Before history starts the API sends zeros, not an error. That means
+        # "no data", never "no errors".
+        has_data = pages > 0 and any(
+            _num(block.get("total")) or _item_rows(block.get("items"))
+            for block in results.values()
+            if isinstance(block, Mapping)
+        )
+
+        coverage: Dict[str, Any] = {
+            "pages": pages if has_data else None,
+            "pages_delta": (
+                int(_num(pluck(results, "totals.pages_delta"))) if has_data else None
+            ),
+            "sites_total": None,
+            "sites_scanned": None,
+            "sites_basis": "current" if sites is not None else "unavailable_for_past_dates",
+        }
+        if sites is not None and has_data:
+            coverage["sites_total"] = len(sites)
+            coverage["sites_scanned"] = sum(
+                1 for s in sites if _num(s.get("scan_count")) > 0
+            )
+
+        if not has_data:
+            return {
+                "has_data": False,
+                "coverage": coverage,
+                "errors": {
+                    "incl_contrast": None,
+                    "excl_contrast": None,
+                    "excl_contrast_per_page": None,
+                    "categories": {
+                        key: {"count": None, "pages": None}
+                        for key, _, _ in wc.CATEGORIES
+                    },
+                    "types": [],
+                    "unmapped_error_keys": [],
+                },
+                "alerts": {"total": None, "per_page": None},
+            }
+
+        def rate(count: Optional[int]) -> Optional[float]:
+            return round(count / pages, 4) if count is not None and pages else None
+
+        types = []
+        for item in _item_rows(errors_block.get("items")):
+            if not isinstance(item, Mapping):
+                continue
+            key = item.get("key")
+            types.append({
+                "key": key,
+                "name": item.get("name"),
+                "category": wc.category_for(key),
+                "count": int(_num(item.get("count"))),
+                "pages": int(_num(item.get("pages"))),
+            })
+        types.sort(key=lambda t: t["count"], reverse=True)
+
+        categories: Dict[str, Dict[str, Any]] = {}
+        for key, _, _ in wc.CATEGORIES:
+            members = [t for t in types if t["category"] == key]
+            only = wc.single_type(key)
+            categories[key] = {
+                "count": sum(t["count"] for t in members),
+                "pages": (
+                    sum(t["pages"] for t in members if t["key"] == only)
+                    if only else None
+                ),
+            }
+
+        incl = int(_num(errors_block.get("total")))
+        contrast = categories["contrast"]["count"]
+        excl = sum(c["count"] for k, c in categories.items() if k != "contrast")
+        summed = sum(c["count"] for c in categories.values())
+        if summed != incl or excl != incl - contrast:
+            raise ValueError(
+                f"Snapshot invariant failed: categories sum to {summed}, "
+                f"errors.total is {incl}, contrast is {contrast}; not writing"
+            )
+
+        alerts_total = int(_num(alerts_block.get("total")))
+        return {
+            "has_data": True,
+            "coverage": coverage,
+            "errors": {
+                "incl_contrast": incl,
+                "excl_contrast": excl,
+                "excl_contrast_per_page": rate(excl),
+                "categories": categories,
+                "types": types,
+                "unmapped_error_keys": sorted(
+                    str(t["key"]) for t in types if t["category"] == wc.OTHER
+                ),
+            },
+            "alerts": {"total": alerts_total, "per_page": rate(alerts_total)},
+        }
 
     # -- per-org snapshot --------------------------------------------------
 
