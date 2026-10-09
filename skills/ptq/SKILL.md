@@ -65,6 +65,7 @@ pip install -e .
 | Everything about one site | `ptq site <name\|id> --org <slug>` |
 | **PDF/Word documents that need fixing** on a site | `ptq documents <name\|id> --org <slug>` |
 | Issue totals per category (+ worst items) | `ptq aggregates [--org <slug>] [--top N]` |
+| Dated metric snapshot JSON for the ATI graph | `ptq metric-snapshot [--org <slug>\|--all-orgs] [--as-of YYYY-MM-DD] [--out DIR]` |
 | Ranked / filtered list of any resource | `ptq list <resource> --where … --sort … --top …` |
 | Users in an org | `ptq users --org <slug>` |
 | Any endpoint, documented or not | `ptq raw <METHOD> <path>` |
@@ -96,6 +97,12 @@ ptq documents financialaid --org sonoma   # -> total, untagged, with_errors, sca
 # Dashboard aggregates: per-category totals; --top adds the worst N named items
 ptq aggregates --org east-bay --top 5
 ptq aggregates --all-orgs --top 3
+
+# Metric snapshot JSON (popetech-metric-snapshot/1) for the ATI graph.
+# errors.incl_contrast already contains contrast; has_data:false = no history yet.
+ptq metric-snapshot --org sonoma                               # today, printed
+ptq metric-snapshot --all-orgs --as-of 2026-10-01 --out snapshots/
+ptq metric-snapshot --all-orgs --monthly-from 2026-01-01 --out snapshots/ --include-breakdown
 
 # Generic analytical list — the workhorse
 ptq list websites --org sonoma \

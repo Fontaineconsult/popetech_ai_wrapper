@@ -41,6 +41,28 @@ Replace `<slug>` with a fuzzy org (`sonoma`, `sfsu`, `east-bay`) or full slug.
 | Totals across all orgs | `ptq aggregates --all-orgs --top 3` |
 | Just the totals, no item breakdown | `ptq aggregates --org <slug> --top 0` |
 
+## Metric snapshots (for ATI_Analysis)
+
+`ptq metric-snapshot` writes `popetech-metric-snapshot/1` JSON: WAVE errors
+grouped into 8 categories (map in `pope_tech/wave_categories.py`) plus every raw
+type, alerts, and page coverage. Read-only; `--write` exits with code 4.
+
+| Question | Command |
+|---|---|
+| Snapshot of one org, today | `ptq metric-snapshot --org sonoma` |
+| All orgs on a date, to files | `ptq metric-snapshot --all-orgs --as-of 2026-10-01 --out snapshots/` |
+| Monthly backfill | `ptq metric-snapshot --all-orgs --monthly-from 2026-01-01 --out snapshots/` |
+| Keep the raw payload as evidence | add `--include-breakdown` (writes `<campus>_<as_of>_breakdown.json`, sha256 in the snapshot) |
+
+Reading snapshots:
+- `errors.incl_contrast` is Pope Tech's `errors.total`, which **already includes
+  contrast**. Never add `contrast` to it. Use `excl_contrast` for non-contrast errors.
+- `has_data: false` (all counts `null`) means the date is before Pope Tech history
+  for that org. It does not mean zero errors.
+- Page scope changes a lot between dates, so compare `*_per_page`, not raw counts.
+- Site counts exist only for today; past dates have `sites_basis:
+  "unavailable_for_past_dates"`.
+
 ## People
 
 | Question | Command |
