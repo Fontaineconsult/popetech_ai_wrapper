@@ -89,7 +89,10 @@ CATALOG = {
             "read-only popetech-metric-snapshot/1 JSON per org per date: WAVE "
             "errors in 8 categories (+ raw types), alerts, page coverage; "
             "--as-of YYYY-MM-DD (repeatable) or --monthly-from YYYY-MM-DD, "
-            "--out DIR writes <campus>_<as_of>.json, --include-breakdown"
+            "--out DIR writes <campus>_<as_of>.json, --include-breakdown. "
+            "Exit 0 ok; 2 bad date; 4 --write given; 5 some dates skipped "
+            "because Pope Tech's payload didn't add up (listed under "
+            "'skipped', the rest still written)"
         ),
         "list <resource>": (
             "generic list with --fields/--where/--sort/--desc/--top; "
@@ -167,10 +170,10 @@ def build_parser() -> argparse.ArgumentParser:
     )
     ms.add_argument(
         "--as-of", action="append", default=[], metavar="YYYY-MM-DD",
-        help="Snapshot date; repeatable. Default: today.",
+        type=_iso_date, help="Snapshot date; repeatable. Default: today.",
     )
     ms.add_argument(
-        "--monthly-from", default=None, metavar="YYYY-MM-DD",
+        "--monthly-from", default=None, metavar="YYYY-MM-DD", type=_iso_date,
         help="The 1st of each month from this date up to today, plus today.",
     )
     ms.add_argument("--out", default=None, metavar="DIR", help="Write files here.")
@@ -225,16 +228,29 @@ def _kv(pairs: List[str]) -> dict:
     return out
 
 
+def _iso_date(value: str) -> str:
+    """argparse type for YYYY-MM-DD; a bad date is a usage error (exit 2).
+
+    The API silently ignores any other format and returns current data, so a
+    typo must never reach it.
+    """
+    value = value.strip()
+    try:
+        if len(value) != 10:
+            raise ValueError
+        dt.date.fromisoformat(value)
+    except ValueError:
+        raise argparse.ArgumentTypeError(
+            f"expected YYYY-MM-DD, got {value!r}"
+        ) from None
+    return value
+
+
 def _snapshot_dates(as_of: List[str], monthly_from: Optional[str]) -> List[Optional[str]]:
     """Dates for ``metric-snapshot``; ``None`` is today, pulled undated."""
     dates: List[Optional[str]] = list(dict.fromkeys(as_of))
     if monthly_from:
-        try:
-            start = dt.date.fromisoformat(monthly_from)
-        except ValueError:
-            raise ValueError(
-                f"--monthly-from must be YYYY-MM-DD, got {monthly_from!r}"
-            ) from None
+        start = dt.date.fromisoformat(monthly_from)
         today = dt.date.today()
         month = start.replace(day=1)
         if month < start:
@@ -267,6 +283,14 @@ def _write_snapshots(snapshots: List[dict], out: str) -> List[str]:
     return written
 
 
+class _PartialResult(Exception):
+    """Output to print before exiting 5: some snapshots were skipped."""
+
+    def __init__(self, result: Any) -> None:
+        super().__init__("partial result")
+        self.result = result
+
+
 def run(argv: List[str]) -> int:
     args = build_parser().parse_args(argv)
     if args.command == "metric-snapshot" and args.write:
@@ -275,6 +299,12 @@ def run(argv: List[str]) -> int:
     agent = Agent(token=args.token, writable=args.write, default_org=args.org)
     try:
         result = _dispatch(agent, args)
+    except _PartialResult as partial:
+        _emit(partial.result, compact=args.compact)
+        for item in partial.result["skipped"]:
+            print(f"skipped: {item['org']} {item['as_of']}: {item['error']}",
+                  file=sys.stderr)
+        return 5
     except (PopeTechError, ValueError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         if getattr(exc, "errors", None):
@@ -313,15 +343,24 @@ def _dispatch(agent: Agent, args: argparse.Namespace) -> Any:
         )
     if cmd == "metric-snapshot":
         orgs = agent._org_slugs() if all_orgs else [args.org]
+        skipped: List[dict] = []
         snapshots = agent.metric_snapshots(
             orgs, _snapshot_dates(args.as_of, args.monthly_from),
-            include_breakdown=args.include_breakdown,
+            include_breakdown=args.include_breakdown, skipped=skipped,
         )
         if args.out:
-            return {"written": _write_snapshots(snapshots, args.out)}
-        for snap in snapshots:
-            snap.pop("_breakdown", None)
-        return snapshots[0] if len(snapshots) == 1 else snapshots
+            result: Any = {"written": _write_snapshots(snapshots, args.out)}
+        else:
+            for snap in snapshots:
+                snap.pop("_breakdown", None)
+            result = snapshots[0] if len(snapshots) == 1 else snapshots
+        if skipped:
+            if not args.out:
+                result = {"snapshots": snapshots, "skipped": skipped}
+            else:
+                result["skipped"] = skipped
+            raise _PartialResult(result)
+        return result
     if cmd == "users":
         return agent.query("users", org=args.org, all_orgs=all_orgs, fields=args.fields)
     if cmd == "settings":

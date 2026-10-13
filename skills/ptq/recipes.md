@@ -45,7 +45,10 @@ Replace `<slug>` with a fuzzy org (`sonoma`, `sfsu`, `east-bay`) or full slug.
 
 `ptq metric-snapshot` writes `popetech-metric-snapshot/1` JSON: WAVE errors
 grouped into 8 categories (map in `pope_tech/wave_categories.py`) plus every raw
-type, alerts, and page coverage. Read-only; `--write` exits with code 4.
+type, alerts, and page coverage. Read-only. `--org` also takes the campus codes
+`sfsu`, `ssu`, `csueb`. Exit codes: 0 ok; 2 bad date; 4 `--write` given; 5 some
+dates skipped because Pope Tech's own payload did not add up (the rest are still
+written, the skipped ones are listed under `skipped`).
 
 | Question | Command |
 |---|---|

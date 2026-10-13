@@ -47,6 +47,10 @@ _DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 SNAPSHOT_SCHEMA = "popetech-metric-snapshot/1"
 
 
+class SnapshotInvariantError(ValueError):
+    """A Pope Tech payload whose error types don't add up to its total."""
+
+
 def _today() -> dt.date:
     return dt.date.today()
 
@@ -130,6 +134,9 @@ class Agent:
         for o in orgs:  # exact slug
             if o["slug"] == needle:
                 return o["slug"]
+        for slug, code in wc.CAMPUS_CODES.items():  # campus code (sfsu, ssu, csueb)
+            if code == needle and slug in self._org_slugs():
+                return slug
         for o in orgs:  # substring on slug or name
             if needle in o["slug"].lower() or needle in (o["name"] or "").lower():
                 return o["slug"]
@@ -402,13 +409,30 @@ class Agent:
         orgs: Sequence[Optional[str]],
         dates: Sequence[Optional[str]],
         include_breakdown: bool = False,
+        skipped: Optional[List[Dict[str, Any]]] = None,
     ) -> List[Dict[str, Any]]:
-        """Snapshots for every org x date, one request at a time (rate limits)."""
-        return [
-            self.metric_snapshot(org, as_of, include_breakdown=include_breakdown)
-            for org in orgs
-            for as_of in dates
-        ]
+        """Snapshots for every org x date, one request at a time (rate limits).
+
+        A snapshot whose payload fails the invariant raises, unless ``skipped``
+        is given: then it is recorded there (org, as_of, error) and the loop
+        carries on, so one inconsistent Pope Tech day doesn't sink a backfill.
+        """
+        out: List[Dict[str, Any]] = []
+        for org in orgs:
+            for as_of in dates:
+                try:
+                    out.append(self.metric_snapshot(
+                        org, as_of, include_breakdown=include_breakdown
+                    ))
+                except SnapshotInvariantError as exc:
+                    if skipped is None:
+                        raise
+                    skipped.append({
+                        "org": self.resolve_org(org),
+                        "as_of": as_of or _today().isoformat(),
+                        "error": str(exc),
+                    })
+        return out
 
     @staticmethod
     def _snapshot_metrics(
@@ -498,7 +522,7 @@ class Agent:
         excl = sum(c["count"] for k, c in categories.items() if k != "contrast")
         summed = sum(c["count"] for c in categories.values())
         if summed != incl or excl != incl - contrast:
-            raise ValueError(
+            raise SnapshotInvariantError(
                 f"Snapshot invariant failed: categories sum to {summed}, "
                 f"errors.total is {incl}, contrast is {contrast}; not writing"
             )

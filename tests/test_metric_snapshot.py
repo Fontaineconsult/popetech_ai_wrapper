@@ -293,3 +293,65 @@ def test_write_snapshots_files(tmp_path):
     assert "_breakdown" not in saved
     body = (tmp_path / "sfsu_2026-10-01_breakdown.json").read_bytes()
     assert hashlib.sha256(body).hexdigest() == saved["breakdown_file"]["sha256"]
+
+
+# -- review fixes ------------------------------------------------------------
+
+
+class _ByDateDashboard(_Dashboard):
+    """Sonoma 2026-09-01 really did this: types sum to one more than the total."""
+
+    def aggregates(self, org=None, **kw):
+        payload = super().aggregates(org, **kw)
+        if kw.get("date_filter") == "2026-09-01":
+            payload["data"]["results"]["errors"]["total"] -= 1
+        return payload
+
+
+def make_backfill_agent():
+    a = make_agent()
+    a.client.dashboard = _ByDateDashboard(sfsu_payload())
+    return a
+
+
+def test_metric_snapshots_skips_bad_date_when_asked():
+    skipped = []
+    snaps = make_backfill_agent().metric_snapshots(
+        [SFSU], ["2026-08-01", "2026-09-01", "2026-10-01"], skipped=skipped)
+    assert [s["as_of"] for s in snaps] == ["2026-08-01", "2026-10-01"]
+    assert len(skipped) == 1
+    assert skipped[0]["org"] == SFSU and skipped[0]["as_of"] == "2026-09-01"
+    assert "invariant" in skipped[0]["error"]
+
+
+def test_metric_snapshots_raises_without_skip_list():
+    with pytest.raises(agent_mod.SnapshotInvariantError):
+        make_backfill_agent().metric_snapshots([SFSU], ["2026-09-01"])
+
+
+def test_cli_backfill_writes_good_dates_and_exits_5(monkeypatch, tmp_path, capsys):
+    monkeypatch.setattr(query_cli, "Agent", lambda **kw: make_backfill_agent())
+    code = query_cli.run([
+        "metric-snapshot", "--org", "sfsu", "--out", str(tmp_path),
+        "--as-of", "2026-08-01", "--as-of", "2026-09-01", "--as-of", "2026-10-01",
+    ])
+    assert code == 5
+    assert sorted(p.name for p in tmp_path.iterdir()) == [
+        "sfsu_2026-08-01.json", "sfsu_2026-10-01.json"]
+    out = json.loads(capsys.readouterr().out)
+    assert [s["as_of"] for s in out["skipped"]] == ["2026-09-01"]
+
+
+@pytest.mark.parametrize("bad", ["2026-10", "2026-13-01", "20261001"])
+def test_cli_bad_date_is_usage_error(bad):
+    with pytest.raises(SystemExit) as exc:
+        query_cli.run(["metric-snapshot", "--org", "sfsu", "--as-of", bad])
+    assert exc.value.code == 2
+    with pytest.raises(SystemExit) as exc:
+        query_cli.run(["metric-snapshot", "--org", "sfsu", "--monthly-from", bad])
+    assert exc.value.code == 2
+
+
+def test_resolve_org_accepts_campus_code():
+    assert make_agent().resolve_org("sfsu") == SFSU
+    assert make_agent().resolve_org("SFSU") == SFSU
